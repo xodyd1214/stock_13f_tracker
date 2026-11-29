@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-11-28T03:02:04Z",
-  "collectedAt": "2026-11-28T03:02:04Z",
+  "lastUpdated": "2026-11-29T01:47:37Z",
+  "collectedAt": "2026-11-29T01:47:37Z",
   "status": "success",
   "fedRate": {
     "targetRange": "3.75% ~ 4.00%",
@@ -52,8 +52,8 @@
   },
   "commoditiesAndFx": {
     "dxy": {
-      "val": 104.01,
-      "change": 0.0,
+      "val": 104.03,
+      "change": 0.02,
       "label": "달러 인덱스 (DXY)",
       "asOf": "2026-11-27"
     },
@@ -2319,10 +2319,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11-25",
-      "ageDays": 3,
+      "ageDays": 4,
       "maxAgeDays": 7,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "blsInflation": {
@@ -2330,10 +2330,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-10",
-      "ageDays": 58,
+      "ageDays": 59,
       "maxAgeDays": 75,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "blsLabor": {
@@ -2341,10 +2341,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-10",
-      "ageDays": 58,
+      "ageDays": 59,
       "maxAgeDays": 75,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "policyMonthly": {
@@ -2352,10 +2352,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-10",
-      "ageDays": 58,
+      "ageDays": 59,
       "maxAgeDays": 75,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "yield10Y": {
@@ -2363,10 +2363,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11-27",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "yield13W": {
@@ -2374,10 +2374,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11-27",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "yield5Y": {
@@ -2385,10 +2385,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11-27",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "dxy": {
@@ -2396,10 +2396,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11-27",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "wtiOil": {
@@ -2407,10 +2407,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11-27",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "gold": {
@@ -2418,10 +2418,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11-27",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "treasuryDaily": {
@@ -2429,43 +2429,43 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11-27",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "calendarFomc": {
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "calendarCpi": {
       "url": "https://fred.stlouisfed.org/releases/calendar?rid=10",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     },
     "calendarLabor": {
       "url": "https://fred.stlouisfed.org/releases/calendar?rid=50",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-11-28",
+      "asOf": "2026-11-29",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-11-28T03:02:04Z",
-      "lastSuccessAt": "2026-11-28T03:02:04Z",
+      "checkedAt": "2026-11-29T01:47:37Z",
+      "lastSuccessAt": "2026-11-29T01:47:37Z",
       "error": null
     }
   },

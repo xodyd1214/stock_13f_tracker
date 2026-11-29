@@ -4,8 +4,8 @@
     "changePct": 0.83,
     "currency": "USD",
     "marketTime": 1795802401,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:46.291006+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:20.572543+00:00",
     "source": "Yahoo Finance"
   },
   "AMZN": {
@@ -13,8 +13,8 @@
     "changePct": 3.96,
     "currency": "USD",
     "marketTime": 1795802401,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:46.834969+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:21.111464+00:00",
     "source": "Yahoo Finance"
   },
   "AXP": {
@@ -22,8 +22,8 @@
     "changePct": 1.28,
     "currency": "USD",
     "marketTime": 1795802486,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:47.164274+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:21.393330+00:00",
     "source": "Yahoo Finance"
   },
   "BAC": {
@@ -31,8 +31,8 @@
     "changePct": 1.09,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:47.477567+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:21.646768+00:00",
     "source": "Yahoo Finance"
   },
   "CVX": {
@@ -40,8 +40,8 @@
     "changePct": 0.71,
     "currency": "USD",
     "marketTime": 1795802574,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:49.975302+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:24.175750+00:00",
     "source": "Yahoo Finance"
   },
   "GOOG": {
@@ -49,8 +49,8 @@
     "changePct": 0.54,
     "currency": "USD",
     "marketTime": 1795802401,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:51.797927+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:25.839559+00:00",
     "source": "Yahoo Finance"
   },
   "GOOGL": {
@@ -58,8 +58,8 @@
     "changePct": 0.68,
     "currency": "USD",
     "marketTime": 1795802401,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:52.012105+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:26.107296+00:00",
     "source": "Yahoo Finance"
   },
   "KO": {
@@ -67,8 +67,8 @@
     "changePct": -0.19,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:55.078213+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:28.102010+00:00",
     "source": "Yahoo Finance"
   },
   "MSFT": {
@@ -76,8 +76,8 @@
     "changePct": 0.6,
     "currency": "USD",
     "marketTime": 1795802401,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:55.973071+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:28.838876+00:00",
     "source": "Yahoo Finance"
   },
   "NVDA": {
@@ -85,8 +85,8 @@
     "changePct": 0.8,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:56.946887+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:29.729222+00:00",
     "source": "Yahoo Finance"
   },
   "OXY": {
@@ -94,8 +94,8 @@
     "changePct": 0.41,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:57.244224+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:29.994744+00:00",
     "source": "Yahoo Finance"
   },
   "CRM": {
@@ -145,8 +145,8 @@
     "changePct": 1.22,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:00.071063+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:34.279865+00:00",
     "source": "Yahoo Finance"
   },
   "JNJ": {
@@ -163,8 +163,8 @@
     "changePct": 1.62,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:58.314883+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:31.043216+00:00",
     "source": "Yahoo Finance"
   },
   "AVGO": {
@@ -190,8 +190,8 @@
     "changePct": 1.65,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:53.900453+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:26.974217+00:00",
     "source": "Yahoo Finance"
   },
   "TSLA": {
@@ -199,8 +199,8 @@
     "changePct": 5.22,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:58.862813+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:31.590536+00:00",
     "source": "Yahoo Finance"
   },
   "WMT": {
@@ -232,8 +232,8 @@
     "changePct": 1.66,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:00.347939+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:34.559676+00:00",
     "source": "Yahoo Finance"
   },
   "MA": {
@@ -241,8 +241,8 @@
     "changePct": 1.06,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:55.359122+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:28.387326+00:00",
     "source": "Yahoo Finance"
   },
   "DIS": {
@@ -259,8 +259,8 @@
     "changePct": 2.69,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:58.027065+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:30.756365+00:00",
     "source": "Yahoo Finance"
   },
   "TXN": {
@@ -286,8 +286,8 @@
     "changePct": 4.56,
     "currency": "USD",
     "marketTime": 1795802401,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:46.559129+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:20.839839+00:00",
     "source": "Yahoo Finance"
   },
   "PEP": {
@@ -313,8 +313,8 @@
     "changePct": 3.21,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:59.155963+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:31.872187+00:00",
     "source": "Yahoo Finance"
   },
   "MU": {
@@ -367,8 +367,8 @@
     "changePct": 3.13,
     "currency": "USD",
     "marketTime": 1795802401,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:55.622493+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:28.633255+00:00",
     "source": "Yahoo Finance"
   },
   "ORCL": {
@@ -385,8 +385,8 @@
     "changePct": 1.96,
     "currency": "USD",
     "marketTime": 1795802436,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:54.762029+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:27.801320+00:00",
     "source": "Yahoo Finance"
   },
   "COST": {
@@ -577,8 +577,8 @@
     "changePct": 2.12,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:51.461334+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:25.594748+00:00",
     "source": "Yahoo Finance"
   },
   "CHTR": {
@@ -646,8 +646,8 @@
     "changePct": 5.24,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:57.509517+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:30.232750+00:00",
     "source": "Yahoo Finance"
   },
   "AMAT": {
@@ -790,8 +790,8 @@
     "changePct": 3.01,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:50.545991+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:24.763727+00:00",
     "source": "Yahoo Finance"
   },
   "IJH": {
@@ -817,8 +817,8 @@
     "changePct": 1.26,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:01.281994+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:35.306659+00:00",
     "source": "Yahoo Finance"
   },
   "XLY": {
@@ -826,8 +826,8 @@
     "changePct": 2.11,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:03.558497+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:37.490587+00:00",
     "source": "Yahoo Finance"
   },
   "SLV": {
@@ -871,8 +871,8 @@
     "changePct": 1.83,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:54.186473+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:27.238833+00:00",
     "source": "Yahoo Finance"
   },
   "AGG": {
@@ -907,8 +907,8 @@
     "changePct": 0.28,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:03.268054+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:37.198026+00:00",
     "source": "Yahoo Finance"
   },
   "XLK": {
@@ -916,8 +916,8 @@
     "changePct": 2.8,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:02.133241+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:36.161861+00:00",
     "source": "Yahoo Finance"
   },
   "XLF": {
@@ -925,8 +925,8 @@
     "changePct": 1.15,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:01.564954+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:35.601558+00:00",
     "source": "Yahoo Finance"
   },
   "TCEHY": {
@@ -943,8 +943,8 @@
     "changePct": 2.08,
     "currency": "USD",
     "marketTime": 1795802516,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:03.828292+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:37.758079+00:00",
     "source": "Yahoo Finance"
   },
   "ORLA": {
@@ -1024,8 +1024,8 @@
     "changePct": 0.25,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:48.840495+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:22.932783+00:00",
     "source": "Yahoo Finance"
   },
   "BN": {
@@ -1309,8 +1309,8 @@
     "changePct": 2.2,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:48.302951+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:22.438793+00:00",
     "source": "Yahoo Finance"
   },
   "LIN": {
@@ -1381,8 +1381,8 @@
     "changePct": 1.6,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:01.847622+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:35.880114+00:00",
     "source": "Yahoo Finance"
   },
   "XLU": {
@@ -1390,8 +1390,8 @@
     "changePct": 0.28,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:02.978840+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:36.953964+00:00",
     "source": "Yahoo Finance"
   },
   "XLC": {
@@ -1399,8 +1399,8 @@
     "changePct": 1.99,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:00.922137+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:35.050243+00:00",
     "source": "Yahoo Finance"
   },
   "IAU": {
@@ -1417,8 +1417,8 @@
     "changePct": 1.84,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:00.645005+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:34.805651+00:00",
     "source": "Yahoo Finance"
   },
   "XLRE": {
@@ -1426,8 +1426,8 @@
     "changePct": 0.64,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:02.693353+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:36.679808+00:00",
     "source": "Yahoo Finance"
   },
   "TLT": {
@@ -1444,8 +1444,8 @@
     "changePct": 5.2,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:47.750400+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:21.913474+00:00",
     "source": "Yahoo Finance"
   },
   "BGIN": {
@@ -1453,8 +1453,8 @@
     "changePct": 7.03,
     "currency": "USD",
     "marketTime": 1795802401,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:48.022462+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:22.184823+00:00",
     "source": "Yahoo Finance"
   },
   "BRK.A": {
@@ -1462,8 +1462,8 @@
     "changePct": 0.3,
     "currency": "USD",
     "marketTime": 1795802593,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:48.571056+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:22.664775+00:00",
     "source": "Yahoo Finance"
   },
   "CAC": {
@@ -1471,8 +1471,8 @@
     "changePct": 0.59,
     "currency": "USD",
     "marketTime": 1795802401,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:49.123596+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:23.194584+00:00",
     "source": "Yahoo Finance"
   },
   "CMG": {
@@ -1480,8 +1480,8 @@
     "changePct": -0.21,
     "currency": "USD",
     "marketTime": 1795802511,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:49.388218+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:23.573181+00:00",
     "source": "Yahoo Finance"
   },
   "CPT": {
@@ -1489,8 +1489,8 @@
     "changePct": -0.3,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:49.672111+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:23.873341+00:00",
     "source": "Yahoo Finance"
   },
   "DOX": {
@@ -1498,8 +1498,8 @@
     "changePct": 0.74,
     "currency": "USD",
     "marketTime": 1795802401,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:50.251885+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:24.470621+00:00",
     "source": "Yahoo Finance"
   },
   "EWY": {
@@ -1507,8 +1507,8 @@
     "changePct": 5.16,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:50.913320+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:25.046928+00:00",
     "source": "Yahoo Finance"
   },
   "GBIL": {
@@ -1516,17 +1516,17 @@
     "changePct": 0.02,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:51.184672+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:25.333852+00:00",
     "source": "Yahoo Finance"
   },
   "HLT": {
     "price": 369.94,
     "changePct": 1.02,
     "currency": "USD",
-    "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:52.290160+00:00",
+    "marketTime": 1795802401,
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:26.383138+00:00",
     "source": "Yahoo Finance"
   },
   "HRB": {
@@ -1534,8 +1534,8 @@
     "changePct": -0.38,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:52.586954+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:26.672449+00:00",
     "source": "Yahoo Finance"
   },
   "JOUT": {
@@ -1543,8 +1543,8 @@
     "changePct": -0.38,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:54.468592+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:27.513957+00:00",
     "source": "Yahoo Finance"
   },
   "NBH": {
@@ -1552,8 +1552,8 @@
     "changePct": -0.74,
     "currency": "USD",
     "marketTime": 1795802394,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:56.256112+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:29.127559+00:00",
     "source": "Yahoo Finance"
   },
   "NKE": {
@@ -1561,8 +1561,8 @@
     "changePct": 1.8,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:56.670836+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:29.452498+00:00",
     "source": "Yahoo Finance"
   },
   "PSBD": {
@@ -1570,8 +1570,8 @@
     "changePct": 0.0,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:57.808549+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:30.465193+00:00",
     "source": "Yahoo Finance"
   },
   "TCPC": {
@@ -1579,8 +1579,8 @@
     "changePct": 0.71,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:58.597536+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:31.323514+00:00",
     "source": "Yahoo Finance"
   },
   "TSQ": {
@@ -1588,8 +1588,8 @@
     "changePct": -10.0,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:59.429787+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:32.142625+00:00",
     "source": "Yahoo Finance"
   },
   "TV": {
@@ -1597,8 +1597,8 @@
     "changePct": 0.0,
     "currency": "USD",
     "marketTime": 1795802402,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:01:59.722370+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:32.393888+00:00",
     "source": "Yahoo Finance"
   },
   "XLP": {
@@ -1606,8 +1606,8 @@
     "changePct": 0.41,
     "currency": "USD",
     "marketTime": 1795802400,
-    "stale": false,
-    "fetchedAt": "2026-11-28T03:02:02.421788+00:00",
+    "stale": true,
+    "fetchedAt": "2026-11-29T01:47:36.414170+00:00",
     "source": "Yahoo Finance"
   }
 }
