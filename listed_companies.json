@@ -451,12 +451,6 @@
       "Nasdaq"
     ],
     [
-      75252,
-      "ACCENDRA HEALTH INC/VA/",
-      "ACH",
-      "NYSE"
-    ],
-    [
       1520697,
       "Acadia Healthcare Company, Inc.",
       "ACHC",
@@ -2413,12 +2407,6 @@
       "Nasdaq"
     ],
     [
-      1518461,
-      "AmpliTech Group, Inc.",
-      "AMPGZ",
-      "Nasdaq"
-    ],
-    [
       1297184,
       "Amphastar Pharmaceuticals, Inc.",
       "AMPH",
@@ -4142,7 +4130,7 @@
     ],
     [
       1739410,
-      "Rallybio Corp",
+      "Avenzo Therapeutics, Inc.",
       "AVZO",
       "Nasdaq"
     ],
@@ -5101,12 +5089,6 @@
       "Nasdaq"
     ],
     [
-      1779372,
-      "HeartBeam, Inc.",
-      "BEATW",
-      "Nasdaq"
-    ],
-    [
       2079933,
       "TGE Value Creative Solutions Corp",
       "BEBE",
@@ -5291,6 +5273,12 @@
       "BREAD FINANCIAL HOLDINGS, INC.",
       "BFH-PC",
       "NYSE"
+    ],
+    [
+      1602409,
+      "FingerMotion, Inc.",
+      "BFLR",
+      "Nasdaq"
     ],
     [
       1804176,
@@ -5869,12 +5857,6 @@
       "NYSE"
     ],
     [
-      1130464,
-      "Bright Horizon Energy Corp",
-      "BKH",
-      "NYSE"
-    ],
-    [
       2000775,
       "Vesicor Therapeutics Holdings, Inc.",
       "BKHA",
@@ -6206,7 +6188,7 @@
     ],
     [
       1929908,
-      "Black Mammoth Metals Corp",
+      "Black Mammoth Metals Corp.",
       "BMMX",
       "Nasdaq"
     ],
@@ -7012,12 +6994,6 @@
       1718224,
       "BT Brands, Inc.",
       "BTBD",
-      "Nasdaq"
-    ],
-    [
-      1718224,
-      "BT Brands, Inc.",
-      "BTBDW",
       "Nasdaq"
     ],
     [
@@ -9277,12 +9253,6 @@
       "Nasdaq"
     ],
     [
-      1631487,
-      "CollPlant Biotechnologies Ltd",
-      "CLGN",
-      "Nasdaq"
-    ],
-    [
       822818,
       "CLEAN HARBORS INC",
       "CLH",
@@ -9428,7 +9398,7 @@
     ],
     [
       2094256,
-      "BEACON TOPCO, INC.",
+      "Clywedog Therapeutics Holdings, Inc.",
       "CLYD",
       "Nasdaq"
     ],
@@ -12944,7 +12914,7 @@
     ],
     [
       1478454,
-      "Eagle Bancorp Montana, Inc.",
+      "Opportunity Bancorp, Inc.",
       "EBMT",
       "Nasdaq"
     ],
@@ -14564,13 +14534,13 @@
     ],
     [
       2016221,
-      "Melar Acquisition Corp. I/Cayman",
+      "Everli Global Holdings Inc.",
       "EVRL",
       "Nasdaq"
     ],
     [
       2016221,
-      "Melar Acquisition Corp. I/Cayman",
+      "Everli Global Holdings Inc.",
       "EVRLW",
       "Nasdaq"
     ],
@@ -16862,25 +16832,25 @@
     ],
     [
       1321741,
-      "GLADSTONE INVESTMENT CORPORATIONDE",
+      "GLADSTONE INVESTMENT CORPORATION\\DE",
       "GAIN",
       "Nasdaq"
     ],
     [
       1321741,
-      "GLADSTONE INVESTMENT CORPORATIONDE",
+      "GLADSTONE INVESTMENT CORPORATION\\DE",
       "GAING",
       "Nasdaq"
     ],
     [
       1321741,
-      "GLADSTONE INVESTMENT CORPORATIONDE",
+      "GLADSTONE INVESTMENT CORPORATION\\DE",
       "GAINI",
       "Nasdaq"
     ],
     [
       1321741,
-      "GLADSTONE INVESTMENT CORPORATIONDE",
+      "GLADSTONE INVESTMENT CORPORATION\\DE",
       "GAINZ",
       "Nasdaq"
     ],
@@ -18392,7 +18362,7 @@
     ],
     [
       1604191,
-      "GridAI Technologies Corp.",
+      "GridAI Power Corp.",
       "GRDX",
       "Nasdaq"
     ],
@@ -19237,12 +19207,6 @@
       "Nasdaq"
     ],
     [
-      1839285,
-      "Healthcare Triangle, Inc.",
-      "HCTI",
-      "Nasdaq"
-    ],
-    [
       1828673,
       "HCW Biologics Inc.",
       "HCWB",
@@ -20083,6 +20047,12 @@
       "Nasdaq"
     ],
     [
+      766829,
+      "H2O AMERICA",
+      "HTOEU",
+      "Nasdaq"
+    ],
+    [
       1819794,
       "Fusion Fuel Green PLC",
       "HTOO",
@@ -20542,12 +20512,6 @@
       1103838,
       "ICICI BANK LTD",
       "IBN",
-      "NYSE"
-    ],
-    [
-      1834105,
-      "IMPACT BIOMEDICAL INC.",
-      "IBO",
       "NYSE"
     ],
     [
@@ -21913,12 +21877,6 @@
       "Nasdaq"
     ],
     [
-      1114483,
-      "Integer Holdings Corp",
-      "ITGR",
-      "NYSE"
-    ],
-    [
       2080985,
       "ITHAX Acquisition Corp III",
       "ITHA",
@@ -22334,7 +22292,7 @@
     ],
     [
       1615905,
-      "Nuveen Global High Income Fund",
+      "Nuveen Global Credit Income Fund",
       "JGH",
       "NYSE"
     ],
@@ -23281,24 +23239,6 @@
       "Nasdaq"
     ],
     [
-      2068454,
-      "First Digital Acquisition Corp Ltd.",
-      "KOYN",
-      "Nasdaq"
-    ],
-    [
-      2068454,
-      "First Digital Acquisition Corp Ltd.",
-      "KOYNU",
-      "Nasdaq"
-    ],
-    [
-      2068454,
-      "First Digital Acquisition Corp Ltd.",
-      "KOYNW",
-      "Nasdaq"
-    ],
-    [
       2095297,
       "KPET Ultra Paceline Corp",
       "KPET",
@@ -23507,12 +23447,6 @@
       "KEY TRONIC CORP",
       "KTCC",
       "Nasdaq"
-    ],
-    [
-      839533,
-      "DWS MUNICIPAL INCOME TRUST",
-      "KTF",
-      "NYSE"
     ],
     [
       1283464,
@@ -25075,12 +25009,6 @@
       "Nasdaq"
     ],
     [
-      1096056,
-      "LUXFER HOLDINGS PLC",
-      "LXFR",
-      "NYSE"
-    ],
-    [
       1062822,
       "LEXICON PHARMACEUTICALS, INC.",
       "LXRX",
@@ -25202,19 +25130,19 @@
     ],
     [
       2016221,
-      "Melar Acquisition Corp. I/Cayman",
+      "Everli Global Holdings Inc.",
       "MACI",
       "Nasdaq"
     ],
     [
       2016221,
-      "Melar Acquisition Corp. I/Cayman",
+      "Everli Global Holdings Inc.",
       "MACIU",
       "Nasdaq"
     ],
     [
       2016221,
-      "Melar Acquisition Corp. I/Cayman",
+      "Everli Global Holdings Inc.",
       "MACIW",
       "Nasdaq"
     ],
@@ -29048,7 +28976,7 @@
     ],
     [
       1835068,
-      "Nuveen Core Plus Impact Fund",
+      "Nuveen Credit & Impact Bond Fund",
       "NPCT",
       "NYSE"
     ],
@@ -29683,12 +29611,6 @@
       "Nasdaq"
     ],
     [
-      1993004,
-      "NorthWestern Energy Group, Inc.",
-      "NWE",
-      "Nasdaq"
-    ],
-    [
       1013272,
       "NORWOOD FINANCIAL CORP",
       "NWFL",
@@ -29999,6 +29921,12 @@
       "Origin Bancorp, Inc.",
       "OBK",
       "TXSE"
+    ],
+    [
+      1478454,
+      "Opportunity Bancorp, Inc.",
+      "OBMT",
+      "Nasdaq"
     ],
     [
       1754226,
@@ -30688,24 +30616,6 @@
       1801169,
       "Opendoor Technologies Inc.",
       "OPEN",
-      "Nasdaq"
-    ],
-    [
-      1801169,
-      "Opendoor Technologies Inc.",
-      "OPENL",
-      "Nasdaq"
-    ],
-    [
-      1801169,
-      "Opendoor Technologies Inc.",
-      "OPENW",
-      "Nasdaq"
-    ],
-    [
-      1801169,
-      "Opendoor Technologies Inc.",
-      "OPENZ",
       "Nasdaq"
     ],
     [
@@ -31520,7 +31430,7 @@
     ],
     [
       1787297,
-      "Passage BIO, Inc.",
+      "Remix Therapeutics, Inc.",
       "PASG",
       "Nasdaq"
     ],
@@ -31853,12 +31763,6 @@
       "PIMCO CALIFORNIA MUNICIPAL INCOME FUND",
       "PCQ",
       "NYSE"
-    ],
-    [
-      1396814,
-      "Pacira BioSciences, Inc.",
-      "PCRX",
-      "Nasdaq"
     ],
     [
       1533743,
@@ -32587,12 +32491,6 @@
       "Nasdaq"
     ],
     [
-      1041859,
-      "Childrens Place, Inc.",
-      "PLCE",
-      "Nasdaq"
-    ],
-    [
       2122392,
       "Pelican Acquisition II Corp",
       "PLCI",
@@ -33119,6 +33017,12 @@
       "Post Holdings, Inc.",
       "POST",
       "NYSE"
+    ],
+    [
+      2011053,
+      "POWERBANK Corp",
+      "POWB",
+      "Nasdaq"
     ],
     [
       833640,
@@ -33769,12 +33673,6 @@
       "NYSE"
     ],
     [
-      2016337,
-      "PTL Ltd",
-      "PTLE",
-      "Nasdaq"
-    ],
-    [
       1871509,
       "Portillo's Inc.",
       "PTLO",
@@ -34181,6 +34079,18 @@
       "Invesco Galaxy Solana ETF",
       "QSOL",
       "CBOE"
+    ],
+    [
+      2145371,
+      "Quantum Space, Inc.",
+      "QSPC",
+      "NYSE"
+    ],
+    [
+      2145371,
+      "Quantum Space, Inc.",
+      "QSPC-WT",
+      "NYSE"
     ],
     [
       1618756,
@@ -35336,7 +35246,7 @@
     ],
     [
       1739410,
-      "Rallybio Corp",
+      "Avenzo Therapeutics, Inc.",
       "RLYB",
       "Nasdaq"
     ],
@@ -35446,6 +35356,12 @@
       1041024,
       "ROCKWELL MEDICAL, INC.",
       "RMTI",
+      "Nasdaq"
+    ],
+    [
+      1787297,
+      "Remix Therapeutics, Inc.",
+      "RMTX",
       "Nasdaq"
     ],
     [
@@ -36220,12 +36136,6 @@
       1172052,
       "SAFETY INSURANCE GROUP INC",
       "SAFT",
-      "Nasdaq"
-    ],
-    [
-      2019793,
-      "XCF Global, Inc.",
-      "SAFX",
       "Nasdaq"
     ],
     [
@@ -38935,12 +38845,6 @@
       "NYSE"
     ],
     [
-      1351636,
-      "SOUNDTHINKING, INC.",
-      "SSTI",
-      "Nasdaq"
-    ],
-    [
       1549346,
       "Shutterstock, Inc.",
       "SSTK",
@@ -39100,12 +39004,6 @@
       1799191,
       "Starling Oncology, Inc.",
       "STLN",
-      "Nasdaq"
-    ],
-    [
-      1799191,
-      "Starling Oncology, Inc.",
-      "STLNW",
       "Nasdaq"
     ],
     [
@@ -42452,43 +42350,43 @@
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PA",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PH",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PP",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PQ",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PR",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PS",
       "NYSE"
     ],
@@ -42814,12 +42712,6 @@
       2066824,
       "VanEck BNB ETF",
       "VBNB",
-      "Nasdaq"
-    ],
-    [
-      1690639,
-      "VersaBank",
-      "VBNK",
       "Nasdaq"
     ],
     [
@@ -43762,12 +43654,6 @@
       1463972,
       "Vuzix Corp",
       "VUZI",
-      "Nasdaq"
-    ],
-    [
-      1716166,
-      "Vivos Therapeutics, Inc.",
-      "VVOS",
       "Nasdaq"
     ],
     [
