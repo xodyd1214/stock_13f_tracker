@@ -350,10 +350,12 @@ test('coverage pending values, wrong aliases, unsafe provenance and numeric sums
 test('startup opens Macro without loading filings, and 13F shares in-flight loads and retries failures', async () => {
  const {ctx, display} = context([row()], false);
  const fetched = [];
+ const symbols = {aliases: {}, inactive: {}, nonEquityCusips: {}, reviewedCusips: {}, quarantinedCusips: {}};
+ let symbolAttempts = 0;
  const modes = [];
  let enter, poll, rejectLoad, loadCount = 0;
  Object.assign(ctx, {
-   secDisplayLoad: null, priceRequestId: 0, console: {error() {}},
+   secDisplayLoad: null, priceRequestId: 0, MARKET_SYMBOLS: null, console: {error() {}},
    document: {
      baseURI: 'https://example.com/repo/index.html',
      addEventListener(event, handler) { assert.equal(event, 'DOMContentLoaded'); enter = handler; },
@@ -363,7 +365,10 @@ test('startup opens Macro without loading filings, and 13F shares in-flight load
      if (++loadCount === 1) return new Promise((resolve, reject) => { rejectLoad = reject; });
      return Promise.resolve(display);
    },
-   loadDashboardSnapshot: async file => { fetched.push(file); return null; },
+   loadDashboardSnapshot: async file => {
+     fetched.push(file);
+     return file === 'market_symbols.json' && ++symbolAttempts === 3 ? symbols : null;
+   },
    mergeObservedPrices() {}, renderPartialCoverage() {}, initFirebase() {}, setupEventListeners() {},
    initMobileInteractions() {}, initFilingDdayCountdown() {}, initConsensusTabs() {},
    switchFilingMode(mode) { modes.push(mode); },
@@ -388,11 +393,14 @@ test('startup opens Macro without loading filings, and 13F shares in-flight load
  assert.equal(ctx.GURU_DATABASE.__GRAND_TOTAL__.rawAum, null);
  await ctx.loadRealSecData();
  await ctx.loadRealSecData();
+ await ctx.loadRealSecData();
  assert.equal(loadCount, 2);
  assert.equal(ctx.SEC_DISPLAY, display);
+ assert.equal(ctx.MARKET_SYMBOLS, symbols);
  assert.deepEqual(fetched, [
    'ticker_map.json', 'realtime_prices.json', 'market_symbols.json',
-   'ticker_map.json', 'realtime_prices.json', 'market_symbols.json'
+   'ticker_map.json', 'realtime_prices.json', 'market_symbols.json',
+   'market_symbols.json'
  ]);
 });
 test('redirects and unsafe config paths fail closed',async()=>{

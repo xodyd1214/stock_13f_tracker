@@ -26,7 +26,7 @@ const houseActions = {
 };
 test('watch feed groups verified filings by company and uses inclusive filing dates', () => {
   const c = context(['watchRecentFilings', 'watchRecentFilingScope', 'watchRecentFilingCounts', 'watchRecentFilingDetails',
-    'watchHouseTrades', 'watchHouseFilingLag', 'congressFilingLag', 'watchSymbol', 'congressShareLabel'], {
+    'watchHouseTrades', 'watchHouseDocuments', 'watchHouseFilingLag', 'congressFilingLag', 'watchSymbol', 'congressShareLabel'], {
     getMappedTicker: (_, ticker) => ticker, congressOwners: {SP: '배우자'}, ...houseActions
   });
   const company = {key:'0000789019:MSFT', issuer:'0000789019', ticker:'MSFT', exchange:'Nasdaq'};
@@ -134,8 +134,8 @@ test('watchlist 13F uses reviewed security identities and keeps each reported pe
     [['Latest manager', 1, 100], ['Earlier manager', 12, 120]]);
 });
 
-test('watchlist House trade filters include sales and partial sales within the filing window', () => {
-  const c = context(['watchHouseTrades', 'watchSymbol'], houseActions);
+test('watchlist House trade filters include sales and show unparsed documents within the filing window', () => {
+  const c = context(['watchHouseTrades', 'watchHouseDocuments', 'watchHouseCoverageNote', 'watchSymbol'], houseActions);
   const trade = { ticker: 'BRK.B', action: 'P', assetType: 'ST', status: 'New', traded: '2026-10-01' };
   const filing = (filed, rows, kind = 'ptr') => ({ filed, rows, kind });
   const snapshot = { asOf: '2026-11-07', ptrFrom: '2026-08-10', filings: [
@@ -143,15 +143,44 @@ test('watchlist House trade filters include sales and partial sales within the f
     filing('2026-10-09', [trade, { ...trade, ticker: 'BRK.A' }, { ...trade, action: 'S' },
       { ...trade, status: 'Deleted' }, { ...trade, assetType: 'OP' }, { ...trade, ticker: '' }]),
     filing('2026-11-01', [{ ...trade, status: 'Amended' }, { ...trade, action: 'S (partial)' }, { ...trade, action: 'E' }]),
+    {...filing('2026-11-04', []), parsed: false},
     filing('2026-11-05', [trade], 'annual'),
     filing('2026-11-08', [trade])
   ] };
   const result = c.watchHouseTrades(snapshot, 'BRK-B');
   assert.equal(result.start, '2026-10-09');
+  assert.equal(c.watchHouseCoverageNote(result.documents), '하원 미분석 원문 1건 · 분석된 문서 기준');
+  assert.equal(c.watchHouseCoverageNote(c.watchHouseDocuments(snapshot, '2026-11-05', '2026-11-07')), '');
   assert.deepEqual(Array.from(result.entries, ({filing, row}) => [filing.filed, row.action, row.status]),
     [['2026-11-01', 'P', 'Amended'], ['2026-11-01', 'S (partial)', 'New'], ['2026-10-09', 'P', 'New'], ['2026-10-09', 'S', 'New']]);
   assert.deepEqual(Array.from(c.watchHouseTrades(snapshot, 'BRK-B', 'P').entries, ({row}) => row.action), ['P', 'P']);
   assert.deepEqual(Array.from(c.watchHouseTrades(snapshot, 'BRK-B', 'S').entries, ({row}) => row.action), ['S (partial)', 'S']);
+});
+
+test('watchlist retries a failed disclosure source and keeps successful sources loaded', async () => {
+  const attempts = [];
+  const render = [];
+  const c = context(['loadWatchRecentSources'], {
+    CURRENT_USER: {uid: 'fixture'}, state: {currentFilingType: 'WATCHLIST'},
+    watchRecentLoad: null, recentForm4Snapshot: {}, congressSnapshot: null,
+    effectiveWatchKeys: () => ['0001045810:NVDA'],
+    loadVerifiedForm4: async () => attempts.push('Form 4'),
+    loadRealSecData: async () => attempts.push('Form 13F'),
+    loadCongressSnapshot: async () => {
+      attempts.push('House');
+      if (attempts.length === 1) throw new Error('temporary failure');
+      c.congressSnapshot = {filings: []};
+    },
+    renderWatchRecent: keys => render.push([keys[0], !!c.congressSnapshot]),
+    renderWatchComparison() {}
+  });
+  const first = c.loadWatchRecentSources();
+  assert.equal(c.loadWatchRecentSources(), first);
+  await first;
+  await c.loadWatchRecentSources();
+  assert.equal(c.loadWatchRecentSources(), null);
+  assert.deepEqual(attempts, ['House', 'House']);
+  assert.deepEqual(render, [['0001045810:NVDA', false], ['0001045810:NVDA', true]]);
 });
 
 test('Form 4 watchlist import resolves stored CIKs and legacy tickers without guessing ambiguous issuers', () => {

@@ -638,8 +638,9 @@ async function loadSecDisplayInWorker(options = {}) {
 }
 
 async function loadRealSecData() {
-  if (SEC_DISPLAY) return;
+  if (SEC_DISPLAY && MARKET_SYMBOLS) return;
   if (!secDisplayLoad) {
+    const needsHoldings = !SEC_DISPLAY;
     const view = document.getElementById("view13F");
     const status = document.getElementById("sec13FLoading");
     view?.setAttribute("data-loading", "");
@@ -648,15 +649,15 @@ async function loadRealSecData() {
       const isRecord = value => value && typeof value === "object" && !Array.isArray(value);
       try {
         const [display, tickerMap, prices, symbols, quarters] = await Promise.all([
-          loadSecDisplayInWorker(),
-          loadDashboardSnapshot("ticker_map.json", 5000, isRecord),
-          loadDashboardSnapshot("realtime_prices.json", 5000, isRecord),
-          loadDashboardSnapshot("market_symbols.json", 5000, value =>
+          SEC_DISPLAY || loadSecDisplayInWorker(),
+          needsHoldings ? loadDashboardSnapshot("ticker_map.json", 5000, isRecord) : null,
+          needsHoldings ? loadDashboardSnapshot("realtime_prices.json", 5000, isRecord) : null,
+          MARKET_SYMBOLS || loadDashboardSnapshot("market_symbols.json", 5000, value =>
             value?.aliases && value.inactive && value.nonEquityCusips && value.reviewedCusips && value.quarantinedCusips),
-          SECDisplayLoader.loadQuarterCatalog({
+          needsHoldings ? SECDisplayLoader.loadQuarterCatalog({
             baseURL: new URL("./", document.baseURI),
             fetch: (url, options) => fetch(url, { ...options, signal: AbortSignal.timeout(5000) })
-          }).catch(() => null)
+          }).catch(() => null) : form13FQuarterCatalog
         ]);
         form13FQuarterCatalog = quarters;
         if (symbols) MARKET_SYMBOLS = symbols;
@@ -2152,7 +2153,7 @@ function setupEventListeners() {
     }
     const filingFilter = event.target.closest("[data-watch-recent-filter]");
     if (filingFilter) {
-      setWatchRecentFilter(filingFilter.dataset.watchRecentFilter);
+      setWatchRecentFilter(filingFilter.dataset.watchRecentFilter, false, "all");
       return;
     }
     const key = event.target.closest("[data-watch-company]")?.dataset.watchCompany;
@@ -2491,7 +2492,11 @@ async function switchFilingMode(filingType) {
     if (ctrl13F) ctrl13F.style.display = "none";
     if (ctrlF4) ctrlF4.style.display = "none";
     if (vWatchlist) vWatchlist.style.display = "flex";
-    renderWatchlist();
+    if (CURRENT_USER && watchlist.selected && (!recentForm4Snapshot || !congressSnapshot || !SEC_DISPLAY || !MARKET_SYMBOLS)) {
+      selectWatchCompany(watchlist.selected);
+    } else {
+      renderWatchlist();
+    }
     if (CURRENT_USER) loadWatchCompanies();
   } else if (filingType === "CONGRESS") {
     if (brandTitle) brandTitle.innerHTML = 'ALPHA <span>US</span>';
@@ -2843,12 +2848,12 @@ function hasForm4Coverage(snapshot) {
 }
 
 async function loadVerifiedForm4() {
-  if (form4Snapshot) return FORM4_DATA;
+  if (form4Snapshot && recentForm4Snapshot) return FORM4_DATA;
   if (!form4Load) {
     form4Load = (async () => {
       const recentFile = "latest_form4_recent.json";
       const [archive, deployed, refreshed] = await Promise.all([
-        loadDashboardSnapshot("latest_form4_insiders.json", 10000, validateForm4Snapshot),
+        form4Snapshot || loadDashboardSnapshot("latest_form4_insiders.json", 10000, validateForm4Snapshot),
         loadDashboardSnapshot(recentFile, 8000, validateForm4Snapshot),
         loadRefreshedSnapshot(recentFile, validateForm4Snapshot)
       ]);
@@ -2870,9 +2875,11 @@ async function loadVerifiedForm4() {
     })();
   }
   const pending = form4Load;
-  const rows = await pending;
-  if (form4Load === pending) form4Load = null;
-  return rows;
+  try {
+    return await pending;
+  } finally {
+    if (form4Load === pending) form4Load = null;
+  }
 }
 
 function recentDirectPurchases() {
@@ -3175,6 +3182,7 @@ function renderWatchlist() {
   toggle.textContent = watchlist.pending ? "저장 중" : saved > 1 ? `기업 관심 해제 (${saved}종목)` : saved ? "관심 해제" : "관심 기업 추가";
   toggle.disabled = !watchlist.ready || !!watchlist.pending || (!saved && !watchlist.catalog?.has(watchlist.selected));
   renderWatchSearch();
+  if (keys.length) loadWatchRecentSources();
   renderWatchRecent(keys);
   renderWatchComparison();
   if (keys.length) loadWatchComparisonMetrics();
@@ -3266,16 +3274,25 @@ function watchInstitutionHoldings(holdings, ticker) {
   return [...positions.values()].sort((left, right) => right.period.localeCompare(left.period) || right.shares - left.shares);
 }
 
+function watchHouseDocuments(snapshot, from, through) {
+  return snapshot.filings.filter(filing => filing.kind === "ptr" && filing.filed >= from && filing.filed <= through);
+}
+
+function watchHouseCoverageNote(documents) {
+  const unparsed = documents.filter(filing => filing.parsed === false).length;
+  return unparsed ? `하원 미분석 원문 ${unparsed.toLocaleString()}건 · 분석된 문서 기준` : "";
+}
+
 function watchHouseTrades(snapshot, ticker, action = "all") {
   const from = new Date(Date.parse(snapshot.asOf) - 29 * 86400000).toISOString().slice(0, 10);
   const start = from < snapshot.ptrFrom ? snapshot.ptrFrom : from;
   const symbol = watchSymbol(ticker);
   const actions = congressActionFilters[action] || [...congressActionFilters.P, ...congressActionFilters.S];
-  const entries = snapshot.filings.filter(filing => filing.kind === "ptr" && filing.filed >= start && filing.filed <= snapshot.asOf)
-    .flatMap(filing => filing.rows.filter(row => actions.includes(row.action) && row.assetType === "ST" &&
+  const documents = watchHouseDocuments(snapshot, start, snapshot.asOf);
+  const entries = documents.flatMap(filing => filing.rows.filter(row => actions.includes(row.action) && row.assetType === "ST" &&
       ["New", "Amended"].includes(row.status) && watchSymbol(row.ticker) === symbol).map(row => ({ filing, row })));
   entries.sort((a, b) => b.filing.filed.localeCompare(a.filing.filed) || b.row.traded.localeCompare(a.row.traded));
-  return { start, entries };
+  return {start, entries, documents};
 }
 
 function watchHouseFilingLag(traded, filed) {
@@ -3294,7 +3311,7 @@ function renderWatchHouseFilter(id, action, available) {
 }
 
 function renderWatchHouse(company, snapshot) {
-  const {start, entries} = watchHouseTrades(snapshot, company.ticker, watchHouseAction);
+  const {start, entries, documents} = watchHouseTrades(snapshot, company.ticker, watchHouseAction);
   renderWatchHouseFilter("watchHouseTradeFilter", watchHouseAction, true);
   const rows = entries.map(({filing, row}) => [
     escapeHtml(filing.name) + `<small class="form4-secondary">${escapeHtml(filing.district)}</small>`,
@@ -3303,7 +3320,9 @@ function renderWatchHouse(company, snapshot) {
     escapeHtml(row.traded), escapeHtml(filing.filed), watchHouseFilingLag(row.traded, filing.filed) || "—",
     escapeHtml(row.value), watchSource(`https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/${filing.year}/${filing.id}.pdf`, "PDF 원문")
   ]);
-  renderWatchTable("watchHouse", `${company.ticker} · ${start}~${snapshot.asOf} 신고분 · ${rows.length.toLocaleString()}건`,
+  const note = [`${company.ticker} · ${start}~${snapshot.asOf} 신고분 · ${rows.length.toLocaleString()}건`,
+    watchHouseCoverageNote(documents)].filter(Boolean).join(" · ");
+  renderWatchTable("watchHouse", note,
     [["신고 의원", "entity"], ["소유자", "meta"], ["거래 유형", "meta"], ["거래일", "meta"], ["신고일", "meta"],
       ["신고 소요일", "meta"], ["신고 금액 구간", "amount"], ["원문", "reference"]], rows);
 }
@@ -3327,7 +3346,6 @@ function watchSource(url, label) {
   return `<a class="congress-link" href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
 }
 
-let watchRecentReady = false;
 let watchRecentLoad = null;
 let watchRecentFilter = "";
 let watchRecentUnread = false;
@@ -3565,7 +3583,7 @@ function renderWatchComparison() {
   card.hidden = !keys.length;
   if (!keys.length) return;
   const {sort, direction, snapshots, requested, queueStatus, recent} = watchComparison;
-  const status = [recent?.note || (watchRecentReady ? '최근 공시를 불러오지 못했습니다.' : '최근 공시 집계 중')];
+  const status = [recent?.note || (watchRecentLoad ? '최근 공시 집계 중' : '최근 공시를 불러오지 못했습니다.')];
   if (!snapshots) status.push('기업 지표 확인 중');
   else if (!snapshots.length) status.push('기업 지표를 불러오지 못했습니다.');
   if (queueStatus === 'unavailable') status.push('지표 요청 상태 확인 불가');
@@ -3759,8 +3777,8 @@ function renderWatchRecentList(preserveExpanded = true) {
     ? reads?.status || "공시 확인 상태를 불러오는 중입니다." : reads?.status || "";
   const content = document.getElementById("watchRecent");
   if (!recent) {
-    content.textContent = watchRecentReady
-      ? "최근 공시 자료를 불러오지 못했습니다." : "최근 공시를 불러오는 중입니다.";
+    content.textContent = watchRecentLoad
+      ? "최근 공시를 불러오는 중입니다." : "최근 공시 자료를 불러오지 못했습니다.";
     return;
   }
   if (watchRecentUnread && !reads?.ready) {
@@ -3803,6 +3821,23 @@ function renderWatchRecentList(preserveExpanded = true) {
   }
 }
 
+function loadWatchRecentSources() {
+  if (watchRecentLoad) return watchRecentLoad;
+  const missing = [];
+  if (!recentForm4Snapshot) missing.push(loadVerifiedForm4());
+  if (!congressSnapshot) missing.push(loadCongressSnapshot());
+  if (!SEC_DISPLAY || !MARKET_SYMBOLS) missing.push(loadRealSecData());
+  if (!missing.length) return null;
+  watchRecentLoad = Promise.allSettled(missing).then(() => {
+    watchRecentLoad = null;
+    if (CURRENT_USER && state.currentFilingType === "WATCHLIST") {
+      renderWatchRecent(effectiveWatchKeys());
+      renderWatchComparison();
+    }
+  });
+  return watchRecentLoad;
+}
+
 function renderWatchRecent(keys) {
   watchComparison.recent = null;
   if (!keys.includes(watchRecentFilter)) watchRecentFilter = "";
@@ -3815,24 +3850,6 @@ function renderWatchRecent(keys) {
     watchRecentHouseAction = "all";
     return;
   }
-  if (!watchRecentReady) {
-    renderWatchRecentList();
-    if (!watchRecentLoad) {
-      watchRecentLoad = Promise.allSettled([
-        loadVerifiedForm4(),
-        loadCongressSnapshot(),
-        loadRealSecData()
-      ]).then(() => {
-        watchRecentReady = true;
-        if (CURRENT_USER && state.currentFilingType === 'WATCHLIST') {
-          renderWatchRecent(effectiveWatchKeys());
-          renderWatchComparison();
-        }
-      }).finally(() => { watchRecentLoad = null; });
-    }
-    return;
-  }
-
   const parts = new Intl.DateTimeFormat('en-US', {
     timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit'
   }).formatToParts(new Date());
@@ -3851,8 +3868,12 @@ function renderWatchRecent(keys) {
   if (holdings) notes.push('Form 13F는 현재 확인된 기관 보유표 기준');
   if (form4) notes.push('Form 4는 발행사 기준');
   if (form4 && form4.coverage.through < through) notes.push(`Form 4 ${form4.coverage.through}까지 확인`);
-  if (house && house.asOf < through) notes.push(`하원 ${house.asOf}까지 확인`);
-  if (unavailable.length) notes.push(`${unavailable.join('·')} 자료 불러오기 실패`);
+  if (house) {
+    if (house.asOf < through) notes.push(`하원 색인 ${house.asOf} 기준`);
+    const coverage = watchHouseCoverageNote(watchHouseDocuments(house, from, through));
+    if (coverage) notes.push(coverage);
+  }
+  if (unavailable.length) notes.push(`${unavailable.join('·')} ${watchRecentLoad ? '자료 불러오는 중' : '자료 불러오기 실패'}`);
   watchComparison.recent = {filings, counts: watchRecentFilingCounts(filings), hasForm4: !!form4, hasHouse: !!house, note: notes.join(' · ')};
   loadWatchFilingReads(from, through);
   renderWatchRecentList();

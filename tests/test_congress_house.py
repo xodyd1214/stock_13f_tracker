@@ -1,9 +1,63 @@
+from datetime import datetime
+import json
+from pathlib import Path
+import tempfile
 import unittest
+from unittest.mock import MagicMock, patch
 
+import congress_house
 from congress_house import add_row, source_url
 
 
 class CongressHouseTests(unittest.TestCase):
+    def test_refresh_retries_previously_missing_pdf_and_keeps_parsed_cache(self):
+        class FixedDateTime(datetime):
+            @classmethod
+            def now(cls, tz):
+                return cls(2026, 11, 29, tzinfo=tz)
+
+        annual = {"id": "10075701", "kind": "annual", "year": 2026, "filed": "2026-05-15",
+                  "name": "Annual Filer", "district": "PA01"}
+        ptr = {"id": "20036848", "kind": "ptr", "year": 2026, "filed": "2026-11-24",
+               "name": "Daniel Meuser", "district": "PA09"}
+        sale = {"asset": "NVIDIA Corporation", "ticker": "NVDA", "assetType": "ST",
+                "owner": "SP", "value": "$1,001 - $15,000", "traded": "2026-10-27",
+                "action": "S (partial)", "status": "New"}
+        pdf_statuses = iter([404, 200])
+        pdf_attempts = []
+
+        def download(url, timeout):
+            response = congress_house.requests.Response()
+            response.url = url
+            if url == source_url(ptr):
+                response.status_code = next(pdf_statuses)
+            else:
+                response.status_code = 200
+            if url.endswith(".pdf"):
+                pdf_attempts.append((url, response.status_code))
+            response._content = b"fixture"
+            return response
+
+        session = MagicMock()
+        session.__enter__.return_value.get.side_effect = download
+        with tempfile.TemporaryDirectory() as directory:
+            output = Path(directory) / "house.json"
+            with patch.multiple(congress_house, OUTPUT=output, datetime=FixedDateTime), \
+                    patch.object(congress_house.requests, "Session", return_value=session), \
+                    patch.object(congress_house, "read_index", side_effect=lambda _, year:
+                                 [dict(annual), dict(ptr)] if year == 2026 else []), \
+                    patch.object(congress_house, "extract_rows", side_effect=lambda _, filing:
+                                 ([sale], True) if filing["kind"] == "ptr" else ([], True)), \
+                    patch.object(congress_house.time, "sleep"):
+                congress_house.refresh()
+                self.assertFalse(json.loads(output.read_text())["filings"][0]["parsed"])
+                congress_house.refresh()
+                recovered = json.loads(output.read_text())["filings"][0]
+                self.assertTrue(recovered["parsed"])
+                self.assertEqual(recovered["rows"], [sale])
+                congress_house.refresh()
+        self.assertCountEqual(pdf_attempts, [(source_url(ptr), 404), (source_url(ptr), 200), (source_url(annual), 200)])
+
     def test_preserves_owner_asset_type_and_reported_band(self):
         rows = []
         filing = {"kind": "ptr", "filed": "2026-11-05", "year": 2026, "id": "20035662"}

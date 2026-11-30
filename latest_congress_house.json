@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-29",
-  "ptrFrom": "2026-09-01",
+  "asOf": "2026-11-30",
+  "ptrFrom": "2026-09-02",
   "annualYear": 2025,
   "filings": [
     {
@@ -253,8 +253,19 @@
       "filed": "2026-11-24",
       "name": "Daniel Meuser",
       "district": "PA09",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "NVIDIA Corporation - Common Stock",
+          "ticker": "NVDA",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-10-27",
+          "action": "S (partial)",
+          "status": "New"
+        }
+      ]
     },
     {
       "id": "20035776",
@@ -14402,317 +14413,6 @@
           "value": "$1,001 - $15,000",
           "traded": "2026-08-07",
           "action": "P",
-          "status": "New"
-        }
-      ]
-    },
-    {
-      "id": "20035350",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-01",
-      "name": "Steve Cohen",
-      "district": "TN09",
-      "parsed": true,
-      "rows": []
-    },
-    {
-      "id": "20035349",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-01",
-      "name": "Donald Sternoff Beyer Jr",
-      "district": "VA08",
-      "parsed": true,
-      "rows": []
-    },
-    {
-      "id": "20035326",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-01",
-      "name": "Kevin Hern",
-      "district": "OK01",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Adobe Inc. - Common Stock",
-          "ticker": "ADBE",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-14",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Alcon Inc. Ordinary Shares",
-          "ticker": "ALC",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-05",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Anheuser-Busch Inbev SA Sponsored ADR",
-          "ticker": "BUD",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Biogen Inc. - Common Stock",
-          "ticker": "BIIB",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Boeing Company",
-          "ticker": "BA",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-13",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Boeing Company",
-          "ticker": "BA",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-13",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Carrier Global Corporation Common Stock",
-          "ticker": "CARR",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-14",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Colgate-Palmolive Company Common Stock",
-          "ticker": "CL",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-19",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Gap, Inc.",
-          "ticker": "GAP",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-13",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Home Depot, Inc.",
-          "ticker": "HD",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$50,001 - $100,000",
-          "traded": "2026-08-24",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Honeywell Aerospace Inc. - Common Stock",
-          "ticker": "HONA",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-19",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Hormel Foods Corporation Common Stock",
-          "ticker": "HRL",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-13",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "ICON plc - Ordinary Shares",
-          "ticker": "ICLR",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-14",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Kimberly-Clark Corporation - Common Stock",
-          "ticker": "KMB",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Lowe's Companies, Inc. Common Stock",
-          "ticker": "LOW",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-24",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Marsh Common Stock",
-          "ticker": "MRSH",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-24",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Medtronic plc. Ordinary Shares",
-          "ticker": "MDT",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-24",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Microsoft Corporation - Common Stock",
-          "ticker": "MSFT",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-21",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Nike, Inc. Common Stock",
-          "ticker": "NKE",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-13",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Otis Worldwide Corporation Common Stock",
-          "ticker": "OTIS",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-10",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Procter & Gamble Company",
-          "ticker": "PG",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-05",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Procter & Gamble Company",
-          "ticker": "PG",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$50,001 - $100,000",
-          "traded": "2026-08-24",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Solstice Advanced Materials Inc. - Common Stock",
-          "ticker": "SOLS",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-05",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Veralto Corp Common Stock",
-          "ticker": "VLTO",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-10",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Veralto Corp Common Stock",
-          "ticker": "VLTO",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-21",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Veralto Corp Common Stock",
-          "ticker": "VLTO",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-14",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Walt Disney Company",
-          "ticker": "DIS",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-10",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Waters Corporation Common Stock",
-          "ticker": "WAT",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-13",
-          "action": "S",
           "status": "New"
         }
       ]

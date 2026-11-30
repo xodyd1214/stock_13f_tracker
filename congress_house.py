@@ -230,13 +230,15 @@ def refresh(*, reparse=False, reparse_ptr=False):
     with requests.Session() as session:
         session.headers["User-Agent"] = "Alpha13F public disclosures (github.com/xodyd1214/stock_13f_tracker)"
 
-        def download(url):
+        def download(url, *, retry_missing=True):
             for attempt in range(3):
                 try:
                     response = session.get(url, timeout=20)
                     response.raise_for_status()
                     return response.content
-                except requests.RequestException:
+                except requests.RequestException as exc:
+                    if not retry_missing and exc.response is not None and exc.response.status_code == 404:
+                        raise
                     if attempt == 2:
                         raise
                     time.sleep(1 + attempt)
@@ -256,11 +258,13 @@ def refresh(*, reparse=False, reparse_ptr=False):
         for index, filing in enumerate(sorted(selected.values(), key=lambda item: item["filed"], reverse=True), 1):
             previous = cached.get(filing["id"], {})
             should_reparse = reparse or (reparse_ptr and filing["kind"] == "ptr")
-            if not should_reparse and all(previous.get(key) == value for key, value in filing.items()):
+            if not should_reparse and previous.get("parsed") and all(
+                previous.get(key) == value for key, value in filing.items()
+            ):
                 filing.update(parsed=previous["parsed"], rows=previous["rows"])
                 continue
             try:
-                rows, parsed = extract_rows(download(source_url(filing)), filing)
+                rows, parsed = extract_rows(download(source_url(filing), retry_missing=False), filing)
             except requests.HTTPError as exc:
                 if exc.response.status_code != 404:
                     raise
