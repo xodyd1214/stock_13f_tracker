@@ -1,9 +1,60 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-11-30",
-  "ptrFrom": "2026-09-02",
+  "asOf": "2026-12-01",
+  "ptrFrom": "2026-09-03",
   "annualYear": 2025,
   "filings": [
+    {
+      "id": "20037919",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-11-29",
+      "name": "David J. Taylor",
+      "district": "OH02",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Home Depot, Inc.",
+          "ticker": "HD",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-24",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Lam Research Corporation - Common Stock",
+          "ticker": "LRCX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-24",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Procter & Gamble Company",
+          "ticker": "PG",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-24",
+          "action": "S",
+          "status": "New"
+        }
+      ]
+    },
+    {
+      "id": "20036857",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-11-27",
+      "name": "Suzan K. DelBene",
+      "district": "WA01",
+      "parsed": true,
+      "rows": []
+    },
     {
       "id": "20036908",
       "kind": "ptr",
@@ -14351,68 +14402,6 @@
           "value": "$1,001 - $15,000",
           "traded": "2026-08-28",
           "action": "S (partial)",
-          "status": "New"
-        }
-      ]
-    },
-    {
-      "id": "20035367",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-02",
-      "name": "John J Mr McGuire III",
-      "district": "VA05",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Apple Inc. - Common Stock",
-          "ticker": "AAPL",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "NVIDIA Corporation - Common Stock",
-          "ticker": "NVDA",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "P",
-          "status": "New"
-        }
-      ]
-    },
-    {
-      "id": "20035365",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-02",
-      "name": "Michael Rulli",
-      "district": "OH06",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Allstate Corporation",
-          "ticker": "ALL",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-12",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Equinix, Inc. - Common Stock",
-          "ticker": "EQIX",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-07",
-          "action": "P",
           "status": "New"
         }
       ]
