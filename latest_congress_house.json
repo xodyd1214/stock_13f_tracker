@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-01",
-  "ptrFrom": "2026-09-03",
+  "asOf": "2026-12-02",
+  "ptrFrom": "2026-09-04",
   "annualYear": 2025,
   "filings": [
     {
@@ -14380,27 +14380,6 @@
           "owner": "",
           "value": "$1,001 - $15,000",
           "traded": "2026-07-17",
-          "action": "S (partial)",
-          "status": "New"
-        }
-      ]
-    },
-    {
-      "id": "20035370",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-03",
-      "name": "Jonathan Jackson",
-      "district": "IL01",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "ViaSat, Inc. - Common Stock",
-          "ticker": "VSAT",
-          "assetType": "ST",
-          "owner": "JT",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-28",
           "action": "S (partial)",
           "status": "New"
         }
