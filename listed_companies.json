@@ -1213,6 +1213,12 @@
       "NYSE"
     ],
     [
+      1932470,
+      "AgiiPlus Inc.",
+      "AGII",
+      "Nasdaq"
+    ],
+    [
       1439222,
       "AGIOS PHARMACEUTICALS, INC.",
       "AGIO",
@@ -1379,6 +1385,12 @@
       "ARGAN INC",
       "AGX",
       "NYSE"
+    ],
+    [
+      1882198,
+      "Athena Technology Acquisition Corp. II",
+      "AGXI",
+      "Nasdaq"
     ],
     [
       78749,
@@ -11174,7 +11186,7 @@
     ],
     [
       1035201,
-      "CALIFORNIA WATER SERVICE GROUP",
+      "Watermark Utilities",
       "CWT",
       "NYSE"
     ],
@@ -15490,6 +15502,12 @@
       2059033,
       "FIGX Capital Acquisition Corp.",
       "FIGXW",
+      "Nasdaq"
+    ],
+    [
+      1056288,
+      "FEDERATED HERMES, INC.",
+      "FII",
       "Nasdaq"
     ],
     [
@@ -25759,12 +25777,6 @@
       "NYSE"
     ],
     [
-      1333274,
-      "MERCER INTERNATIONAL INC.",
-      "MERC",
-      "Nasdaq"
-    ],
-    [
       2081468,
       "Meshflow Acquisition Corp",
       "MESH",
@@ -28364,7 +28376,7 @@
     ],
     [
       1173420,
-      "NOVAGOLD RESOURCES INC",
+      "NovaGold Corp",
       "NG",
       "NYSE"
     ],
@@ -28619,6 +28631,12 @@
       "Net Lease Office Properties",
       "NLOP",
       "NYSE"
+    ],
+    [
+      1282631,
+      "NETLIST INC",
+      "NLST",
+      "Nasdaq"
     ],
     [
       1043219,
@@ -30632,7 +30650,7 @@
     ],
     [
       1631487,
-      "CollPlant Biotechnologies Ltd",
+      "OptiPhi Computing Ltd.",
       "OPHI",
       "Nasdaq"
     ],
@@ -31621,8 +31639,8 @@
       "NYSE"
     ],
     [
-      319654,
-      "PERMIAN BASIN ROYALTY TRUST",
+      2142855,
+      "PBT Land & Minerals, Inc.",
       "PBT",
       "NYSE"
     ],
@@ -42350,43 +42368,43 @@
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PA",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PH",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PP",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PQ",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PR",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PS",
       "NYSE"
     ],
@@ -42523,12 +42541,6 @@
       "Nasdaq"
     ],
     [
-      1739566,
-      "Utz Brands, Inc.",
-      "UTZ",
-      "NYSE"
-    ],
-    [
       1383151,
       "Invesco DB US Dollar Index Bullish Fund",
       "UUP",
@@ -42652,12 +42664,6 @@
       314808,
       "Valaris Ltd",
       "VAL",
-      "NYSE"
-    ],
-    [
-      314808,
-      "Valaris Ltd",
-      "VAL-WT",
       "NYSE"
     ],
     [
