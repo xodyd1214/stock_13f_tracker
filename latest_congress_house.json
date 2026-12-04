@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-03",
-  "ptrFrom": "2026-09-05",
+  "asOf": "2026-12-04",
+  "ptrFrom": "2026-09-06",
   "annualYear": 2025,
   "filings": [
     {
@@ -14052,107 +14052,6 @@
           "assetType": "EF",
           "owner": "SP",
           "value": "$500,001 - $1,000,000"
-        }
-      ]
-    },
-    {
-      "id": "20035392",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-05",
-      "name": "David J. Taylor",
-      "district": "OH02",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "American Electric Power Company, Inc.",
-          "ticker": "AEP",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "American Electric Power Company, Inc.",
-          "ticker": "AEP",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Amgen Inc. - Common Stock",
-          "ticker": "AMGN",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Amgen Inc. - Common Stock",
-          "ticker": "AMGN",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Broadcom Inc. - Common Stock",
-          "ticker": "AVGO",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Broadcom Inc. - Common Stock",
-          "ticker": "AVGO",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Fifth Third Bancorp - Common Stock",
-          "ticker": "FITB",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Microsoft Corporation - Common Stock",
-          "ticker": "MSFT",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Vertex Pharmaceuticals Incorporated - Common Stock",
-          "ticker": "VRTX",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "S",
-          "status": "New"
         }
       ]
     },
