@@ -5,6 +5,157 @@
   "annualYear": 2025,
   "filings": [
     {
+      "id": "20037958",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "name": "Sam T. Liccardo",
+      "district": "CA16",
+      "parsed": true,
+      "rows": []
+    },
+    {
+      "id": "20037956",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "name": "Thomas Suozzi",
+      "district": "NY03",
+      "parsed": true,
+      "rows": []
+    },
+    {
+      "id": "20037954",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "name": "Max Miller",
+      "district": "OH07",
+      "parsed": true,
+      "rows": []
+    },
+    {
+      "id": "20037952",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "name": "Harriet Hageman",
+      "district": "WY00",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Cisco Systems, Inc. - Common Stock",
+          "ticker": "CSCO",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-24",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "CVS Health Corporation Common Stock",
+          "ticker": "CVS",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-09",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "CVS Health Corporation Common Stock",
+          "ticker": "CVS",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-09",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Eli Lilly and Company Common Stock",
+          "ticker": "LLY",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-17",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "LyondellBasell Industries NV Ordinary Shares Class A",
+          "ticker": "LYB",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-24",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Marvell Technology, Inc. - Common Stock",
+          "ticker": "MRVL",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-17",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Pepsico, Inc.",
+          "ticker": "PEP",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-09",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Pepsico, Inc.",
+          "ticker": "PEP",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-09",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Target Corporation Common Stock",
+          "ticker": "TGT",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-24",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Union Pacific Corporation Common Stock",
+          "ticker": "UNP",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-24",
+          "action": "S (partial)",
+          "status": "New"
+        }
+      ]
+    },
+    {
+      "id": "20036879",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "name": "Sheri Biggs",
+      "district": "SC03",
+      "parsed": true,
+      "rows": []
+    },
+    {
       "id": "20035601",
       "kind": "ptr",
       "year": 2026,

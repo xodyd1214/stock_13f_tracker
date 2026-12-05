@@ -1213,12 +1213,6 @@
       "NYSE"
     ],
     [
-      1932470,
-      "AgiiPlus Inc.",
-      "AGII",
-      "Nasdaq"
-    ],
-    [
       1439222,
       "AGIOS PHARMACEUTICALS, INC.",
       "AGIO",
@@ -5288,7 +5282,7 @@
     ],
     [
       1602409,
-      "FingerMotion, Inc.",
+      "BLUEFLARE, INC.",
       "BFLR",
       "Nasdaq"
     ],
@@ -5721,24 +5715,6 @@
     [
       1406234,
       "Brookfield Infrastructure Partners L.P.",
-      "BIP-PA",
-      "NYSE"
-    ],
-    [
-      1406234,
-      "Brookfield Infrastructure Partners L.P.",
-      "BIP-PB",
-      "NYSE"
-    ],
-    [
-      1788348,
-      "Brookfield Infrastructure Corp",
-      "BIPC",
-      "NYSE"
-    ],
-    [
-      1406234,
-      "Brookfield Infrastructure Partners L.P.",
       "BIPF-PA",
       "NYSE"
     ],
@@ -5867,24 +5843,6 @@
       "BUCKLE INC",
       "BKE",
       "NYSE"
-    ],
-    [
-      2000775,
-      "Vesicor Therapeutics Holdings, Inc.",
-      "BKHA",
-      "Nasdaq"
-    ],
-    [
-      2000775,
-      "Vesicor Therapeutics Holdings, Inc.",
-      "BKHAR",
-      "Nasdaq"
-    ],
-    [
-      2000775,
-      "Vesicor Therapeutics Holdings, Inc.",
-      "BKHAU",
-      "Nasdaq"
     ],
     [
       1820302,
@@ -6259,8 +6217,8 @@
       "NYSE"
     ],
     [
-      1001085,
-      "BROOKFIELD Corp /ON/",
+      2161815,
+      "Brookfield Corp Ltd.",
       "BN",
       "NYSE"
     ],
@@ -10423,6 +10381,12 @@
       "Nasdaq"
     ],
     [
+      721693,
+      "Smart Powerr Corp.",
+      "CREG",
+      "Nasdaq"
+    ],
+    [
       1034957,
       "CRESUD INC",
       "CRESY",
@@ -13495,6 +13459,18 @@
       "Nasdaq"
     ],
     [
+      2088805,
+      "Elroy Air, Inc.",
+      "ELRY",
+      "Nasdaq"
+    ],
+    [
+      2088805,
+      "Elroy Air, Inc.",
+      "ELRYW",
+      "Nasdaq"
+    ],
+    [
       895417,
       "EQUITY LIFESTYLE PROPERTIES INC",
       "ELS",
@@ -14923,6 +14899,12 @@
       "Nasdaq"
     ],
     [
+      2133939,
+      "Football Manager SPAC Inc.",
+      "FBLLU",
+      "Nasdaq"
+    ],
+    [
       811589,
       "FIRST BANCORP /NC/",
       "FBNC",
@@ -15160,6 +15142,12 @@
       1513363,
       "FIDUS INVESTMENT Corp",
       "FDUS",
+      "Nasdaq"
+    ],
+    [
+      2074123,
+      "Foodverse Holding Ltd",
+      "FDVS",
       "Nasdaq"
     ],
     [
@@ -15502,12 +15490,6 @@
       2059033,
       "FIGX Capital Acquisition Corp.",
       "FIGXW",
-      "Nasdaq"
-    ],
-    [
-      1056288,
-      "FEDERATED HERMES, INC.",
-      "FII",
       "Nasdaq"
     ],
     [
@@ -15968,7 +15950,7 @@
     ],
     [
       1602409,
-      "FingerMotion, Inc.",
+      "BLUEFLARE, INC.",
       "FNGR",
       "Nasdaq"
     ],
@@ -21547,24 +21529,6 @@
       "Nasdaq"
     ],
     [
-      2102041,
-      "Inflection Point Acquisition Corp. VI",
-      "IPFX",
-      "Nasdaq"
-    ],
-    [
-      2102041,
-      "Inflection Point Acquisition Corp. VI",
-      "IPFXU",
-      "Nasdaq"
-    ],
-    [
-      2102041,
-      "Inflection Point Acquisition Corp. VI",
-      "IPFXW",
-      "Nasdaq"
-    ],
-    [
       1111928,
       "IPG PHOTONICS CORP",
       "IPGP",
@@ -21656,19 +21620,19 @@
     ],
     [
       2088805,
-      "Inflection Point Acquisition Corp. VII",
+      "Elroy Air, Inc.",
       "IPXG",
       "Nasdaq"
     ],
     [
       2088805,
-      "Inflection Point Acquisition Corp. VII",
+      "Elroy Air, Inc.",
       "IPXGU",
       "Nasdaq"
     ],
     [
       2088805,
-      "Inflection Point Acquisition Corp. VII",
+      "Elroy Air, Inc.",
       "IPXGW",
       "Nasdaq"
     ],
@@ -25145,24 +25109,6 @@
       "MACERICH CO",
       "MAC",
       "NYSE"
-    ],
-    [
-      2016221,
-      "Everli Global Holdings Inc.",
-      "MACI",
-      "Nasdaq"
-    ],
-    [
-      2016221,
-      "Everli Global Holdings Inc.",
-      "MACIU",
-      "Nasdaq"
-    ],
-    [
-      2016221,
-      "Everli Global Holdings Inc.",
-      "MACIW",
-      "Nasdaq"
     ],
     [
       2046117,
@@ -28789,12 +28735,6 @@
       "NYSE"
     ],
     [
-      1266585,
-      "NUVEEN MUNICIPAL HIGH INCOME OPPORTUNITY FUND",
-      "NMZ-RI",
-      "NYSE"
-    ],
-    [
       1865631,
       "NEXTNAV INC.",
       "NN",
@@ -29299,6 +29239,12 @@
       "Nasdaq"
     ],
     [
+      2102713,
+      "Kensington Capital Acquisition Corp. VI",
+      "NTH",
+      "NYSE"
+    ],
+    [
       1979414,
       "NEONC TECHNOLOGIES HOLDINGS, INC.",
       "NTHI",
@@ -29527,8 +29473,8 @@
       "NYSE"
     ],
     [
-      1581804,
-      "Navigator Holdings Ltd.",
+      2152859,
+      "Navigator Gas plc",
       "NVGS",
       "NYSE"
     ],
@@ -34273,6 +34219,12 @@
       "NYSE"
     ],
     [
+      2137779,
+      "Research Alliance Corp V",
+      "RACV",
+      "Nasdaq"
+    ],
+    [
       1949257,
       "Radiopharm Theranostics Ltd",
       "RADX",
@@ -35261,12 +35213,6 @@
       "RLX Technology Inc.",
       "RLX",
       "NYSE"
-    ],
-    [
-      1739410,
-      "Avenzo Therapeutics, Inc.",
-      "RLYB",
-      "Nasdaq"
     ],
     [
       1519401,
@@ -37646,7 +37592,7 @@
     ],
     [
       1621672,
-      "Super League Enterprise, Inc.",
+      "Superplanet, Inc.",
       "SLE",
       "Nasdaq"
     ],
@@ -39262,6 +39208,12 @@
       2012706,
       "Sunrise Realty Trust, Inc.",
       "SUNS",
+      "Nasdaq"
+    ],
+    [
+      1621672,
+      "Superplanet, Inc.",
+      "SUPA",
       "Nasdaq"
     ],
     [
@@ -42368,43 +42320,43 @@
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PA",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PH",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PP",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PQ",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PR",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PS",
       "NYSE"
     ],
@@ -43442,7 +43394,7 @@
     ],
     [
       1590750,
-      "Viridian Therapeutics, Inc.DE",
+      "Viridian Therapeutics, Inc.\\DE",
       "VRDN",
       "Nasdaq"
     ],
