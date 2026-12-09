@@ -1,9 +1,71 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-08",
-  "ptrFrom": "2026-09-10",
+  "asOf": "2026-12-09",
+  "ptrFrom": "2026-09-11",
   "annualYear": 2025,
   "filings": [
+    {
+      "id": "20037987",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-07",
+      "name": "Carol Devine Miller",
+      "district": "WV01",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Chevron Corporation Common Stock",
+          "ticker": "CVX",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-02",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "EOG Resources, Inc. Common Stock",
+          "ticker": "EOG",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-02",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "S&P Global Inc. Common Stock",
+          "ticker": "SPGI",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-02",
+          "action": "P",
+          "status": "New"
+        }
+      ]
+    },
+    {
+      "id": "20037942",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-07",
+      "name": "Daniel Goldman",
+      "district": "NY10",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Taboola.com Ltd. - Ordinary Shares",
+          "ticker": "TBLA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-16",
+          "action": "S",
+          "status": "New"
+        }
+      ]
+    },
     {
       "id": "20037961",
       "kind": "ptr",
@@ -12063,587 +12125,6 @@
           "assetType": "ST",
           "owner": "",
           "value": "$1,001 - $15,000"
-        }
-      ]
-    },
-    {
-      "id": "20035390",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-10",
-      "name": "Gilbert Cisneros",
-      "district": "CA31",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Advanced Micro Devices, Inc.",
-          "ticker": "AMD",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Agios Pharmaceuticals, Inc. - Common Stock",
-          "ticker": "AGIO",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-20",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Amphenol Corporation Common Stock",
-          "ticker": "APH",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "APi Group Corporation Common Stock",
-          "ticker": "APG",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-04",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Applovin Corporation - Class A Common Stock",
-          "ticker": "APP",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Artivion, Inc. Common Stock",
-          "ticker": "AORT",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-20",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "AtriCure, Inc. - Common Stock",
-          "ticker": "ATRC",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-20",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Boston Scientific Corporation Common Stock",
-          "ticker": "BSX",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "CarMax Inc",
-          "ticker": "KMX",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-19",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "CDW Corporation - Common Stock",
-          "ticker": "CDW",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-19",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "CECO Environmental Corp. - Common Stock",
-          "ticker": "CECO",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-20",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Cloudflare, Inc. Class A Common Stock",
-          "ticker": "NET",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Coherent Corp.",
-          "ticker": "COHR",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Coinbase Global, Inc. - Class A Common Stock",
-          "ticker": "COIN",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "CoStar Group, Inc. - Common Stock",
-          "ticker": "CSGP",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-19",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "CrowdStrike Holdings, Inc. - Class A Common Stock",
-          "ticker": "CRWD",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-07",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Crown Castle Inc. Common Stock",
-          "ticker": "CCI",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Dollar Tree, Inc. - Common Stock",
-          "ticker": "DLTR",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-19",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "DoorDash, Inc. - Common Stock",
-          "ticker": "DASH",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-28",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Ducommun Incorporated Common Stock",
-          "ticker": "DCO",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-07",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Eaton Corporation, PLC Ordinary Shares",
-          "ticker": "ETN",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-27",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Electronic Arts Inc. - Common Stock",
-          "ticker": "EA",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-05",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "FirstService Corporation - Common Shares",
-          "ticker": "FSV",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-19",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Globus Medical, Inc. Class A Common Stock",
-          "ticker": "GMED",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-19",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "GoDaddy Inc. Class A Common Stock",
-          "ticker": "GDDY",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Goldman Sachs Group, Inc.",
-          "ticker": "GS",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Horace Mann Educators Corporation Common Stock",
-          "ticker": "HMN",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-20",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Houlihan Lokey, Inc. Class A Common Stock",
-          "ticker": "HLI",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-07",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Insulet Corporation - Common Stock",
-          "ticker": "PODD",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "International Business Machines Corporation Common Stock",
-          "ticker": "IBM",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Intuit Inc. - Common Stock",
-          "ticker": "INTU",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Lamar Advertising Company - Class A Common Stock",
-          "ticker": "LAMR",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-24",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Lamar Advertising Company - Class A Common Stock",
-          "ticker": "LAMR",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-25",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Lamar Advertising Company - Class A Common Stock",
-          "ticker": "LAMR",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-19",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Lamar Advertising Company - Class A Common Stock",
-          "ticker": "LAMR",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-20",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Meta Platforms, Inc. - Class A Common Stock",
-          "ticker": "META",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-20",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Microsoft Corporation - Common Stock",
-          "ticker": "MSFT",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-18",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Moog Inc. Class A Common Stock",
-          "ticker": "MOG.A",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-07",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "NeoGenomics, Inc. - Common Stock",
-          "ticker": "NEO",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-07",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Nike, Inc. Common Stock",
-          "ticker": "NKE",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-27",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "NVIDIA Corporation - Common Stock",
-          "ticker": "NVDA",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "NXP Semiconductors N.V. - Common Stock",
-          "ticker": "NXPI",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-05",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Phreesia, Inc. Common Stock",
-          "ticker": "PHR",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Phreesia, Inc. Common Stock",
-          "ticker": "PHR",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-25",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Quanta Services, Inc. Common Stock",
-          "ticker": "PWR",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-27",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Shake Shack, Inc. Class A Common Stock",
-          "ticker": "SHAK",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-11",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "SK hynix Inc. - American Depositary Shares",
-          "ticker": "SKHY",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-07",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Snowflake Inc. Common Stock",
-          "ticker": "SNOW",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-07",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Sterling Infrastructure, Inc. - Common Stock",
-          "ticker": "STRL",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-07",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Tesla, Inc. - Common Stock",
-          "ticker": "TSLA",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Texas Roadhouse, Inc. - Common Stock",
-          "ticker": "TXRH",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-11",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "The Trade Desk, Inc. - Class A Common Stock",
-          "ticker": "TTD",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Tyler Technologies, Inc. Common Stock",
-          "ticker": "TYL",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Verisk Analytics, Inc. - Common Stock",
-          "ticker": "VRSK",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Walmart Inc. - Common Stock",
-          "ticker": "WMT",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Wheaton Precious Metals Corp Common Shares",
-          "ticker": "WPM",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Workday, Inc. - Class A Common Stock",
-          "ticker": "WDAY",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-18",
-          "action": "P",
-          "status": "New"
         }
       ]
     },
