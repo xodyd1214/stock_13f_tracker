@@ -3,10 +3,10 @@
   "symbols": {
     "AAPL": {
       "cik": "0000320193",
-      "closeDate": "2026-12-08",
-      "close": 354.05,
-      "rsi14": 55.5,
-      "perTtm": 39.43,
+      "closeDate": "2026-12-09",
+      "close": 352.27,
+      "rsi14": 53.42,
+      "perTtm": 39.23,
       "perReason": null,
       "earnings": {
         "eps": 8.98,
@@ -19,10 +19,10 @@
     },
     "AMZN": {
       "cik": "0001018724",
-      "closeDate": "2026-12-08",
-      "close": 259.43,
-      "rsi14": 51.79,
-      "perTtm": 20.97,
+      "closeDate": "2026-12-09",
+      "close": 257.55,
+      "rsi14": 50.27,
+      "perTtm": 20.82,
       "perReason": null,
       "earnings": {
         "eps": 12.37,
@@ -35,10 +35,10 @@
     },
     "AVGO": {
       "cik": "0001730168",
-      "closeDate": "2026-12-08",
-      "close": 312.04,
-      "rsi14": 44.63,
-      "perTtm": 39.8,
+      "closeDate": "2026-12-09",
+      "close": 316.37,
+      "rsi14": 46.22,
+      "perTtm": 40.35,
       "perReason": null,
       "earnings": {
         "eps": 7.84,
@@ -51,10 +51,10 @@
     },
     "GOOGL": {
       "cik": "0001652044",
-      "closeDate": "2026-12-08",
-      "close": 284.55,
-      "rsi14": 45.38,
-      "perTtm": 14.86,
+      "closeDate": "2026-12-09",
+      "close": 282.54,
+      "rsi14": 44.23,
+      "perTtm": 14.75,
       "perReason": null,
       "earnings": {
         "eps": 19.15,
@@ -67,10 +67,10 @@
     },
     "JPM": {
       "cik": "0000019617",
-      "closeDate": "2026-12-08",
-      "close": 311.53,
-      "rsi14": 35.02,
-      "perTtm": 13.07,
+      "closeDate": "2026-12-09",
+      "close": 312.69,
+      "rsi14": 36.55,
+      "perTtm": 13.12,
       "perReason": null,
       "earnings": {
         "eps": 23.84,
@@ -83,10 +83,10 @@
     },
     "META": {
       "cik": "0001326801",
-      "closeDate": "2026-12-08",
-      "close": 660.62,
-      "rsi14": 57.4,
-      "perTtm": 22.54,
+      "closeDate": "2026-12-09",
+      "close": 651.17,
+      "rsi14": 54.57,
+      "perTtm": 22.22,
       "perReason": null,
       "earnings": {
         "eps": 29.31,
@@ -99,10 +99,10 @@
     },
     "MSFT": {
       "cik": "0000789019",
-      "closeDate": "2026-12-08",
-      "close": 476.88,
-      "rsi14": 42.43,
-      "perTtm": 24.9,
+      "closeDate": "2026-12-09",
+      "close": 457.89,
+      "rsi14": 36.48,
+      "perTtm": 23.91,
       "perReason": null,
       "earnings": {
         "eps": 19.15,
@@ -115,26 +115,26 @@
     },
     "NVDA": {
       "cik": "0001045810",
-      "closeDate": "2026-12-08",
-      "close": 129.86,
-      "rsi14": 31.52,
-      "perTtm": 16.42,
+      "closeDate": "2026-12-09",
+      "close": 132.82,
+      "rsi14": 33.78,
+      "perTtm": 14.27,
       "perReason": null,
       "earnings": {
-        "eps": 7.91,
-        "start": "2025-07-28",
-        "end": "2026-07-26",
-        "filed": "2026-08-26",
+        "eps": 9.31,
+        "start": "2025-10-27",
+        "end": "2026-10-25",
+        "filed": "2026-12-09",
         "method": "annual_ytd"
       },
       "epsStatus": "success"
     },
     "TSLA": {
       "cik": "0001318605",
-      "closeDate": "2026-12-08",
-      "close": 364.7,
-      "rsi14": 42.19,
-      "perTtm": 400.77,
+      "closeDate": "2026-12-09",
+      "close": 349.02,
+      "rsi14": 38.35,
+      "perTtm": 383.54,
       "perReason": null,
       "earnings": {
         "eps": 0.91,
@@ -147,10 +147,10 @@
     },
     "WMT": {
       "cik": "0000104169",
-      "closeDate": "2026-12-08",
-      "close": 126.31,
-      "rsi14": 50.99,
-      "perTtm": 48.21,
+      "closeDate": "2026-12-09",
+      "close": 126.22,
+      "rsi14": 50.72,
+      "perTtm": 48.18,
       "perReason": null,
       "earnings": {
         "eps": 2.62,

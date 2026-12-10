@@ -1,9 +1,291 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-09",
-  "ptrFrom": "2026-09-11",
+  "asOf": "2026-12-10",
+  "ptrFrom": "2026-09-12",
   "annualYear": 2025,
   "filings": [
+    {
+      "id": "20037975",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-08",
+      "name": "Steve Cohen",
+      "district": "TN09",
+      "parsed": true,
+      "rows": []
+    },
+    {
+      "id": "20037974",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-08",
+      "name": "John J Mr McGuire III",
+      "district": "VA05",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Amazon.com, Inc. - Common Stock",
+          "ticker": "AMZN",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Broadcom Inc. - Common Stock",
+          "ticker": "AVGO",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-12",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Micron Technology, Inc. - Common Stock",
+          "ticker": "MU",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-12",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Microsoft Corporation - Common Stock",
+          "ticker": "MSFT",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "NVIDIA Corporation - Common Stock",
+          "ticker": "NVDA",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-12",
+          "action": "S (partial)",
+          "status": "New"
+        }
+      ]
+    },
+    {
+      "id": "20037940",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-08",
+      "name": "Maria Elvira Salazar",
+      "district": "FL27",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "3M Company Common Stock",
+          "ticker": "MMM",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "3M Company Common Stock",
+          "ticker": "MMM",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Amazon.com, Inc. - Common Stock",
+          "ticker": "AMZN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Amazon.com, Inc. - Common Stock",
+          "ticker": "AMZN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Apple Inc. - Common Stock",
+          "ticker": "AAPL",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Apple Inc. - Common Stock",
+          "ticker": "AAPL",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Brookfield Renewable Partners L.P. Limited Partnership Units",
+          "ticker": "BEP",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-30",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Corning Incorporated Common Stock",
+          "ticker": "GLW",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-30",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "GE HealthCare Technologies Inc. - Common Stock",
+          "ticker": "GEHC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "GE HealthCare Technologies Inc. - Common Stock",
+          "ticker": "GEHC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Marvell Technology, Inc. - Common Stock",
+          "ticker": "MRVL",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Meta Platforms, Inc. - Class A Common Stock",
+          "ticker": "META",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Meta Platforms, Inc. - Class A Common Stock",
+          "ticker": "META",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-30",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Microsoft Corporation - Common Stock",
+          "ticker": "MSFT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "NVIDIA Corporation - Common Stock",
+          "ticker": "NVDA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-10",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "NVIDIA Corporation - Common Stock",
+          "ticker": "NVDA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-10",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "NVIDIA Corporation - Common Stock",
+          "ticker": "NVDA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-30",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Pfizer, Inc. Common Stock",
+          "ticker": "PFE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Pfizer, Inc. Common Stock",
+          "ticker": "PFE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "W.W. Grainger, Inc. Common Stock",
+          "ticker": "GWW",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "P",
+          "status": "New"
+        }
+      ]
+    },
     {
       "id": "20037987",
       "kind": "ptr",
@@ -128,6 +410,36 @@
           "status": "New"
         }
       ]
+    },
+    {
+      "id": "9116423",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "name": "Harold Dallas Rogers",
+      "district": "KY05",
+      "parsed": false,
+      "rows": []
+    },
+    {
+      "id": "9116422",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "name": "Harold Dallas Rogers",
+      "district": "KY05",
+      "parsed": false,
+      "rows": []
+    },
+    {
+      "id": "9116421",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-03",
+      "name": "Harold Dallas Rogers",
+      "district": "KY05",
+      "parsed": false,
+      "rows": []
     },
     {
       "id": "20037958",
@@ -733,6 +1045,16 @@
       ]
     },
     {
+      "id": "9116426",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-11-30",
+      "name": "Sam T. Liccardo",
+      "district": "CA16",
+      "parsed": false,
+      "rows": []
+    },
+    {
       "id": "20037919",
       "kind": "ptr",
       "year": 2026,
@@ -1045,6 +1367,46 @@
           "status": "New"
         }
       ]
+    },
+    {
+      "id": "9116430",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-11-23",
+      "name": "Diana Harshbarger",
+      "district": "TN01",
+      "parsed": false,
+      "rows": []
+    },
+    {
+      "id": "9116429",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-11-23",
+      "name": "Diana Harshbarger",
+      "district": "TN01",
+      "parsed": false,
+      "rows": []
+    },
+    {
+      "id": "9116428",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-11-23",
+      "name": "Diana Harshbarger",
+      "district": "TN01",
+      "parsed": false,
+      "rows": []
+    },
+    {
+      "id": "9116427",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-11-23",
+      "name": "Diana Harshbarger",
+      "district": "TN01",
+      "parsed": false,
+      "rows": []
     },
     {
       "id": "20035776",
@@ -8389,16 +8751,6 @@
           "value": "$500,001 - $1,000,000"
         }
       ]
-    },
-    {
-      "id": "9116331",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-11",
-      "name": "Diana Harshbarger",
-      "district": "TN01",
-      "parsed": false,
-      "rows": []
     },
     {
       "id": "10074842",
