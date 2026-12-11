@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-10",
-  "ptrFrom": "2026-09-12",
+  "asOf": "2026-12-11",
+  "ptrFrom": "2026-09-13",
   "annualYear": 2025,
   "filings": [
     {
@@ -8589,108 +8589,6 @@
       "district": "WA01",
       "parsed": true,
       "rows": []
-    },
-    {
-      "id": "20035445",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-12",
-      "name": "John W. Rose",
-      "district": "TN06",
-      "parsed": true,
-      "rows": []
-    },
-    {
-      "id": "20035444",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-12",
-      "name": "John W. Rose",
-      "district": "TN06",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Alphabet Inc. - Class A Common Stock",
-          "ticker": "GOOGL",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$250,001 - $500,000",
-          "traded": "2025-06-03",
-          "action": "S",
-          "status": "Amended"
-        }
-      ]
-    },
-    {
-      "id": "20035431",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-12",
-      "name": "Thomas H. Kean Jr",
-      "district": "NJ07",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Alphabet Inc. - Class A Common Stock",
-          "ticker": "GOOGL",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-27",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Amcor plc Ordinary Shares",
-          "ticker": "AMCR",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-10",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Johnson & Johnson Common Stock",
-          "ticker": "JNJ",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-27",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Linde plc - Ordinary Shares",
-          "ticker": "LIN",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-10",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "MasTec, Inc. Common Stock",
-          "ticker": "MTZ",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-21",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Microsoft Corporation - Common Stock",
-          "ticker": "MSFT",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-27",
-          "action": "S (partial)",
-          "status": "New"
-        }
-      ]
     },
     {
       "id": "10075338",
