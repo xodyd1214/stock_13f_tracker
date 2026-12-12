@@ -14,6 +14,7 @@ import time
 from urllib.parse import parse_qs, quote, urlsplit
 
 import requests
+from market_calendar import quote_clock, close_valid_until
 from market_symbols import canonical_symbol, quote_eligible
 
 if sys.platform == "win32":
@@ -26,7 +27,6 @@ PORT = 8080
 HOST = "127.0.0.1"
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 COLLECTOR_TIMEOUT_SECONDS = 3600
-PRICE_MAX_AGE_SECONDS = 24 * 60 * 60
 SYNC_LOCK = threading.Lock()
 SYNC_STATE = {
     "isSyncing": False,
@@ -176,7 +176,8 @@ def _fetch_price(ticker):
             "currency": meta.get("currency"),
             "marketTime": market_time,
             "fetchedAt": fetched_at,
-            "stale": market_time is None or not -300 <= fetched_at - market_time <= PRICE_MAX_AGE_SECONDS,
+            "stale": not quote_clock(market_time, fetched_at),
+            "validUntil": close_valid_until(market_time),
             "source": "Yahoo Finance",
         }
     except (requests.RequestException, ValueError, KeyError, IndexError, TypeError, AttributeError, OverflowError):

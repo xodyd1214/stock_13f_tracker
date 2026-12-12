@@ -6,7 +6,8 @@ import sys
 
 ALLOWED_OUTPUTS = {'live_13f_analytics.json', 'realtime_prices.json', 'latest_macro_indicators.json',
                    'latest_13f_holdings.json', 'latest_form4_recent.json', 'latest_congress_house.json',
-                   'listed_companies.json', 'latest_company_metrics.json'}
+                   'listed_companies.json', 'latest_company_metrics.json', 'latest_form4_insiders.json',
+                   'latest_13d_filings.json', 'latest_13d_status.json', 'data_health.json'}
 
 
 def validate_output(path):
@@ -17,7 +18,7 @@ def validate_output(path):
         raise ValueError(f'Non-finite JSON number: {value}')
     with path.open(encoding='utf-8') as handle:
         value = json.load(handle, parse_constant=reject_constant)
-    expected_type = list if path.name == 'latest_13f_holdings.json' else dict
+    expected_type = list if path.name in ('latest_13f_holdings.json', 'latest_13d_filings.json') else dict
     if not isinstance(value, expected_type) or not value:
         raise ValueError(f'Empty or malformed dataset: {path.name}')
     def validate_numbers(item):
@@ -28,6 +29,18 @@ def validate_output(path):
         elif isinstance(item, list):
             for nested in item: validate_numbers(nested)
     validate_numbers(value)
+    if path.name == 'data_health.json':
+        from data_health import validate_report
+        validate_report(value)
+    if path.name == 'latest_13d_filings.json':
+        from sec_13d_collector import validate_schedule
+        validate_schedule(value)
+    if path.name == 'latest_13d_status.json':
+        from sec_13d_collector import validate_schedule_status
+        validate_schedule_status(value, validate_output(path.with_name('latest_13d_filings.json')))
+    if path.name == 'latest_form4_insiders.json':
+        from sec_form4_archive import validate_archive
+        validate_archive(value)
     if path.name == 'latest_13f_holdings.json' and any(not isinstance(row, dict) or not row.get('guru') for row in value):
         raise ValueError('Dashboard rows require fund identity')
     def nonnegative(number):

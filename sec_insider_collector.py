@@ -3,12 +3,7 @@ from datetime import date
 from decimal import Decimal, InvalidOperation
 import math
 import re
-import time
 import xml.etree.ElementTree as ET
-
-import requests
-
-from data_io import atomic_write_json, load_json
 
 
 KEY_TICKERS = [
@@ -86,10 +81,10 @@ def linked_notes(node, notes):
     return " ".join(notes.get(ref.get("id"), "") for ref in node.findall(".//footnoteId"))
 
 
-def parse_form4_xml(xml_content, accession, filing_date, source_url):
+def parse_form4_xml(xml_content, accession, filing_date, source_url, *, form="4"):
     root = ET.fromstring(xml_content)
-    if root.tag != "ownershipDocument" or field(root, "documentType") != "4":
-        raise ValueError("Expected an original Form 4")
+    if form not in ("4", "4/A") or root.tag != "ownershipDocument" or field(root, "documentType") != form:
+        raise ValueError(f"Expected an SEC Form {form}")
     date.fromisoformat(filing_date)
     cik = field(root, "issuer/issuerCik")
     company = field(root, "issuer/issuerName")
@@ -148,12 +143,13 @@ def parse_form4_xml(xml_content, accession, filing_date, source_url):
         else:
             price_basis = None
         direct_purchase = (
-            sole_officer_or_director and code == "P" and acquired == "A" and ownership == "D"
+            form == "4" and sole_officer_or_director and code == "P" and acquired == "A" and ownership == "D"
             and bool(traded and COMMON_SHARE_TITLE.fullmatch(title))
             and shares is not None and shares > 0 and price is not None and price > 0
             and not plan_mentioned
         )
         rows.append({
+            **({"formType": "4/A"} if form == "4/A" else {}),
             "filingDate": filing_date,
             "transDate": traded,
             "issuerCik": cik.zfill(10),
@@ -191,43 +187,11 @@ def snapshot(rows, *, verified_filings, source_filings, issuer_ciks):
 
 
 def collect():
-    """Publish atomically only after all requested SEC responses have parsed."""
-    tickers = load_json("sec_cik_master.json")
-    rows, seen = [], set()
-    with requests.Session() as session:
-        session.headers["User-Agent"] = "AlphaInsiderTracker xodyd1214@gmail.com"
-
-        def fetch(url):
-            time.sleep(.2)
-            response = session.get(url, timeout=15)
-            response.raise_for_status()
-            return response
-
-        for ticker in KEY_TICKERS:
-            if ticker not in tickers:
-                continue
-            cik = tickers[ticker]["cik"]
-            recent = fetch(f"https://data.sec.gov/submissions/CIK{cik}.json").json()["filings"]["recent"]
-            columns = [recent[key] for key in ("form", "accessionNumber", "filingDate")]
-            if len({len(column) for column in columns}) != 1:
-                raise ValueError(f"Mismatched SEC submission columns for {cik}")
-            filings = [(accession, filed) for form, accession, filed in zip(*columns) if form == "4"]
-            for accession, filed in filings[:15]:
-                if accession in seen:
-                    continue
-                if not re.fullmatch(r"[0-9]{10}-[0-9]{2}-[0-9]{6}", accession):
-                    raise ValueError("Invalid SEC accession")
-                base = f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{accession.replace('-', '')}"
-                raw = fetch(f"{base}/{accession}.txt").content
-                rows.extend(parse_form4_xml(ownership_xml(raw), accession, filed, f"{base}/{accession}-index.htm"))
-                seen.add(accession)
-
-    if not rows:
-        raise ValueError("No Form 4 transactions returned")
-    return snapshot(rows, verified_filings=len(seen), source_filings=len(seen), issuer_ciks=tracked_issuer_ciks(tickers))
+    """Keep legacy callers on the same complete, incremental archive path."""
+    from sec_form4_archive import refresh
+    return refresh()
 
 
 if __name__ == "__main__":
-    result = collect()
-    atomic_write_json("latest_form4_insiders.json", result)
-    print(f"Saved {len(result['transactions'])} transactions from {result['verifiedFilings']} SEC filings.")
+    from sec_form4_archive import main
+    main()

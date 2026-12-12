@@ -263,3 +263,23 @@ class Refresh13FTests(unittest.TestCase):
                 self.assertEqual(archived[3][CIK]['positions'], [['000000001', 20]])
                 self.assertEqual(archived[3][CIK]['sources'][0]['accession'], amendment[2]['accessionNumber'])
                 self.assertEqual(publish.call_args.args[5], archived[3])
+
+    def test_missing_original_backfill_preserves_active_labels_and_restores_comparison(self):
+        from refresh_13f import backfill_historical, rebuild_amended_comparisons
+        june = synthetic(period='06-30-2026', filing='2026-08-10')
+        september = synthetic(number=3, period='09-30-2026', filing='2026-10-28',
+                              value='150', shares='15', voting='15')
+        q3 = resolve_original(september)
+        active = published(q3)
+        client = make_client(june, september)
+        with tempfile.TemporaryDirectory() as directory:
+            work = Path(directory)
+            report, coverage, rows, _ = backfill_historical(client, work, [active], Q2,
+                    {'acquisitionStartedAt': '2026-10-20T00:00:00+00:00'}, [])
+            self.assertEqual(active['reportDate'], Q3)
+            self.assertEqual(rows[0]['shares'], 10)
+            quarters = {(Q2, CIK): (coverage['labels'][0], report['sources']),
+                        (Q3, CIK): (active, source_rows(CIK, NAME, q3))}
+            updates, failed = rebuild_amended_comparisons(client, work, quarters, {}, {CIK: [active]}, {}, [])
+            self.assertFalse(failed)
+            self.assertEqual(updates[Q3, CIK][1]['positions'], [['000000001', 10]])

@@ -15,7 +15,8 @@ import urllib.parse
 import urllib.request
 
 from data_io import atomic_write_json, load_json
-from macro_calendar import CENTRAL, FOMC_URL, FRED_CALENDAR, RELEASES, parse_fomc, parse_fred_calendar, validate_calendar
+from macro_calendar import (BLS_SCHEDULE, CENTRAL, FOMC_URL, FRED_CALENDAR, RELEASES,
+                            parse_bls_schedule, parse_fomc, parse_fred_calendar, validate_calendar)
 
 NY_FED_URL = "https://markets.newyorkfed.org/api/rates/all/latest.json"
 BLS_URL = "https://api.bls.gov/publicAPI/v1/timeseries/data/"
@@ -64,7 +65,7 @@ def _percent(value, digits=2):
 
 def _fetch_text(url, payload=None, accept="application/json"):
     headers = {"Accept": accept}
-    if accept == "application/json" or url == FOMC_URL:
+    if accept == "application/json" or url == FOMC_URL or url.startswith("https://www.bls.gov/"):
         headers["User-Agent"] = "Alpha13F macro collector"
     body = None
     if payload is not None:
@@ -81,7 +82,7 @@ def fetch_json(url, payload=None):
 
 
 def fetch_macro_source(url, payload=None):
-    if url == FOMC_URL or url.startswith(FRED_CALENDAR + "?"):
+    if url == FOMC_URL or url.startswith((FRED_CALENDAR + "?", "https://www.bls.gov/schedule/")):
         return _fetch_text(url, accept="text/html")
     return fetch_json(url, payload)
 
@@ -279,22 +280,51 @@ def collect_release_calendar(previous, now, fetcher):
     urls = {"calendarFomc": FOMC_URL, **{
         key: f"{FRED_CALENDAR}?rid={release_id}" for key, (release_id, _, _) in RELEASES.items()
     }}
-    events, sources = [], {}
+    events, sources, schedules = [], {}, {}
     for key, url in urls.items():
         prior = _trusted_previous(previous, key, url)
+        retained_months = []
         try:
             if key == "calendarFomc":
                 scheduled = parse_fomc(fetcher(url), year)
             else:
-                scheduled = [
-                    event for calendar_year in (year, year + 1)
-                    for event in parse_fred_calendar(fetcher(f"{url}&y={calendar_year}"), calendar_year, key)
-                ]
+                scheduled = []
+                for target in (year, year + 1):
+                    try:
+                        fresh = parse_fred_calendar(fetcher(f"{url}&y={target}"), target, key)
+                    except (OSError, TypeError, ValueError):
+                        fresh = []
+                    if len(fresh) < 12 and (target == year or (now + timedelta(days=95)).year >= target):
+                        if target not in schedules:
+                            try:
+                                schedules[target] = fetcher(BLS_SCHEDULE.format(target))
+                            except (OSError, TypeError, ValueError):
+                                schedules[target] = ""
+                        if schedules[target]:
+                            official = parse_bls_schedule(schedules[target], target, key)
+                            months = {item["date"][:7] for item in official}
+                            fresh = official + [e for e in fresh if e["date"][:7] not in months]
+                    scheduled.extend(fresh)
                 if not scheduled:
-                    raise ValueError("No current or next-year releases published in FRED")
+                    raise ValueError("No releases available from FRED or BLS")
+                # Some annual feeds return HTTP 200 with no next-year rows.
+                # Never discard verified future months on such a response.
+                months = {event["date"][:7] for event in scheduled}
+                if prior:
+                    for event in previous.get("calendar", []):
+                        if (event["source"] == key and event["releaseAt"] > _stamp(now)
+                                and event["date"][:7] not in months):
+                            scheduled.append(event)
+                            retained_months.append(event["date"][:7])
+            if not any(event["releaseAt"] > _stamp(now) for event in scheduled):
+                raise ValueError("No upcoming release dates in the calendar")
             validate_calendar(scheduled)
             events.extend(scheduled)
             sources[key] = _source_meta(url, now, now.date().isoformat())
+            if retained_months:
+                sources[key]["retainedMonths"] = sorted(set(retained_months))
+                sources[key]["lastSuccessAt"] = prior["lastSuccessAt"]
+                sources[key]["asOf"] = prior["asOf"]
         except Exception as exc:
             if prior:
                 try:

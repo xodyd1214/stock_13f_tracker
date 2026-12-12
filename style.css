@@ -4951,3 +4951,59 @@ button.congress-link {
 
 
 
+
+#congressUnparsed[hidden] { display: none; }
+#congressUnparsed[aria-pressed=true] { border-color: var(--warning-orange); }
+
+/* Source dates and the collection clock have different meanings. */
+.data-health {
+  container-type: inline-size;
+  color: var(--text-subdued);
+  font-size: 12px;
+  margin: 0 0 16px;
+  border: 1px solid rgba(255,255,255,.09);
+  background: #181818;
+  border-radius: 9px;
+  font-variant-numeric: tabular-nums;
+}
+.data-health summary {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  list-style: none;
+  cursor: pointer;
+  gap: 6px 16px;
+  padding: 12px 16px;
+}
+.data-health summary::-webkit-details-marker { display: none; }
+.data-health summary strong { color: var(--text-base); font-size: 13px; }
+.health-toggle { margin-left: auto; color: var(--text-near-white); }
+.health-toggle::before { content: '자세히 보기'; }
+.data-health[open] .health-toggle::before { content: '접기'; }
+.health-body { padding: 0 16px 10px; }
+.health-body p { margin: 2px 0 12px; line-height: 1.6; }
+.health-body ul { list-style: none; padding: 0; margin: 0; }
+.health-head, .health-body li {
+  display: grid;
+  grid-template-columns: minmax(172px,1fr) 72px 126px 105px minmax(160px,1.55fr);
+  gap: 6px 12px;
+  align-items: center;
+  line-height: 1.55;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255,255,255,.07);
+}
+.health-head { font-weight: 600; }
+.health-body li strong { color: var(--text-base); }
+.health-level { color: var(--spotify-green); font-weight: 600; }
+.data-health [data-level=error] { color: var(--negative-red); }
+.health-level[data-level=partial] { color: var(--warning-orange); }
+.health-level[data-level=saved] { color: #8dbbfc; }
+.health-verified span, .health-date span { display: none; }
+@container (max-width: 770px) {
+  .health-head { display: none; }
+  .health-body li { grid-template-columns: 1fr auto; gap: 3px 6px; }
+  .health-verified, .health-date, .health-note { grid-column: 1 / -1; }
+  .health-verified span, .health-date span { display: inline; }
+  .health-note { color: var(--text-near-white); }
+  #healthSummary { order: 3; width: 100%; line-height: 1.6; }
+}

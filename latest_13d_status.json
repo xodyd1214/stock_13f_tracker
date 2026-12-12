@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-12T20:59:14Z",
+  "checkedThrough": "2026-12-12",
+  "tracked": 12,
+  "checked": 12,
+  "trackedCiks": 17,
+  "checkedCiks": 17,
+  "index": {
+    "asOf": "2026-12-12",
+    "matched": 30
+  },
+  "13D": {
+    "expected": 87,
+    "verified": 87
+  },
+  "13G": {
+    "expected": 26,
+    "verified": 26
+  },
+  "accessionsSha256": "7d740869a51f600f49877d28509a0f4a2b51b2e9ded0f52a38ff81adaaf9e09c",
+  "subjectOnly": 3
+}

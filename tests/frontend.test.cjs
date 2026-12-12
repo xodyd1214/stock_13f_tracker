@@ -1016,3 +1016,27 @@ test('SH units cannot bypass explicit option and warrant class or ticker markers
   assert.equal(c.GURU_DATABASE.A.holdings[0].cusip,'464287226');
   assert.equal(c.GURU_DATABASE.A.holdings[0].curPrice,null);
 });
+
+test('a verified close spans the weekend but expires when the next session closes', () => {
+  const ctx = context([]);
+  const info = {price: 12, marketTime: Date.parse('2026-12-11T21:00:00Z')/1000,
+    validUntil: Date.parse('2026-12-14T21:00:00Z')/1000};
+  assert.equal(ctx.quoteStatus(info, Date.parse('2026-12-13T22:00:00Z')), 'fresh');
+  assert.equal(ctx.quoteStatus(info, info.validUntil * 1000), 'stale');
+  assert.equal(ctx.quoteStatus({...info, stale: true}, Date.parse('2026-12-12T12:00:00Z')), 'stale');
+});
+
+test('health panel distinguishes a filing date from a check date and detects a stopped job', () => {
+  const elements = {healthRows: {replaceChildren() {}}, healthSummary: {dataset: {}}};
+  const c = context(['renderDataHealth'], {document: {getElementById: key => elements[key]}});
+  const now = new Date(NOW).toISOString();
+  const report = {checkedAt: now, datasets: {direct: {name: 'Form 4', status: 'ok', asOf: '2026-10-10',
+    lastSuccessAt: now, detail: '<script>'}}};
+  c.renderDataHealth(report, NOW);
+  assert.match(elements.healthRows.innerHTML, /2026-10-10/);
+  assert.match(elements.healthRows.innerHTML, /2026-11-05 14:00/);
+  assert.doesNotMatch(elements.healthRows.innerHTML, /<script>/);
+  c.renderDataHealth(report, NOW + 41 * 3600000);
+  assert.match(elements.healthSummary.textContent, /자동 점검 지연/);
+  assert.equal(elements.healthSummary.dataset.level, 'error');
+});

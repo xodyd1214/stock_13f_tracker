@@ -23,7 +23,13 @@ jobs:
         with:
           python-version: '3.10'
       - name: Install dependencies
-        run: python -m pip install requests 'pdfplumber>=0.11,<0.12'
+        run: |
+          python -m pip install requests 'pdfplumber>=0.11,<0.12'
+          python -m pip install --only-binary=:all: 'tesserocr>=2.8,<3' 'numpy>=1.24,<3'
+          if ! test -f /usr/share/tesseract-ocr/5/tessdata/eng.traineddata; then
+            sudo apt-get update
+            sudo apt-get install -y tesseract-ocr-eng
+          fi
       - name: Run offline regression tests
         run: python -m unittest discover -s tests -v
       - name: Run frontend regression tests
@@ -55,6 +61,15 @@ jobs:
         id: form4_recent
         continue-on-error: true
         run: python sec_form4_recent.py
+      - name: Reconcile core issuer Form 4 transactions
+        id: form4_archive
+        continue-on-error: true
+        run: python sec_form4_archive.py
+      - name: Reconcile Schedule 13D and 13G against SEC reports
+        id: schedule13
+        if: github.event.schedule != '30 6 * * *'
+        continue-on-error: true
+        run: python sec_13d_collector.py
       - name: Refresh U.S. House financial disclosures
         id: congress_house
         if: github.event.schedule != '30 6 * * *'
@@ -67,16 +82,29 @@ jobs:
         continue-on-error: true
         run: python company_metrics.py
 
-      # latest_13f_holdings.csv is a retained legacy snapshot, not regenerated or
-      # published by this workflow. Use the dashboard CSV export for current data.
-      # Preserve the historical Form 4 and 13D/13G files. The recent Form 4
-      # snapshot is reconciled independently from the legacy collectors.
+      - name: Verify freshness and coverage independently
+        id: health
+        if: ${{ !cancelled() && (steps.form13f.outcome == 'success' || steps.form13f.outcome == 'failure') }}
+        continue-on-error: true
+        env:
+          COLLECTOR_RESULTS: >-
+            {"form13f":"${{ steps.form13f.outcome }}",
+             "prices":"${{ steps.prices.outcome }}",
+             "macro":"${{ steps.macro.outcome }}",
+             "form4_recent":"${{ steps.form4_recent.outcome }}",
+             "form4_archive":"${{ steps.form4_archive.outcome }}",
+             "schedule13":"${{ steps.schedule13.outcome }}",
+             "congress_house":"${{ steps.congress_house.outcome }}",
+             "company_metrics":"${{ steps.company_metrics.outcome }}"}
+        run: python data_health.py --publish
+
       - name: Validate and publish only changed safe datasets
         if: ${{ !cancelled() && (steps.form13f.outcome == 'success' || steps.form13f.outcome == 'failure') }}
         shell: bash
         run: |
           set -euo pipefail
-          outputs=(realtime_prices.json latest_company_metrics.json latest_macro_indicators.json latest_form4_recent.json latest_congress_house.json listed_companies.json)
+          outputs=(realtime_prices.json latest_company_metrics.json latest_macro_indicators.json latest_form4_recent.json latest_congress_house.json listed_companies.json
+                   latest_form4_insiders.json latest_13d_filings.json latest_13d_status.json data_health.json)
           changed=()
           for file in "${outputs[@]}"; do
             if [[ -n "$(git status --porcelain -- "$file")" ]]; then
@@ -99,7 +127,7 @@ jobs:
           git push
 
       - name: Report partial collection failure
-        if: ${{ always() && (steps.form13f.outcome == 'failure' || steps.prices.outcome == 'failure' || steps.company_metrics.outcome == 'failure' || steps.macro.outcome == 'failure' || steps.form4_recent.outcome == 'failure' || steps.congress_house.outcome == 'failure') }}
+        if: ${{ always() && (steps.form13f.outcome == 'failure' || steps.prices.outcome == 'failure' || steps.company_metrics.outcome == 'failure' || steps.macro.outcome == 'failure' || steps.form4_recent.outcome == 'failure' || steps.congress_house.outcome == 'failure' || steps.form4_archive.outcome == 'failure' || steps.schedule13.outcome == 'failure' || steps.health.outcome == 'failure') }}
         run: |
           echo '::error::One or more collectors failed or returned partial/stale data. Successful validated updates were retained; review collector logs.'
           exit 1

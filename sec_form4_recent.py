@@ -185,7 +185,8 @@ def header_field(header, label):
     return match[1].decode("ascii").strip() if match else ""
 
 
-def filing_findings(get, accession, candidate, issuers, day, rebuilt_index):
+def read_filing(get, accession, candidate, day, rebuilt_index):
+    """Check the same accession, type and effective filing date in both views."""
     form, filed, ciks = candidate
     for cik in ciks:
         path = filing_path(cik, accession)
@@ -215,6 +216,12 @@ def filing_findings(get, accession, candidate, issuers, day, rebuilt_index):
     root = ET.fromstring(xml)
     if root.tag != "ownershipDocument" or field(root, "documentType") != form:
         raise ValueError(f"Unexpected ownership document type: {accession}")
+    return header, root, xml, filed, SEC + path + "-index.htm"
+
+
+def filing_findings(get, accession, candidate, issuers, day, rebuilt_index):
+    form = candidate[0]
+    header, root, xml, filed, url = read_filing(get, accession, candidate, day, rebuilt_index)
     issuer = str(int(field(root, "issuer/issuerCik")))
     if issuer not in issuers or FUND_FILE_NUMBER.search(header):
         return [], []
@@ -229,7 +236,7 @@ def filing_findings(get, accession, candidate, issuers, day, rebuilt_index):
         # throughout this bounded snapshot instead of guessing the original.
         return [], [[issuer.zfill(10), name.casefold(), original_date] for name in names]
 
-    rows = parse_form4_xml(xml, accession, filed, SEC + path + "-index.htm")
+    rows = parse_form4_xml(xml, accession, filed, url)
     return [row for row in rows if row["directInsiderPurchase"]], []
 
 
@@ -394,27 +401,31 @@ def validate_recent_snapshot(snapshot):
     require(snapshot.get("transactions") == compile_transactions(days))
 
 
+def edgar_getter(session):
+    session.headers["User-Agent"] = "AlphaInsiderTracker xodyd1214@gmail.com"
+
+    def get(path):
+        for attempt in range(3):
+            time.sleep(.25)
+            with session.get(SEC + path, timeout=(8, 35), stream=True) as response:
+                if response.status_code == 404:
+                    raise FileNotFoundError(path)
+                if response.status_code in (429, 500, 502, 503, 504) and attempt < 2:
+                    time.sleep(15 * (attempt + 1))
+                    continue
+                response.raise_for_status()
+                payload = bytearray()
+                for chunk in response.iter_content(65536):
+                    payload.extend(chunk)
+                    if len(payload) > MAX_RESPONSE_BYTES:
+                        raise ValueError(f"Oversized EDGAR response: {path}")
+                return bytes(payload)
+    return get
+
+
 def main():
     with requests.Session() as session:
-        session.headers["User-Agent"] = "AlphaInsiderTracker xodyd1214@gmail.com"
-
-        def get(path):
-            for attempt in range(3):
-                time.sleep(.2)
-                with session.get(SEC + path, timeout=(8, 35), stream=True) as response:
-                    if response.status_code == 404:
-                        raise FileNotFoundError(path)
-                    if response.status_code in (429, 500, 502, 503, 504) and attempt < 2:
-                        time.sleep(15 * (attempt + 1))
-                        continue
-                    response.raise_for_status()
-                    payload = bytearray()
-                    for chunk in response.iter_content(65536):
-                        payload.extend(chunk)
-                        if len(payload) > MAX_RESPONSE_BYTES:
-                            raise ValueError(f"Oversized EDGAR response: {path}")
-                    return bytes(payload)
-
+        get = edgar_getter(session)
         cutoff = datetime.now(ZoneInfo("America/New_York")).date() - timedelta(days=1)
         previous = load_json(OUTPUT)
         listings = listed_companies(get)

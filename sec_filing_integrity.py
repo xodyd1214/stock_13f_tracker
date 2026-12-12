@@ -16,6 +16,16 @@ class IntegrityError(ValueError):
     pass
 
 
+def reviewed_summary_delta(accession, hashes, count, total, detail):
+    # The SEC cover reports $1 more than the 74 XML positions. Only these exact
+    # two original documents were reviewed. Never prorate or alter a holding.
+    if (accession == '0000905567-26-000003' and (count, total, detail) == (74, 8089240585, 8089240584)
+            and hashes.get('primarySha256') == '375972b53bdcdd74983850f7f47a6ebbdcf2794b1910b02106d8d72a109afebe'
+            and hashes.get('tableSha256') == '19a1cdd9217d9a38a80934e8ac4fe90b8cc468302cb7b170f14285e9baa64815'):
+        return 1
+    return 0
+
+
 def _fail(message):
     raise IntegrityError(message)
 
@@ -228,7 +238,9 @@ def reconcile_filing(primary_bytes, table_bytes, expected_metadata, primary_url,
                     'accession': accession, 'primaryUrl': primary_url, 'tableUrl': table_url,
                     'sourceUnits': 'USD' if multiplier == 1 else 'THOUSANDS_USD', **hashes})
         rows.append(row)
-    if count != len(rows) or total != sum(r['sourceReportedValue'] for r in rows):
+    detail = sum(r['sourceReportedValue'] for r in rows)
+    delta = reviewed_summary_delta(accession, hashes, count, total, detail)
+    if count != len(rows) or total != detail + delta:
         _fail('Primary summary count/value does not match information table')
     if report_type == '13F NOTICE' and rows:
         _fail('Notice cannot contain holdings')
@@ -240,12 +252,14 @@ def reconcile_filing(primary_bytes, table_bytes, expected_metadata, primary_url,
               'filingDate': filing_date.isoformat(), 'acceptanceDateTime': expected.get('acceptanceDateTime'),
               'reportType': report_type, 'isAmendment': amendment, 'sourceIsAmendment': raw_amendment, 'amendmentNumber': number,
               'amendmentType': kind, 'rows': rows, 'sourceUnits': 'USD' if multiplier == 1 else 'THOUSANDS_USD',
-              'valueMultiplier': multiplier, 'sourceReportedValue': total, 'valueUsd': total * multiplier,
+              'valueMultiplier': multiplier, 'sourceReportedValue': total, 'valueUsd': detail * multiplier,
               'sourceEntryCount': count, 'primaryUrl': primary_url, 'tableUrl': table_url,
               'confidentialDisclosures': disclosures, **hashes}
     if result['acceptanceDateTime'] is not None:
         _acceptance(result)
-    result.update({'schemaVersion': 3, 'reconciliationStatus': 'matched', 'period': result['reportDate'],
+    if delta:
+        result['summaryDifferenceUsd'] = delta
+    result.update({'schemaVersion': 3, 'reconciliationStatus': 'reviewed_difference' if delta else 'matched', 'period': result['reportDate'],
                    'filerName': _text(cover, 'filingManager/name', False), 'accessionNumber': accession,
                    'reportedValueUSD': result['valueUsd'], 'sourceValueUnit': result['sourceUnits'],
                    'tableEntryTotal': count, 'tableValueTotalRaw': _raw(summary, 'tableValueTotal')})
@@ -378,7 +392,10 @@ def resolve_period_snapshot(filings, required_accessions, share_class_policy=Non
     for number, filing in enumerate(entries):
         if filing['amendmentNumber'] != number:
             _fail('Gapped or out-of-order amendment sequence')
-        if filing['sourceEntryCount'] != len(filing['rows']) or filing['sourceReportedValue'] != sum(r['sourceReportedValue'] for r in filing['rows']) or filing['valueUsd'] != sum(r['valueUsd'] for r in filing['rows']):
+        detail = sum(r['sourceReportedValue'] for r in filing['rows'])
+        delta = reviewed_summary_delta(filing['accession'], filing, filing['sourceEntryCount'], filing['sourceReportedValue'], detail)
+        if (filing['sourceEntryCount'] != len(filing['rows']) or filing['sourceReportedValue'] != detail + delta
+                or filing.get('summaryDifferenceUsd', 0) != delta or filing['valueUsd'] != sum(r['valueUsd'] for r in filing['rows'])):
             _fail('Unreconciled component summary')
     start = 0
     seen_addition = False

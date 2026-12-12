@@ -151,7 +151,8 @@ def source_rows(cik, name, snapshot):
         {'cik': cik, 'legalName': name, 'period': snapshot['reportDate'], 'filingDate': item['filingDate'],
          'accession': item['accession'], 'sourceUrl': item['tableUrl'], 'primarySourceUrl': item['primaryUrl'],
          'form': item['form'], 'amendmentType': item['amendmentType'], 'amendmentNumber': item['amendmentNumber'],
-         'tableSha256': item['tableSha256'], 'primarySha256': item['primarySha256']}
+         'tableSha256': item['tableSha256'], 'primarySha256': item['primarySha256'],
+         **({'summaryDifferenceUsd': item['summaryDifferenceUsd']} if item.get('summaryDifferenceUsd') else {})}
         for item in snapshot['components']
     ]
 
@@ -254,6 +255,24 @@ def refresh_historical(client, evidence_dir, labels, period, archive_manifest, a
     return manifest, {'labels': labels}, holdings, {cik: comparison} if comparison else {}
 
 
+def backfill_historical(client, evidence_dir, labels, period, archive_manifest, policy):
+    """An original filing can predate the manager's first verified snapshot."""
+    cik, name = labels[0]['cik'], labels[0]['legalName']
+    spec = {'cik': cik, 'label': name, 'reportPeriods': [period], 'scopedArchives': True}
+    filings, evidence = acquire_filings(client, evidence_dir / f'{cik}-{period}', spec, policy)
+    snapshot = resolve(filings, period, policy)
+    check(not snapshot['classificationSummary']['unresolved_share_class']['rowCount'],
+          'Historical share class requires review')
+    safe_numbers(snapshot)
+    holdings = snapshot_holdings(snapshot, name, [label['label'] for label in labels], policy)
+    sources = source_rows(cik, name, snapshot)
+    aliases = deepcopy(labels)
+    update_labels(aliases, snapshot, holdings, sources)
+    manifest = {'sources': sources, 'lastChecked': max(evidence.times).isoformat(),
+                'preparedAt': clock().isoformat(), 'acquisitionStartedAt': archive_manifest['acquisitionStartedAt']}
+    return manifest, {'labels': aliases}, holdings, {}
+
+
 def published_quarters(archives, cached_artifacts, active_labels, active_sources, historical_snapshots):
     quarters, saved = {}, {}
     for period, (labels, artifact) in archives.items():
@@ -299,11 +318,12 @@ def rebuild_amended_comparisons(client, evidence_dir, quarters, archived, active
         if client.stopped or client.retry_blocked or client.budget_exhausted:
             break
         prior = quarters.get((previous_quarter(period), cik))
-        if not prior or max(len(current[0]['sourceAccessions']), len(prior[0]['sourceAccessions'])) < 2:
+        if not prior:
             continue
         is_active = cik in active and active[cik][0]['reportDate'] == period
         saved = archived.get((period, cik))
         existing = comparisons.get(cik) if is_active else saved
+        # A restored original can fill an empty comparison even without a 13F-HR/A.
         accessions = current[0]['sourceAccessions']
         previous_accessions = {source['accession'] for source in prior[1]}
         stale = existing and {source['accession'] for source in existing['sources']} != previous_accessions
@@ -446,8 +466,10 @@ def refresh(sec_data, evidence_dir, client):
                 continue
             archived_labels, artifact = archives[old_period]
             aliases = archived_labels.get(cik)
-            if not aliases or not any(row['reportDate'] == old_period and row['form'] == '13F-HR/A'
-                                      and row['accessionNumber'] not in aliases[0]['sourceAccessions'] for row in filings):
+            if not any(row['reportDate'] == old_period and (
+                    (not aliases and row['form'] == '13F-HR') or
+                    (aliases and row['form'] == '13F-HR/A' and row['accessionNumber'] not in aliases[0]['sourceAccessions']))
+                    for row in filings):
                 continue
             try:
                 if old_period not in cached_artifacts:
@@ -455,15 +477,18 @@ def refresh(sec_data, evidence_dir, client):
                     cached_artifacts[old_period] = (artifact('manifest.json'),
                                                    {item['cik']: item for item in prior['managers']})
                 prior_manifest, prior_comparisons = cached_artifacts[old_period]
-                amended = refresh_historical(client, evidence_dir, aliases, old_period, prior_manifest,
-                                             prior_comparisons.get(cik), policy)
+                if aliases:
+                    amended = refresh_historical(client, evidence_dir, aliases, old_period, prior_manifest,
+                                                 prior_comparisons.get(cik), policy)
+                else:
+                    amended = backfill_historical(client, evidence_dir, labels, old_period, prior_manifest, policy)
             except (ValueError, OSError, KeyError, TypeError) as error:
                 print(f'{cik} {current["legalName"]}: {old_period} amendment: {error}. Keeping archived snapshot.', flush=True)
                 failed += 1
             else:
                 historical_snapshots.append(amended)
                 amended_sources[old_period, cik] = {source['accession'] for source in amended[0]['sources']}
-                print(f'{cik} {current["legalName"]}: archived {old_period} amendment verified', flush=True)
+                print(f'{cik} {current["legalName"]}: archived {old_period} filing verified', flush=True)
             if client.stopped or client.retry_blocked or client.budget_exhausted:
                 break
         if client.stopped or client.retry_blocked or client.budget_exhausted:

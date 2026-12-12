@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-12T21:11:11Z",
+  "datasets": {
+    "form13f": {
+      "asOf": "2026-09-30",
+      "detail": "41/42곳 반영 · 비교 41곳 · 보유표 없는 통지 1곳",
+      "issue": "",
+      "status": "ok",
+      "archived": {
+        "2026-06-30": 42,
+        "2026-09-30": 41
+      },
+      "name": "Form 13F",
+      "lastSuccessAt": "2026-12-12T21:11:11Z"
+    },
+    "direct": {
+      "asOf": "2026-12-11",
+      "detail": "최근 30일 · 매수 1,417건",
+      "issue": "",
+      "status": "ok",
+      "name": "Form 4 · 직접 매수",
+      "lastSuccessAt": "2026-12-12T21:11:11Z"
+    },
+    "archive": {
+      "asOf": "2026-12-11",
+      "detail": "104개사 · 공시 971건 검증",
+      "issue": "",
+      "status": "ok",
+      "name": "Form 4 · 주요 기업 전체 거래",
+      "lastSuccessAt": "2026-12-12T21:11:11Z"
+    },
+    "listings": {
+      "asOf": "2026-12-11",
+      "detail": "6,042개 기업 · 7,639종목",
+      "issue": "",
+      "status": "ok",
+      "name": "미국 상장 종목",
+      "lastSuccessAt": "2026-12-12T21:11:11Z"
+    },
+    "13D": {
+      "asOf": "2026-12-11",
+      "detail": "12개 그룹 · 87건 검증",
+      "issue": "",
+      "status": "ok",
+      "name": "Schedule 13D",
+      "lastSuccessAt": "2026-12-12T21:11:11Z"
+    },
+    "13G": {
+      "asOf": "2026-11-16",
+      "detail": "12개 그룹 · 26건 검증",
+      "issue": "",
+      "status": "ok",
+      "name": "Schedule 13G",
+      "lastSuccessAt": "2026-12-12T21:11:11Z"
+    },
+    "ptr": {
+      "asOf": "2026-12-12",
+      "detail": "원문 119건 · 일부 판독 4건 · 미확정 1건",
+      "issue": "",
+      "status": "partial",
+      "name": "미국 하원 · 매매",
+      "lastSuccessAt": "2026-12-12T21:11:11Z"
+    },
+    "annual": {
+      "asOf": "2025년분",
+      "detail": "원문 426건 · 일부 판독 10건 · 미확정 8건",
+      "issue": "",
+      "status": "partial",
+      "name": "미국 하원 · 연례 보유",
+      "lastSuccessAt": "2026-12-12T21:11:11Z"
+    },
+    "prices": {
+      "asOf": "2026-12-11",
+      "detail": "58/58종목 · 미국 거래일 기준",
+      "issue": "",
+      "status": "ok",
+      "name": "미국 주식 시세",
+      "lastSuccessAt": "2026-12-12T21:11:11Z"
+    },
+    "company": {
+      "asOf": "2026-12-11",
+      "detail": "10/10종목 기준일 확인",
+      "issue": "",
+      "status": "ok",
+      "name": "관심 기업 · PER / RSI",
+      "lastSuccessAt": "2026-12-12T21:11:11Z"
+    },
+    "macro": {
+      "asOf": "2026-12-12",
+      "detail": "11/11개 지표·시계열 수집",
+      "issue": "",
+      "status": "ok",
+      "name": "거시경제 지표",
+      "lastSuccessAt": "2026-12-12T21:11:11Z"
+    },
+    "calendar": {
+      "asOf": "2027-01-08",
+      "detail": "향후 90일 7건 · 저장 일정 6건",
+      "issue": "",
+      "status": "saved",
+      "sourceVerifiedAt": "2026-12-12T20:57:53Z",
+      "name": "경제 발표 일정",
+      "lastSuccessAt": "2026-12-12T21:11:11Z"
+    }
+  }
+}

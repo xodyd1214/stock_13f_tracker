@@ -291,8 +291,10 @@ function quoteStatus(info, now = Date.now()) {
   if (!Number.isFinite(info.marketTime) || info.marketTime <= 0) return 'undated';
   const age = now / 1000 - info.marketTime;
   if (age < -300) return 'invalid-time';
-  // Match the API/collector's conservative 24-hour window. No assumed market calendar.
-  if (info.stale === true || age > 24 * 3600) return 'stale';
+  // Only verified closes carry the next regular session's expiry.
+  const horizon = info.validUntil - info.marketTime;
+  const closing = Number.isFinite(info.validUntil) && horizon > 0 && horizon <= 5 * 86400;
+  if (info.stale === true || (closing ? now / 1000 >= info.validUntil : age > 86400)) return 'stale';
   return 'fresh';
 }
 
@@ -432,7 +434,7 @@ function quoteFreshness(info) {
   const time = new Date(info.marketTime * 1000);
   if (!Number.isFinite(time.getTime())) return '시세 관측시각 미확인';
   const age = Date.now() / 1000 - info.marketTime;
-  const prefix = age < -300 ? '미래 관측시각 오류 · ' : info.stale === true || age > 24 * 3600 ? '과거 시세 · ' : '';
+  const prefix = age < -300 ? '미래 관측시각 오류 · ' : (info.stale === true || (info.validUntil ? Date.now() / 1000 >= info.validUntil : age > 86400)) ? '과거 시세 · ' : info.validUntil ? '최근 종가 · ' : '';
   return `${prefix}${time.toISOString().replace('T', ' ').slice(0, 16)} UTC`;
 }
 
@@ -497,6 +499,7 @@ const state = {
 };
 
 document.addEventListener("DOMContentLoaded", () => {
+  if (document.getElementById("dataHealth")) loadDataHealth();
   initFirebase();
   setupEventListeners();
   initMobileInteractions();
@@ -2206,6 +2209,12 @@ function setupEventListeners() {
     congressLimit = 40;
     renderCongress();
   };
+  document.getElementById("congressUnparsed").onclick = event => {
+    const button = event.currentTarget;
+    button.setAttribute("aria-pressed", String(button.getAttribute("aria-pressed") !== "true"));
+    congressLimit = 40;
+    renderCongress();
+  };
   document.getElementById("congressSearch").oninput = () => {
     congressLimit = 40;
     renderCongress();
@@ -2418,7 +2427,7 @@ async function switchFilingMode(filingType) {
     filingType === "CONGRESS" ? "미 하원 공식 공시 데이터" :
     filingType === "WATCHLIST" ? "SEC · 미 하원 공시 데이터" : "SEC 공식 공시 데이터";
   if (headerQuarter) headerQuarter.title = {
-    MACRO: "연준과 FRED 발표 일정",
+    MACRO: "연준·BLS·FRED 발표 일정",
     CONGRESS: "하원 사무처 금융 공시",
     WATCHLIST: "미국 거래소 상장 목록",
     "13F": "SEC Form 13F 분기 말일 기준 보유 현황",
@@ -2515,7 +2524,7 @@ async function switchFilingMode(filingType) {
     if (headerName) headerName.innerText = 'Schedule 13D 대량 보유 공시';
     if (headerFund) headerFund.innerText = '지분 5% 초과 보유';
     if (headerQuarter) headerQuarter.innerText = '최초 신고 · 통상 5영업일 이내';
-    if (headerDesc) headerDesc.innerText = '신고자의 지분율과 보유 목적은 SEC 원문에서 확인할 수 있습니다.';
+    if (headerDesc) headerDesc.innerText = '추적 중인 12개 투자자 그룹의 2026년 이후 신고와 이전 보관분을 표시합니다. 정정 공시도 포함합니다.';
     if (ctrl13F) ctrl13F.style.display = "flex";
     if (ctrlF4) ctrlF4.style.display = "none";
     if (v13D) v13D.style.display = "flex";
@@ -2532,7 +2541,7 @@ async function switchFilingMode(filingType) {
     if (headerName) headerName.innerText = 'Schedule 13G 단순 대량 보유 공시';
     if (headerFund) headerFund.innerText = '간소화된 대량 보유 공시';
     if (headerQuarter) headerQuarter.innerText = '신고자 유형별 요건 적용';
-    if (headerDesc) headerDesc.innerText = '신고자와 신고 기준일, 해당 증권의 지분율을 함께 확인할 수 있습니다.';
+    if (headerDesc) headerDesc.innerText = '추적 중인 12개 투자자 그룹의 2026년 이후 신고와 이전 보관분을 표시합니다. 정정 공시도 포함합니다.';
     if (ctrl13F) ctrl13F.style.display = "flex";
     if (ctrlF4) ctrlF4.style.display = "none";
     if (v13D) v13D.style.display = "flex";
@@ -2601,7 +2610,7 @@ function summarizeCongressTickers(filings, through) {
     if (filing.kind !== "ptr" || filing.filed < from || filing.filed > through) continue;
     const reporter = `${filing.district}:${filing.name.trim().toLowerCase()}`;
     for (const row of filing.rows) {
-      if (row.status !== "New" || row.assetType !== "ST" || !row.ticker.trim() || row.action === "E") continue;
+      if (!["New", "스캔 원문 확인", "스캔 판독"].includes(row.status) || row.assetType !== "ST" || !row.ticker.trim() || row.action === "E") continue;
       const ticker = row.ticker.trim().toUpperCase();
       if (!tickers.has(ticker)) tickers.set(ticker, { buy: new Set(), sell: new Set() });
       const counts = tickers.get(ticker);
@@ -2676,6 +2685,10 @@ async function loadAndRenderCongress() {
 function renderCongress() {
   const tab = congressTab;
   const isDocuments = tab === "documents";
+  const unparsedFilter = document.getElementById("congressUnparsed");
+  unparsedFilter.hidden = !isDocuments;
+  const unresolvedOnly = isDocuments && unparsedFilter.getAttribute("aria-pressed") === "true";
+  unparsedFilter.textContent = unresolvedOnly ? "전체 문서 보기" : "판독 미완료만 보기";
   const isTrade = tab === "ptr";
   const tickerSummary = document.getElementById("congressTickerSummary");
   tickerSummary.hidden = !isTrade || !congressSnapshot;
@@ -2717,7 +2730,7 @@ function renderCongress() {
   const matches = (filing, row) =>
     [filing.name, filing.district, congressDistrictLabel(filing.district), row?.ticker, row?.asset]
       .some(value => value?.toLowerCase().includes(query));
-  const entries = isDocuments ? filings.filter(filing => matches(filing)).map(filing => ({ filing })) :
+  const entries = isDocuments ? filings.filter(filing => (!unresolvedOnly || !filing.parsed || filing.partial) && matches(filing)).map(filing => ({ filing })) :
     filings.filter(filing => filing.kind === tab).flatMap(filing =>
       filing.rows.filter(row => row.status !== "Deleted" && (!allowedActions || allowedActions.includes(row.action)) &&
         (!isTrade || !congressTicker || row.ticker.trim().toUpperCase() === congressTicker) &&
@@ -2732,6 +2745,9 @@ function renderCongress() {
     : "검색 조건에 맞는 공시가 없습니다.";
   status.textContent = isTrade && congressTicker ? `${congressTicker} · ${resultCount}` : resultCount;
 
+  const incomplete = filings.filter(f => (isDocuments || f.kind === tab) && (!f.parsed || f.partial)).length;
+  if (incomplete && !unresolvedOnly) status.textContent += ` · ${incomplete}개 문서는 판독이 끝나지 않았습니다. 공시 문서에서 원문을 확인하세요.`;
+
   const labels = isDocuments ? ["신고 의원", "공시 종류", "공시일", "하원 원문"] :
     isTrade ? ["거래 자산", "신고 의원", "소유자", "거래 유형", "거래일 / 공시일", "신고 금액 구간", "하원 원문"] :
       ["보유 자산", "신고 의원", "소유자", "신고 평가액 구간", "공시일", "하원 원문"];
@@ -2740,7 +2756,8 @@ function renderCongress() {
   body.innerHTML = entries.slice(0, congressLimit).map(({ filing, row }) => {
     const folder = filing.kind === "ptr" ? "ptr-pdfs" : "financial-pdfs";
     const url = `https://disclosures-clerk.house.gov/public_disc/${folder}/${filing.year}/${filing.id}.pdf`;
-    const source = `<a class="congress-link" href="${url}" target="_blank" rel="noopener noreferrer">PDF 원문</a>`;
+    const page = Number.isSafeInteger(row?.sourcePage) && row.sourcePage > 0 ? "#page=" + row.sourcePage : "";
+    const source = `<a class="congress-link" href="${url}${page}" target="_blank" rel="noopener noreferrer">PDF 원문</a>`;
     const person = `<strong>${escapeHtml(filing.name)}</strong><small class="form4-secondary" title="${escapeHtml(filing.district)}">${escapeHtml(congressDistrictLabel(filing.district))}</small>`;
     const assetDetails = row ? congressAssets[row.assetType] +
       (isTrade && row.shares ? ` · 신고 수량 ${congressShareLabel(row.shares)}` : "") : "";
@@ -2750,11 +2767,11 @@ function renderCongress() {
     const lag = isTrade ? congressFilingLag(row.traded, filing.filed) : null;
     const lagLabel = lag === null ? "" : secondary(lag === 0 ? "당일 제출" : `제출까지 ${lag}일`);
     const cells = isDocuments
-      ? [person, filing.kind === "ptr" ? "매매 공시" : `${filing.year}년 연례 보고서`, escapeHtml(filing.filed), source]
+      ? [person, filing.kind === "ptr" ? "매매 공시" : `${filing.year}년 연례 보고서`, escapeHtml(filing.filed), source + (filing.partial ? secondary("일부 판독") : !filing.parsed ? secondary(filing.extraction === "ambiguous_security" ? "증권 종류 미확정" : "원문 확인 필요") : "")]
       : isTrade
         ? [asset, person, owner, congressActions[row.action] + (row.status === "New" ? "" : secondary(row.status === "Amended" ? "정정" : row.status)),
           escapeHtml(row.traded) + secondary(`공시 ${filing.filed}`) + lagLabel, value, source]
-        : [asset, person, owner, value, escapeHtml(filing.filed), source];
+        : [asset, person, owner, value, escapeHtml(filing.filed), source + (filing.partial ? secondary("일부 판독") : !filing.parsed ? secondary(filing.extraction === "ambiguous_security" ? "증권 종류 미확정" : "원문 확인 필요") : "")];
     return `<tr role="row">${cells.map((cell, index) => `<td role="cell" ${index === 0 ? 'class="form4-wide"' : ""} data-label="${labels[index]}">${cell}</td>`).join("")}</tr>`;
   }).join("");
   more.hidden = entries.length <= congressLimit;
@@ -2781,7 +2798,7 @@ function form4PriceWithBasis(item) {
 }
 
 function form4Dates(item) {
-  return `<span>${escapeHtml(item.transDate || "미기재")}</span><small class="form4-secondary">공시 ${escapeHtml(item.filingDate)}</small>`;
+  return `<span>${escapeHtml(item.transDate || "미기재")}</span><small class="form4-secondary">공시 ${escapeHtml(item.filingDate)}${item.formType === "4/A" ? " · 정정 공시" : ""}</small>`;
 }
 
 function form4Security(item) {
@@ -2838,6 +2855,47 @@ function loadRefreshedSnapshot(file, validate) {
   return loadDashboardSnapshot("https://raw.githubusercontent.com/xodyd1214/stock_13f_tracker/master/" + file, 5000, validate);
 }
 
+function renderDataHealth(report, now = Date.now()) {
+  const summary = document.getElementById("healthSummary");
+  const list = document.getElementById("healthRows");
+  if (!report) {
+    summary.textContent = "점검 기록을 불러오지 못했습니다.";
+    summary.dataset.level = "error";
+    list.replaceChildren();
+    return;
+  }
+  const format = value => value && Number.isFinite(Date.parse(value))
+    ? new Date(Date.parse(value) + 9 * 3600000).toISOString().slice(0, 16).replace("T", " ") : "확인 전";
+  const stale = value => !value || now - Date.parse(value) > 40 * 3600000 || Date.parse(value) > now + 300000;
+  const labels = {ok: "정상", error: "확인 필요", partial: "일부 누락", saved: "저장 일정"};
+  const totals = {ok: 0, error: 0, partial: 0, saved: 0};
+  list.innerHTML = Object.entries(report.datasets).map(([key, item]) => {
+    const overdue = stale(item.lastSuccessAt);
+    const level = overdue || !Object.hasOwn(labels, item.status) ? "error" : item.status;
+    totals[level]++;
+    const note = [item.detail, item.sourceVerifiedAt ? "저장 원문 확인 " + format(item.sourceVerifiedAt).slice(0, 10) : "", item.issue || (overdue ? "최근 갱신 미확인" : "")].filter(Boolean).join(" · ");
+    return `<li><strong>${escapeHtml(item.name)}</strong><span class="health-level" data-level="${level}">${labels[level]}</span>
+      <span class="health-verified"><span>정상 갱신 </span>${format(item.lastSuccessAt)}</span>
+      <span class="health-date"><span>자료 기준 </span>${key === 'calendar' ? '다음 ' : ''}${escapeHtml(item.asOf)}</span>
+      <span class="health-note">${escapeHtml(note)}</span></li>`;
+  }).join("");
+  summary.dataset.level = totals.error ? "error" : "ok";
+  const counts = Object.entries(totals).filter(([, n]) => n).map(([key, n]) => labels[key] + " " + n);
+  summary.textContent = [stale(report.checkedAt) ? "자동 점검 지연" : "", ...counts, format(report.checkedAt) + " 점검"].filter(Boolean).join(" · ");
+}
+
+async function loadDataHealth() {
+  const file = "data_health.json";
+  const valid = v => v?.schemaVersion === 1 && Number.isFinite(Date.parse(v.checkedAt)) &&
+    v.datasets && Object.keys(v.datasets).length === 12 && Object.values(v.datasets).every(item =>
+      item && typeof item.name === "string" && typeof item.detail === "string" &&
+      (Number.isFinite(Date.parse(item.lastSuccessAt)) || (item.status === "error" && !item.lastSuccessAt)));
+  const [local, refreshed] = await Promise.all([
+    loadDashboardSnapshot(file, 6000, valid), loadRefreshedSnapshot(file, valid)
+  ]);
+  renderDataHealth(refreshed && (!local || refreshed.checkedAt > local.checkedAt) ? refreshed : local);
+}
+
 function hasForm4Coverage(snapshot) {
   const coverage = snapshot?.coverage;
   return coverage && typeof coverage.from === "string" && typeof coverage.through === "string" &&
@@ -2852,11 +2910,13 @@ async function loadVerifiedForm4() {
   if (!form4Load) {
     form4Load = (async () => {
       const recentFile = "latest_form4_recent.json";
-      const [archive, deployed, refreshed] = await Promise.all([
+      const [cached, deployed, refreshed, newer] = await Promise.all([
         form4Snapshot || loadDashboardSnapshot("latest_form4_insiders.json", 10000, validateForm4Snapshot),
         loadDashboardSnapshot(recentFile, 8000, validateForm4Snapshot),
-        loadRefreshedSnapshot(recentFile, validateForm4Snapshot)
+        loadRefreshedSnapshot(recentFile, validateForm4Snapshot),
+        form4Snapshot ? null : loadRefreshedSnapshot("latest_form4_insiders.json", validateForm4Snapshot)
       ]);
+      const archive = newer?.coverage?.trackedIssuers && newer.coverage.through >= (cached?.coverage?.through || "") ? newer : cached;
       const localRecent = hasForm4Coverage(deployed) ? deployed : null;
       const preferredRefresh = hasForm4Coverage(refreshed) && (!localRecent ||
         refreshed.coverage.through > localRecent.coverage.through ||
@@ -3279,7 +3339,9 @@ function watchHouseDocuments(snapshot, from, through) {
 }
 
 function watchHouseCoverageNote(documents) {
-  const unparsed = documents.filter(filing => filing.parsed === false).length;
+  const partial = documents.filter(filing => filing.partial).length;
+  const unparsed = documents.filter(filing => filing.parsed === false && !filing.partial).length;
+  if (partial) return `하원 원문 일부 판독 ${partial}건 · 미분석 ${unparsed}건`;
   return unparsed ? `하원 미분석 원문 ${unparsed.toLocaleString()}건 · 분석된 문서 기준` : "";
 }
 
@@ -3290,7 +3352,7 @@ function watchHouseTrades(snapshot, ticker, action = "all") {
   const actions = congressActionFilters[action] || [...congressActionFilters.P, ...congressActionFilters.S];
   const documents = watchHouseDocuments(snapshot, start, snapshot.asOf);
   const entries = documents.flatMap(filing => filing.rows.filter(row => actions.includes(row.action) && row.assetType === "ST" &&
-      ["New", "Amended"].includes(row.status) && watchSymbol(row.ticker) === symbol).map(row => ({ filing, row })));
+      ["New", "Amended", "스캔 원문 확인", "스캔 판독"].includes(row.status) && watchSymbol(row.ticker) === symbol).map(row => ({ filing, row })));
   entries.sort((a, b) => b.filing.filed.localeCompare(a.filing.filed) || b.row.traded.localeCompare(a.row.traded));
   return {start, entries, documents};
 }
@@ -3318,7 +3380,7 @@ function renderWatchHouse(company, snapshot) {
     escapeHtml(congressOwners[row.owner] || "표기 없음"),
     escapeHtml(congressActions[row.action]) + (row.status === "Amended" ? '<small class="form4-secondary">정정</small>' : ''),
     escapeHtml(row.traded), escapeHtml(filing.filed), watchHouseFilingLag(row.traded, filing.filed) || "—",
-    escapeHtml(row.value), watchSource(`https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/${filing.year}/${filing.id}.pdf`, "PDF 원문")
+    escapeHtml(row.value), watchSource(`https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/${filing.year}/${filing.id}.pdf${Number.isSafeInteger(row.sourcePage) && row.sourcePage > 0 ? "#page=" + row.sourcePage : ""}`, "PDF 원문")
   ]);
   const note = [`${company.ticker} · ${start}~${snapshot.asOf} 신고분 · ${rows.length.toLocaleString()}건`,
     watchHouseCoverageNote(documents)].filter(Boolean).join(" · ");
@@ -3654,7 +3716,7 @@ function watchRecentFilings(companies, {form4, house, holdings}, from, through) 
         const detail = [action, row.asset, owner && `소유자 ${owner}`, row.shares && congressShareLabel(row.shares),
           row.value?.startsWith('$') && `신고 금액 ${row.value}`, `거래 ${row.traded}`, watchHouseFilingLag(row.traded, filing.filed)];
         add(company, '미국 하원', `HOUSE_${filing.year}_${filing.id}`, filing.filed, filing.name, detail.filter(Boolean).join(' · '),
-          `https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/${filing.year}/${filing.id}.pdf`, row.action);
+          `https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/${filing.year}/${filing.id}.pdf${Number.isSafeInteger(row.sourcePage) && row.sourcePage > 0 ? "#page=" + row.sourcePage : ""}`, row.action);
       }
     }
   }
@@ -3988,6 +4050,9 @@ async function loadAndRenderForm4() {
       headerDesc.innerText = `${dateLabel} ${form4DirectFrom()}~${coverage.through} · 미국 거래소 상장사 · ${counts}`;
     } else if (isDirect) {
       headerDesc.innerText = `최근 색인을 불러오지 못해 저장된 공시 표시 · ${counts}`;
+    } else if (form4Snapshot.coverage?.trackedIssuers) {
+      const core = form4Snapshot.coverage;
+      headerDesc.innerText = `주요 ${core.trackedIssuers}개사 거래 ${core.from}~${core.through} · 이전 보관분 일부 · 미국 상장사 최근 직접 매수 포함 · ${counts}`;
     } else headerDesc.innerText = `저장된 공시 및 최근 직접 매수 · ${counts}`;
   }
 
@@ -4347,8 +4412,12 @@ function closeInsiderModal() {
 
 async function loadAndRender13D() {
   if (!FILING_13D_DATA) {
-    schedule13DLoad ??= loadDashboardSnapshot("latest_13d_filings.json", 8000, Array.isArray)
-      .then(snapshot => { FILING_13D_DATA = snapshot; })
+    const file = "latest_13d_filings.json";
+    const valid = rows => Array.isArray(rows) && rows.length && rows.every(r => r?.filingDate && r.investorName && r.targetCompany && safeSecUrl(r.docUrl) !== "#");
+    schedule13DLoad ??= Promise.all([loadDashboardSnapshot(file, 8000, valid), loadRefreshedSnapshot(file, valid)])
+      .then(([saved, fresh]) => {
+        FILING_13D_DATA = fresh && (!saved || fresh[0].filingDate >= saved[0].filingDate) ? fresh : saved;
+      })
       .finally(() => { schedule13DLoad = null; });
     render13DTable();
     await schedule13DLoad;
@@ -4372,7 +4441,7 @@ async function loadAndRender13D() {
   if (elPassCnt) elPassCnt.innerText = `${passiveItems.length}건`;
 
   // 최다 공시 투자자
-  const invMap = {};
+  const invMap = Object.create(null);
   FILING_13D_DATA.forEach(item => {
     invMap[item.investorName] = (invMap[item.investorName] || 0) + 1;
   });
@@ -4465,7 +4534,7 @@ function render13DTable() {
       </td>
       <td class="text-center">
         <span class="badge-tx ${item.isActivist ? 'badge-activist' : 'badge-passive'}">
-          ${item.isActivist ? '행동주의 13D' : '단순 대량 13G'}
+          ${item.isActivist ? '상세 신고' : '간소화 신고'}
         </span>
       </td>
       <td class="text-center">
@@ -4531,7 +4600,7 @@ const HELP_TOPICS = {
   ],
   holdingQuote: [
     "최근 조회 시세",
-    "관측 시각이 확인된 24시간 이내의 달러 시장 가격이에요.",
+    "달러 기준 시세입니다. 최근 종가는 주말과 휴장일을 지나 다음 거래일 마감까지 표시합니다.",
     "분기말 평가단가는 공시 기준일의 값이고, 이 열은 최근 조회한 시세예요. 유효한 시세가 있는 종목에만 값을 표시해요."
   ],
   FORM4: [
@@ -5369,7 +5438,7 @@ function upcomingMacroEvents(data, now = Date.now()) {
   const dayMs = 86400000;
   const today = Math.floor((now + koreanOffset) / dayMs);
   const calendar = Array.isArray(data?.calendar) ? data.calendar : [];
-  const sourceUrl = /^https:\/\/(?:www\.federalreserve\.gov\/monetarypolicy\/fomccalendars\.htm|fred\.stlouisfed\.org\/releases\/calendar\?rid=(?:10|50)&y=20\d{2})$/;
+  const sourceUrl = /^https:\/\/(?:www\.federalreserve\.gov\/monetarypolicy\/fomccalendars\.htm|www\.bls\.gov\/schedule\/20\d{2}\/home\.htm|fred\.stlouisfed\.org\/releases\/calendar\?rid=(?:10|50)&y=20\d{2})$/;
   const events = [];
   for (const event of calendar) {
     if (!event || typeof event.name !== "string" || !["FED", "INFLATION", "LABOR"].includes(event.category) ||
@@ -5400,9 +5469,11 @@ function renderMacroCalendar() {
   const failed = Object.keys(sourceNames).filter(key => MACRO_DATA?.sources?.[key]?.fetchStatus !== "success");
   const status = document.getElementById("macroCalendarStatus");
   if (status) {
+    const saved = calendar.filter(event => MACRO_DATA.sources?.[event.source]?.retainedMonths?.includes(event.date.slice(0, 7)));
     status.textContent = failed.length === Object.keys(sourceNames).length && !calendar.length
       ? "공식 발표 일정을 불러오지 못했습니다."
-      : failed.length ? `${failed.map(key => sourceNames[key]).join("·")} 일정 최신 확인 불가. 확인된 저장 일정이 있으면 표시합니다.` : "";
+      : failed.length ? `${failed.map(key => sourceNames[key]).join("·")} 일정 최신 확인 불가. 확인된 저장 일정이 있으면 표시합니다.`
+      : saved.length ? `${saved.length}건은 공식 발표처에서 확인해 저장한 일정입니다. 변경 여부는 원문에서 확인하세요.` : "";
   }
 
   if (!filtered.length) {
@@ -5422,7 +5493,7 @@ function renderMacroCalendar() {
       </div>
       <div class="cal-card-date"><strong>${escapeHtml(event.koreaTime)}</strong> KST</div>
       ${event.category === "FED" ? `<div class="cal-card-desc">미 동부 회의 일정 ${escapeHtml(event.date)} ~ ${escapeHtml(event.releaseDate)}</div>` : ""}
-      <a class="cal-source" href="${escapeHtml(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${event.category === "FED" ? "연준 일정 원문" : "FRED 일정 원문"}</a>
+      <a class="cal-source" href="${escapeHtml(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${event.category === "FED" ? "연준 일정 원문" : event.sourceUrl.startsWith("https://www.bls.gov/") ? "BLS 일정 원문" : "FRED 일정 원문"}</a>
     </div>
   `).join("");
 }
@@ -5994,6 +6065,11 @@ function renderForm13FVerification() {
   const { freshness } = display;
   const verificationScope = period && !archived13FDisplay ? '최근 공시 전체 기준 · ' : '';
   if (status) status.textContent = `${scope}. ${verificationScope}${freshness.label} · 불러온 UTC ${freshness.loadedAt || "미확인"} · 최초 원천 확인 UTC ${freshness.acquisitionStartedAt || display.manifest?.acquisitionStartedAt || "미확인"} · 마지막 확인 UTC ${freshness.lastCheckedAt}. 전체 커버리지 및 현재 실시간 포트폴리오가 아닙니다. 숫자 합계는 검증된 비파생 주식 부분집합입니다. 직전 분기 비교 자료가 확인된 법인 ${compared}곳.`;
+  for (const source of display.manifest?.sources || []) {
+    if (status && source.summaryDifferenceUsd) {
+      status.textContent += ` ${source.legalName}의 신고 요약액과 종목 합계 간 차이는 $${source.summaryDifferenceUsd}입니다. 종목별 신고 금액을 합산했습니다.`;
+    }
+  }
   for (const item of labels) {
     const li = document.createElement('li');
     li.textContent = `${item.label} (원래 추적명) · ${item.status === 'available' ? `확인됨 · SEC 신고 법인 ${item.legalName} · CIK ${item.cik}` : `검증 중 · ${item.reason || '원천 무결성 확인 대기'} · 보유 수치 없음`}`;

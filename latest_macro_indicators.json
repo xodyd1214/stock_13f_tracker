@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-12T20:41:12Z",
-  "collectedAt": "2026-12-12T20:41:12Z",
+  "lastUpdated": "2026-12-12T21:05:29Z",
+  "collectedAt": "2026-12-12T21:05:29Z",
   "status": "success",
   "fedRate": {
     "targetRange": "4.00% ~ 4.25%",
@@ -344,6 +344,22 @@
       "sourceUrl": "https://fred.stlouisfed.org/releases/calendar?rid=10&y=2026"
     },
     {
+      "name": "미국 고용보고서 (NFP)",
+      "category": "LABOR",
+      "date": "2027-01-08",
+      "releaseAt": "2027-01-08T13:30:00Z",
+      "source": "calendarLabor",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "소비자물가지수 (CPI)",
+      "category": "INFLATION",
+      "date": "2027-01-13",
+      "releaseAt": "2027-01-13T13:30:00Z",
+      "source": "calendarCpi",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
       "name": "FOMC 금리 결정",
       "category": "FED",
       "date": "2027-01-26",
@@ -352,6 +368,38 @@
       "source": "calendarFomc",
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
+    },
+    {
+      "name": "미국 고용보고서 (NFP)",
+      "category": "LABOR",
+      "date": "2027-02-05",
+      "releaseAt": "2027-02-05T13:30:00Z",
+      "source": "calendarLabor",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "소비자물가지수 (CPI)",
+      "category": "INFLATION",
+      "date": "2027-02-11",
+      "releaseAt": "2027-02-11T13:30:00Z",
+      "source": "calendarCpi",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "미국 고용보고서 (NFP)",
+      "category": "LABOR",
+      "date": "2027-03-05",
+      "releaseAt": "2027-03-05T13:30:00Z",
+      "source": "calendarLabor",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "소비자물가지수 (CPI)",
+      "category": "INFLATION",
+      "date": "2027-03-10",
+      "releaseAt": "2027-03-10T13:30:00Z",
+      "source": "calendarCpi",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
     },
     {
       "name": "FOMC 금리 결정",
@@ -364,6 +412,22 @@
       "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
     },
     {
+      "name": "미국 고용보고서 (NFP)",
+      "category": "LABOR",
+      "date": "2027-04-02",
+      "releaseAt": "2027-04-02T12:30:00Z",
+      "source": "calendarLabor",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "소비자물가지수 (CPI)",
+      "category": "INFLATION",
+      "date": "2027-04-13",
+      "releaseAt": "2027-04-13T12:30:00Z",
+      "source": "calendarCpi",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
       "name": "FOMC 금리 결정",
       "category": "FED",
       "date": "2027-04-27",
@@ -372,6 +436,30 @@
       "source": "calendarFomc",
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
+    },
+    {
+      "name": "미국 고용보고서 (NFP)",
+      "category": "LABOR",
+      "date": "2027-05-07",
+      "releaseAt": "2027-05-07T12:30:00Z",
+      "source": "calendarLabor",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "소비자물가지수 (CPI)",
+      "category": "INFLATION",
+      "date": "2027-05-12",
+      "releaseAt": "2027-05-12T12:30:00Z",
+      "source": "calendarCpi",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "미국 고용보고서 (NFP)",
+      "category": "LABOR",
+      "date": "2027-06-04",
+      "releaseAt": "2027-06-04T12:30:00Z",
+      "source": "calendarLabor",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
     },
     {
       "name": "FOMC 금리 결정",
@@ -384,6 +472,30 @@
       "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
     },
     {
+      "name": "소비자물가지수 (CPI)",
+      "category": "INFLATION",
+      "date": "2027-06-10",
+      "releaseAt": "2027-06-10T12:30:00Z",
+      "source": "calendarCpi",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "미국 고용보고서 (NFP)",
+      "category": "LABOR",
+      "date": "2027-07-02",
+      "releaseAt": "2027-07-02T12:30:00Z",
+      "source": "calendarLabor",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "소비자물가지수 (CPI)",
+      "category": "INFLATION",
+      "date": "2027-07-14",
+      "releaseAt": "2027-07-14T12:30:00Z",
+      "source": "calendarCpi",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
       "name": "FOMC 금리 결정",
       "category": "FED",
       "date": "2027-07-27",
@@ -392,6 +504,38 @@
       "source": "calendarFomc",
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
+    },
+    {
+      "name": "미국 고용보고서 (NFP)",
+      "category": "LABOR",
+      "date": "2027-08-06",
+      "releaseAt": "2027-08-06T12:30:00Z",
+      "source": "calendarLabor",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "소비자물가지수 (CPI)",
+      "category": "INFLATION",
+      "date": "2027-08-11",
+      "releaseAt": "2027-08-11T12:30:00Z",
+      "source": "calendarCpi",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "미국 고용보고서 (NFP)",
+      "category": "LABOR",
+      "date": "2027-09-03",
+      "releaseAt": "2027-09-03T12:30:00Z",
+      "source": "calendarLabor",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "소비자물가지수 (CPI)",
+      "category": "INFLATION",
+      "date": "2027-09-14",
+      "releaseAt": "2027-09-14T12:30:00Z",
+      "source": "calendarCpi",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
     },
     {
       "name": "FOMC 금리 결정",
@@ -404,6 +548,22 @@
       "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
     },
     {
+      "name": "미국 고용보고서 (NFP)",
+      "category": "LABOR",
+      "date": "2027-10-08",
+      "releaseAt": "2027-10-08T12:30:00Z",
+      "source": "calendarLabor",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "소비자물가지수 (CPI)",
+      "category": "INFLATION",
+      "date": "2027-10-14",
+      "releaseAt": "2027-10-14T12:30:00Z",
+      "source": "calendarCpi",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
       "name": "FOMC 금리 결정",
       "category": "FED",
       "date": "2027-10-26",
@@ -414,6 +574,22 @@
       "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
     },
     {
+      "name": "미국 고용보고서 (NFP)",
+      "category": "LABOR",
+      "date": "2027-11-05",
+      "releaseAt": "2027-11-05T12:30:00Z",
+      "source": "calendarLabor",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "소비자물가지수 (CPI)",
+      "category": "INFLATION",
+      "date": "2027-11-10",
+      "releaseAt": "2027-11-10T13:30:00Z",
+      "source": "calendarCpi",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
       "name": "FOMC 금리 결정",
       "category": "FED",
       "date": "2027-11-16",
@@ -422,6 +598,22 @@
       "source": "calendarFomc",
       "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
+    },
+    {
+      "name": "미국 고용보고서 (NFP)",
+      "category": "LABOR",
+      "date": "2027-12-03",
+      "releaseAt": "2027-12-03T13:30:00Z",
+      "source": "calendarLabor",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
+    },
+    {
+      "name": "소비자물가지수 (CPI)",
+      "category": "INFLATION",
+      "date": "2027-12-10",
+      "releaseAt": "2027-12-10T13:30:00Z",
+      "source": "calendarCpi",
+      "sourceUrl": "https://www.bls.gov/schedule/2027/home.htm"
     }
   ],
   "timeSeries": {
@@ -2334,8 +2526,8 @@
       "asOf": "2026-12-10",
       "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T21:05:29Z",
       "error": null
     },
     "blsInflation": {
@@ -2345,8 +2537,8 @@
       "asOf": "2026-11",
       "ageDays": 41,
       "maxAgeDays": 75,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T21:05:29Z",
       "error": null
     },
     "blsLabor": {
@@ -2356,8 +2548,8 @@
       "asOf": "2026-11",
       "ageDays": 41,
       "maxAgeDays": 75,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T21:05:29Z",
       "error": null
     },
     "policyMonthly": {
@@ -2367,8 +2559,8 @@
       "asOf": "2026-11",
       "ageDays": 41,
       "maxAgeDays": 75,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T21:05:29Z",
       "error": null
     },
     "yield10Y": {
@@ -2378,8 +2570,8 @@
       "asOf": "2026-12-11",
       "ageDays": 1,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T21:05:29Z",
       "error": null
     },
     "yield13W": {
@@ -2389,8 +2581,8 @@
       "asOf": "2026-12-11",
       "ageDays": 1,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T21:05:29Z",
       "error": null
     },
     "yield5Y": {
@@ -2400,8 +2592,8 @@
       "asOf": "2026-12-11",
       "ageDays": 1,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T21:05:29Z",
       "error": null
     },
     "dxy": {
@@ -2411,8 +2603,8 @@
       "asOf": "2026-12-11",
       "ageDays": 1,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T21:05:29Z",
       "error": null
     },
     "wtiOil": {
@@ -2422,8 +2614,8 @@
       "asOf": "2026-12-11",
       "ageDays": 1,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T21:05:29Z",
       "error": null
     },
     "gold": {
@@ -2433,8 +2625,8 @@
       "asOf": "2026-12-11",
       "ageDays": 1,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T21:05:29Z",
       "error": null
     },
     "treasuryDaily": {
@@ -2444,8 +2636,8 @@
       "asOf": "2026-12-11",
       "ageDays": 1,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T21:05:29Z",
       "error": null
     },
     "calendarFomc": {
@@ -2455,8 +2647,8 @@
       "asOf": "2026-12-12",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T21:05:29Z",
       "error": null
     },
     "calendarCpi": {
@@ -2466,9 +2658,23 @@
       "asOf": "2026-12-12",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
-      "error": null
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T20:57:53Z",
+      "error": null,
+      "retainedMonths": [
+        "2027-01",
+        "2027-02",
+        "2027-03",
+        "2027-04",
+        "2027-05",
+        "2027-06",
+        "2027-07",
+        "2027-08",
+        "2027-09",
+        "2027-10",
+        "2027-11",
+        "2027-12"
+      ]
     },
     "calendarLabor": {
       "url": "https://fred.stlouisfed.org/releases/calendar?rid=50",
@@ -2477,9 +2683,23 @@
       "asOf": "2026-12-12",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-12T20:41:12Z",
-      "lastSuccessAt": "2026-12-12T20:41:12Z",
-      "error": null
+      "checkedAt": "2026-12-12T21:05:29Z",
+      "lastSuccessAt": "2026-12-12T20:57:53Z",
+      "error": null,
+      "retainedMonths": [
+        "2027-01",
+        "2027-02",
+        "2027-03",
+        "2027-04",
+        "2027-05",
+        "2027-06",
+        "2027-07",
+        "2027-08",
+        "2027-09",
+        "2027-10",
+        "2027-11",
+        "2027-12"
+      ]
     }
   },
   "collection": {

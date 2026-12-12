@@ -15,6 +15,7 @@ import re
 from pathlib import Path
 from datetime import datetime, timezone
 from data_io import atomic_write_json, load_json
+from market_calendar import quote_clock, close_valid_until
 from market_symbols import canonical_symbol, quote_eligible, reviewed_symbol, resolve_security_symbol
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -39,7 +40,7 @@ def is_fresh_quote(info, now=None):
     valid = lambda value: isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
     if not valid(price) or price <= 0 or not valid(observed) or observed <= 0:
         return False
-    return info.get('stale') is not True and info.get('currency') == 'USD' and -300 <= (time.time() if now is None else now) - observed <= 86400
+    return info.get('stale') is not True and info.get('currency') == 'USD' and quote_clock(observed, time.time() if now is None else now)
 
 def fetch_yahoo_price(ticker):
     ticker = canonical_symbol(ticker)
@@ -66,13 +67,14 @@ def fetch_yahoo_price(ticker):
                     market_time = meta.get("regularMarketTime")
                     if not isinstance(market_time, (int, float)) or isinstance(market_time, bool) or not math.isfinite(market_time) or market_time <= 0:
                         market_time = None
-                    stale = market_time is None or not -300 <= time.time() - market_time <= 86400
+                    stale = not quote_clock(market_time, time.time())
                     return {
                         "price": round(cur_price, 2),
                         "changePct": change_pct,
                         "currency": meta.get("currency"),
                         "marketTime": market_time,
                         "stale": stale,
+                        "validUntil": close_valid_until(market_time),
                         "fetchedAt": datetime.now(timezone.utc).isoformat(),
                         "source": "Yahoo Finance"
                     }
@@ -81,7 +83,7 @@ def fetch_yahoo_price(ticker):
         print(f"Quote unavailable for {ticker}: {type(e).__name__}: {e}", file=sys.stderr)
     return None
 
-def main():
+def quote_targets():
     ticker_map = load_json(BASE_DIR / "ticker_map.json", {})
     target_tickers = {reviewed_symbol(cusip) for cusip in ticker_map if reviewed_symbol(cusip)}
     analytics = load_json(BASE_DIR / "live_13f_analytics.json", {})
@@ -94,6 +96,11 @@ def main():
                 target_tickers.add(ticker)
     skipped = sorted(ticker for ticker in target_tickers if not quote_eligible(ticker))
     target_tickers = {ticker for ticker in target_tickers if quote_eligible(ticker)}
+    return target_tickers, skipped
+
+
+def main():
+    target_tickers, skipped = quote_targets()
     if skipped:
         print("Inactive symbols skipped; historical quotes preserved: " + ", ".join(skipped))
     path = BASE_DIR / "realtime_prices.json"

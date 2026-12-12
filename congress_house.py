@@ -2,6 +2,7 @@
 
 import csv
 from datetime import date, datetime, timedelta
+import hashlib
 from io import BytesIO, TextIOWrapper
 import json
 from pathlib import Path
@@ -13,6 +14,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 from data_io import atomic_write_json
+from house_scans import SCAN_VERSION, scan_rows
 
 HOUSE = "https://disclosures-clerk.house.gov/public_disc"
 OUTPUT = Path(__file__).with_name("latest_congress_house.json")
@@ -70,7 +72,10 @@ def extract_rows(pdf_bytes, filing):
     columns = None
     record = None
     identity_confirmed = False
+    assets_heading = False
     with pdfplumber.open(BytesIO(pdf_bytes)) as pdf:
+        if pdf.pages and not pdf.pages[0].chars and pdf.pages[0].images:
+            return scan_rows(pdf_bytes, pdf, filing)
         for page in pdf.pages:
             lines = [sorted(line, key=lambda word: word["x0"])
                      for line in cluster_objects(page.extract_words(), "top", 2)]
@@ -79,6 +84,11 @@ def extract_rows(pdf_bytes, filing):
                 line_text = " ".join(words)
                 if line_text == f'Filing ID #{filing["id"]}':
                     identity_confirmed = True
+                if kind == "annual":
+                    if identity_confirmed and assets_heading and line_text == "None disclosed." and columns is None:
+                        filing["extraction"] = "nothing_reported"
+                        return [], True
+                    assets_heading = bool(re.match(r"^(?:S\x00+|Schedule) A: ", line_text))
                 if kind == "annual" and (re.match(r"^S\x00+ [B-Z](?:\b|:)", line_text) or
                                          line_text.startswith("Asset Owner Date Tx.")):
                     if record:
@@ -199,11 +209,18 @@ def validate_snapshot(snapshot):
                 (kind == "ptr" and filed < start) or
                 (kind == "annual" and filing["year"] != snapshot["annualYear"]) or
                 type(filing["parsed"]) is not bool or not isinstance(filing["rows"], list) or
+                type(filing.get("partial", False)) is not bool or
+                (filing.get("partial") and not filing["rows"]) or
+                ("sourceSha256" in filing and not re.fullmatch(r"[a-f0-9]{64}", filing["sourceSha256"])) or
+                (filing.get("extraction") == "ocr" and not filing.get("partial")) or
                 (not filing["parsed"] and filing["rows"])):
             raise ValueError(f"Invalid House filing {filing['id']}")
         seen.add(filing["id"])
         kinds.add(kind)
         for row in filing["rows"]:
+            if "sourcePage" in row and (
+                    "sourceSha256" not in filing or type(row["sourcePage"]) is not int or row["sourcePage"] < 1):
+                raise ValueError(f"Invalid scanned House document page in {filing['id']}")
             if (not row["asset"].strip() or not isinstance(row["ticker"], str) or
                     row["assetType"] not in ASSETS or row["owner"] not in OWNERS or
                     not re.fullmatch(VALUE, row["value"]) or
@@ -258,17 +275,28 @@ def refresh(*, reparse=False, reparse_ptr=False):
         for index, filing in enumerate(sorted(selected.values(), key=lambda item: item["filed"], reverse=True), 1):
             previous = cached.get(filing["id"], {})
             should_reparse = reparse or (reparse_ptr and filing["kind"] == "ptr")
-            if not should_reparse and previous.get("parsed") and all(
+            same_entry = not should_reparse and all(
                 previous.get(key) == value for key, value in filing.items()
-            ):
-                filing.update(parsed=previous["parsed"], rows=previous["rows"])
+            )
+            if same_entry and previous.get("parsed") and not previous.get("sourceSha256"):
+                filing.update(previous)
                 continue
             try:
-                rows, parsed = extract_rows(download(source_url(filing), retry_missing=False), filing)
+                content = download(source_url(filing), retry_missing=False)
+                if (same_entry and previous.get("scanVersion") == SCAN_VERSION and
+                        previous.get("extraction") != "ocr_unavailable" and
+                        previous.get("sourceSha256") == hashlib.sha256(content).hexdigest()):
+                    filing.update(previous)
+                    time.sleep(0.12)
+                    continue
+                rows, parsed = extract_rows(content, filing)
             except requests.HTTPError as exc:
                 if exc.response.status_code != 404:
                     raise
                 rows, parsed = [], False
+                filing["extraction"] = "pdf_unavailable"
+            if not parsed:
+                filing.setdefault("extraction", "unknown_layout")
             filing.update(parsed=parsed, rows=rows)
             if index % 50 == 0:
                 print(f"Inspected {index}/{len(selected)} documents", flush=True)
@@ -282,6 +310,12 @@ def refresh(*, reparse=False, reparse_ptr=False):
         atomic_write_json(OUTPUT, snapshot)
     print(f"House disclosures through {today}: {len(snapshot['filings'])} documents, "
           f"{sum(len(filing['rows']) for filing in snapshot['filings'])} rows")
+    for kind in ("ptr", "annual"):
+        documents = [item for item in snapshot["filings"] if item["kind"] == kind]
+        pending = [item["id"] for item in documents if not item["parsed"] or item.get("partial")]
+        if pending:
+            print(f"::warning::House {kind}: {len(pending)}/{len(documents)} incomplete documents: "
+                  f"{', '.join(pending)}")
 
 
 if __name__ == "__main__":

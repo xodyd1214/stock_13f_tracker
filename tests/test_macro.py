@@ -61,6 +61,8 @@ def all_sources(url, payload=None):
         return ('<h4><a id="year">2028 FOMC Meetings</a></h4>'
                 '<div class="fomc-meeting__month"><strong>April</strong></div>'
                 '<div class="fomc-meeting__date">25-26</div>')
+    if url.startswith("https://www.bls.gov/schedule/"):
+        return ""
     if url.startswith(macro.FRED_CALENDAR):
         year = url.rsplit("=", 1)[-1]
         release_id = "10" if "rid=10" in url else "50"
@@ -327,6 +329,28 @@ class MacroTests(unittest.TestCase):
         data["status"] = "stale"
         with patch.object(macro, "run", return_value=data), patch("builtins.print"):
             self.assertEqual(macro.main(), 1)
+
+
+class YearBoundaryTests(unittest.TestCase):
+    def test_empty_next_year_response_does_not_drop_bls_schedule(self):
+        from macro_calendar import parse_bls_schedule
+        html = '<tr><td>January 13, 2027</td><td>08:30 AM</td><td>Consumer Price Index for December 2026</td></tr>'
+        events = parse_bls_schedule(html, 2027, 'calendarCpi')
+        now = datetime(2026, 12, 13, tzinfo=timezone.utc)
+        previous = {'calendar': events, 'schemaVersion': 2, 'sources': {'calendarCpi': {
+            'url': macro.FRED_CALENDAR + '?rid=10', 'asOf': '2026-12-12', 'status': 'success',
+            'lastSuccessAt': '2026-12-12T00:00:00Z'}}}
+        def fetch(url):
+            if url.startswith(macro.FRED_CALENDAR) and url.endswith('2026'):
+                return all_sources(url)
+            if url.startswith(macro.FRED_CALENDAR):
+                return 'All times are US Central Time. No release dates are available for the selected options.'
+            raise OSError('Unavailable schedule')
+        result, sources = macro.collect_release_calendar(previous, now, fetch)
+        self.assertIn(events[0], result)
+        self.assertEqual(sources['calendarCpi']['retainedMonths'], ['2027-01'])
+        self.assertEqual(sources['calendarCpi']['lastSuccessAt'], '2026-12-12T00:00:00Z')
+        self.assertEqual(sources['calendarLabor']['fetchStatus'], 'error')
 
 
 if __name__ == "__main__":

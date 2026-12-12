@@ -11,8 +11,871 @@
       "filed": "2026-12-10",
       "name": "Rohit Khanna",
       "district": "CA17",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-06",
+          "action": "P",
+          "asset": "MARVELL TECHNOLOGY INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-06",
+          "action": "P",
+          "asset": "ROCKWELL AUTOMATION INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-05",
+          "action": "P",
+          "asset": "GENIUS SPORTS LTD CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-23",
+          "action": "P",
+          "asset": "NETFLIX INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S (partial)",
+          "asset": "FACTSET RESEARCH SYSTEMS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-09",
+          "action": "P",
+          "asset": "APPLIED MATERIALS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-09",
+          "action": "P",
+          "asset": "INGERSOLL RAND INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-09",
+          "action": "P",
+          "asset": "CORNING INCORPORATED CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-09",
+          "action": "P",
+          "asset": "AMERICAN TOWER CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-09",
+          "action": "P",
+          "asset": "NORDSON CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-09",
+          "action": "P",
+          "asset": "FEDEX FREIGHT HOLDING COMPANY CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-09",
+          "action": "P",
+          "asset": "ALBEMARLE CORP CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-09",
+          "action": "P",
+          "asset": "ROCKWELL AUTOMATION INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-09",
+          "action": "S",
+          "asset": "AIR PRODUCTS & CHEMICALS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-09",
+          "action": "S",
+          "asset": "SYNOPSYS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-09",
+          "action": "S",
+          "asset": "W W GRAINGER INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "LOWES COMPANIES INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 12
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "T MOBILE US INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 12
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "OTIS WORLDWIDE CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 12
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-11",
+          "action": "P",
+          "asset": "NETFLIX INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 12
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-04",
+          "action": "P",
+          "asset": "NETFLIX INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 12
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "LINDE PLC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 12
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "CHARLES SCHWAB CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "BOOKING HOLOINGS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-23",
+          "action": "P",
+          "asset": "NETFLIX INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "CHARTER COMMUNICATIONS INC. CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "NETFLIX INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "INTL BUSINESS MACHINES CORP CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "MICRON TECHNOLOGY INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "APPLIED MATERIALS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "FIRST SOLAR INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "PENTAIR PLC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "CORNING INCORPORATED CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "CIENA CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "STRYKER CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "NRG ENERGY INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "NXP SEMICONDUCTORS N V CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "P",
+          "asset": "CUMMINS INC COMMON STOCK",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S (partial)",
+          "asset": "LAM RESEARCH CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S",
+          "asset": "UBER TECHNOLOGIES INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 15
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S",
+          "asset": "APPLOVIN CORPORATION CMN CLASS A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 15
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S (partial)",
+          "asset": "ARISTA NETWORKS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 15
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S",
+          "asset": "BLOOM ENERGY CORP CMN CLASS A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 15
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S",
+          "asset": "VYLOR INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 15
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S",
+          "asset": "WYNN RESORTS LIMITED CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 15
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S",
+          "asset": "GENERAL MILLS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 15
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S",
+          "asset": "JABIL INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 16
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S",
+          "asset": "ALBEMARLE CORP CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 16
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S",
+          "asset": "COHERENT CORP CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 16
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S",
+          "asset": "EATON CORP PLC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 16
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-02",
+          "action": "S (partial)",
+          "asset": "WESTERN DIGITAL CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 16
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "P",
+          "asset": "FEDEX CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "P",
+          "asset": "CIENA CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "P",
+          "asset": "CHARTER COMMUNICATIONS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "P",
+          "asset": "AMERICAN TOWER CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "P",
+          "asset": "CHARLES SCHWAB CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "P",
+          "asset": "DELTA AIR LINES INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "P",
+          "asset": "CITIZENS FINANCIAL GROUP INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 19
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "P",
+          "asset": "PRINCIPAL FINANCIAL GROUP INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 19
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "P",
+          "asset": "HUNTINGTON BANCSHARES INCORPOR CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 19
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "P",
+          "asset": "INVESCO LTD CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 19
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "P",
+          "asset": "CAPITAL ONE FINANCIAL CORP CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 19
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S",
+          "asset": "BANK OF AMERICA CORP CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 20
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S",
+          "asset": "MORGAN STANLEY CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 20
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S",
+          "asset": "OLD DOMINION FREIGHT LINE INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 20
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S (partial)",
+          "asset": "ORACLE CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 20
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S (partial)",
+          "asset": "KLA CORP CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 20
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S",
+          "asset": "VERTIV HOLDINGS LLC CMN CLASS A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 20
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S",
+          "asset": "SYNOPSYS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 20
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S",
+          "asset": "INTL FLAVORS & FRAGRANCE CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 20
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S",
+          "asset": "CORNING INCORPORATED CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 21
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S",
+          "asset": "BLOOM ENERGY CORP CMN CLASS A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 21
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S",
+          "asset": "ROCKWELL AUTOMATION INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 21
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S (partial)",
+          "asset": "DIGITAL REALTY TRUST INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 21
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S",
+          "asset": "F5 INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 21
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-10",
+          "action": "S (partial)",
+          "asset": "KEYSIGHT TECHNOLOGIES INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 21
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-13",
+          "action": "S (partial)",
+          "asset": "TAKEDA PHARMACEUTICAL CO LTD SPONSORED ADR CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 21
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-11-20",
+          "action": "P",
+          "asset": "ADVANCED MICRO DEVICES INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 23
+        }
+      ],
+      "sourceSha256": "51bce07ca74763bc7ea3d5c1d455fab5991c3948611eeea02d6c415c94e31b73",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "20038015",
@@ -500,8 +1363,12 @@
       "filed": "2026-12-03",
       "name": "Harold Dallas Rogers",
       "district": "KY05",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "11663ef0ed423cb3f9b167e440065d81e373d40651fc4d9dfa30539c00586907",
+      "scanVersion": 2,
+      "extraction": "nothing_reported",
+      "partial": false
     },
     {
       "id": "9116422",
@@ -510,8 +1377,12 @@
       "filed": "2026-12-03",
       "name": "Harold Dallas Rogers",
       "district": "KY05",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "f57ddf9c1547d1d561115b0ceb587a8bfb4f07d45fcf6d617931787c721d9f16",
+      "scanVersion": 2,
+      "extraction": "nothing_reported",
+      "partial": false
     },
     {
       "id": "9116421",
@@ -520,8 +1391,12 @@
       "filed": "2026-12-03",
       "name": "Harold Dallas Rogers",
       "district": "KY05",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "0540ac29ae16095f03a2e25a4a63afb94da5617ee710299eb2dfcbab833e5e45",
+      "scanVersion": 2,
+      "extraction": "nothing_reported",
+      "partial": false
     },
     {
       "id": "20037958",
@@ -1133,8 +2008,24 @@
       "filed": "2026-11-30",
       "name": "Sam T. Liccardo",
       "district": "CA16",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2025-05-07",
+          "action": "S",
+          "asset": "NETFLIX, INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 4
+        }
+      ],
+      "sourceSha256": "96fdf8d3080455861c15f316a2f9085fbf00fd6745a2afaad15f0d0f8b1039db",
+      "scanVersion": 2,
+      "extraction": "reviewed",
+      "partial": false
     },
     {
       "id": "20037919",
@@ -1457,8 +2348,12 @@
       "filed": "2026-11-23",
       "name": "Diana Harshbarger",
       "district": "TN01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "bbf79980e266b3e7b166dbabdb515d1a09f19ddd734fcb7b57c70fe98aef2a4a",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116429",
@@ -1467,8 +2362,12 @@
       "filed": "2026-11-23",
       "name": "Diana Harshbarger",
       "district": "TN01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "81eb9a766f08efc5437e2d8c5c3100e98140e84e946311410d56113120d9c7ac",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116428",
@@ -1477,8 +2376,12 @@
       "filed": "2026-11-23",
       "name": "Diana Harshbarger",
       "district": "TN01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "3f80b50d428fa5fc4c94e109728935ab1dc4a5d912e4faf32c5ec0d4d93257c2",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116427",
@@ -1487,8 +2390,12 @@
       "filed": "2026-11-23",
       "name": "Diana Harshbarger",
       "district": "TN01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "e733bf99ee80f793c0d7ee70cd21ea8ad8c1d93ca518be8236c6ab75428b5ba7",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "20035776",
@@ -3840,8 +4747,90 @@
       "filed": "2026-11-10",
       "name": "Charles J. \"Chuck\" Fleischmann",
       "district": "TN03",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-22",
+          "action": "P",
+          "asset": "IShares Tr 10 20 Yr Treas Bd ETF",
+          "ticker": "TLH",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,000 - $15,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-22",
+          "action": "S",
+          "asset": "IShares Tr IShares Core MSCI Europe",
+          "ticker": "IEUR",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,000 - $15,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-22",
+          "action": "S",
+          "asset": "SPDR Ser Tr State S&P 500 Gwth",
+          "ticker": "SPYG",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,000 - $15,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-22",
+          "action": "P",
+          "asset": "SPDR Ser Tr S&P Aerospace & Defense",
+          "ticker": "XAR",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,000 - $15,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-22",
+          "action": "S",
+          "asset": "SPDR Ser Tr Inter Term Treas ETF",
+          "ticker": "SPTI",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,000 - $15,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-22",
+          "action": "P",
+          "asset": "SPDR Ser Tr S&P 400 Mid Cap ETF",
+          "ticker": "SPMD",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,000 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-22",
+          "action": "S",
+          "asset": "Select Sector Spdr Energy Sel Sec ETF",
+          "ticker": "XLE",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,000 - $15,000",
+          "sourcePage": 2
+        }
+      ],
+      "sourceSha256": "9454f58bc7ba57923d610c15de0733b6126125b0f8c94a3cac41eb2c9b9e2dde",
+      "scanVersion": 2,
+      "extraction": "reviewed",
+      "partial": false
     },
     {
       "id": "20035806",
@@ -4535,8 +5524,310 @@
       "filed": "2026-11-05",
       "name": "Rohit Khanna",
       "district": "CA17",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-02",
+          "action": "P",
+          "asset": "INTUITIVE SURGICAL INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-13",
+          "action": "P",
+          "asset": "TEXAS INSTRUMENTS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-13",
+          "action": "P",
+          "asset": "EATON CORP PLC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-13",
+          "action": "P",
+          "asset": "CARNIVAL CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-13",
+          "action": "S",
+          "asset": "PENTAIR PLC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "P",
+          "asset": "ABBVIE INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "P",
+          "asset": "COSTCO WHOLESALE CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "P",
+          "asset": "REGENERON PHARMACEUTICAL INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "P",
+          "asset": "COSTAR GROUP INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-13",
+          "action": "P",
+          "asset": "CVS HEALTH CORP CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 15
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-09",
+          "action": "P",
+          "asset": "TAKEDA PHARMACEUTICAL CO LTD SPONSORED AOR CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 15
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S (partial)",
+          "asset": "JOHNSON & JOHNSON CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 15
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S (partial)",
+          "asset": "THE HOME DEPOT INC. CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 15
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S",
+          "asset": "BRISTOL MYERS SQUIBB COMPANY CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 16
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S",
+          "asset": "KIMBERLY CLARK CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 16
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S (partial)",
+          "asset": "VERTEX PHARMACEUTICALS INCORPO CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 16
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S",
+          "asset": "UNITED PARCEL SERVICE INC CLASS B COMMON STOCK",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 16
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S (partial)",
+          "asset": "BOSTON SCIENTIFIC CORP COMMON STOCK",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 17
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S",
+          "asset": "INCYTE CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 17
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S",
+          "asset": "VERISK ANALYTICS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 17
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S",
+          "asset": "CENCORA INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 17
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S",
+          "asset": "LENNAR CORPORATION CMN CLASS A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S",
+          "asset": "MCCORMICK & CO NON VTG SHRS CMN CLASS N",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S",
+          "asset": "FAIR ISAAC CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S",
+          "asset": "REGIONS FINANCIAL CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-07",
+          "action": "S",
+          "asset": "CROWN CASTLE INTL CORP CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 19
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-10-01",
+          "action": "P",
+          "asset": "MONOLITHIC POWER SYSTEMS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 21
+        }
+      ],
+      "sourceSha256": "47f873c24a983d3fba95d68dd3e0dd926c6cb267a58e7e9201781daa5c018479",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "20035778",
@@ -4993,8 +6284,12 @@
       "filed": "2026-10-27",
       "name": "Diana Harshbarger",
       "district": "TN01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "186ac84a35ebc78aeb55e571450a4f2339dfa6db0b2c3e6a990603a6b31215fc",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116390",
@@ -5003,8 +6298,12 @@
       "filed": "2026-10-27",
       "name": "Diana Harshbarger",
       "district": "TN01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "54861fe40a39bbaa5cbbd1580a52aef27aa442da0ff6f4b3de5caa58e90ae860",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116389",
@@ -5013,8 +6312,12 @@
       "filed": "2026-10-27",
       "name": "Diana Harshbarger",
       "district": "TN01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "5dc4c351d086a1921e499fb1bf9f0a6ae22616479dc72bcf309ed6fc5a31c62c",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "20035715",
@@ -5588,8 +6891,706 @@
       "filed": "2026-10-14",
       "name": "Michael T. McCaul",
       "district": "TX10",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-19",
+          "action": "P",
+          "asset": "VALVOLINE INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-12",
+          "action": "P",
+          "asset": "FTI CONSULTING INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-10",
+          "action": "P",
+          "asset": "ALLIANCE LAUNDRY HLDGS INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-20",
+          "action": "P",
+          "asset": "LOUISIANA PACIFIC CORP",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-20",
+          "action": "P",
+          "asset": "HAYWARD HLDGS INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-24",
+          "action": "P",
+          "asset": "MUELLER WATER PRODUCTS INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-21",
+          "action": "P",
+          "asset": "ALLIANCE LAUNDRY HLDGS INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-07",
+          "action": "P",
+          "asset": "TOWER SEMICONDUCTOR LTD",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-07",
+          "action": "P",
+          "asset": "INTUITIVE SURGICAL INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-07",
+          "action": "P",
+          "asset": "ASML HOLDING NV",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-13",
+          "action": "P",
+          "asset": "S&P GLOBAL INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 1
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-28",
+          "action": "P",
+          "asset": "AMAZON COM",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-19",
+          "action": "P",
+          "asset": "S&P GLOBAL INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-14",
+          "action": "P",
+          "asset": "EQT CORP",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-05",
+          "action": "P",
+          "asset": "EQT CORP",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-04",
+          "action": "P",
+          "asset": "FORMFACTOR INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-31",
+          "action": "P",
+          "asset": "INTUIT INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-05",
+          "action": "P",
+          "asset": "FORMFACTOR INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-27",
+          "action": "P",
+          "asset": "S&P GLOBAL INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-27",
+          "action": "P",
+          "asset": "INTUIT INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-25",
+          "action": "P",
+          "asset": "TAIWAN SEMICONDUCTOR MANUFACTURING SPON ADS",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-27",
+          "action": "P",
+          "asset": "EQT CORP",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-21",
+          "action": "P",
+          "asset": "AMAZON COM",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-24",
+          "action": "P",
+          "asset": "EQT CORP",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-27",
+          "action": "P",
+          "asset": "AMAZON COM",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-20",
+          "action": "P",
+          "asset": "AMAZON COM",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-25",
+          "action": "P",
+          "asset": "AMAZON COM",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-21",
+          "action": "P",
+          "asset": "MOBILITY GLOBAL INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-13",
+          "action": "S",
+          "asset": "INTUIT INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-14",
+          "action": "S",
+          "asset": "INTUIT INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-20",
+          "action": "S",
+          "asset": "INTUIT INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-25",
+          "action": "S",
+          "asset": "INTUIT INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-25",
+          "action": "S",
+          "asset": "ARTHUR J GALLAGHER & CO",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-25",
+          "action": "S",
+          "asset": "MASTERCARD INCORPORATED CL A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-17",
+          "action": "S",
+          "asset": "SAP ADR",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-24",
+          "action": "S",
+          "asset": "CONOCOPHILLIPS",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-26",
+          "action": "S",
+          "asset": "CONOCOPHILLIPS",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-07",
+          "action": "S",
+          "asset": "NETFLIX INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-25",
+          "action": "S",
+          "asset": "WORKDAY INC CL A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-18",
+          "action": "S",
+          "asset": "SAP ADR",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-19",
+          "action": "S",
+          "asset": "SAP ADR",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-21",
+          "action": "S",
+          "asset": "SAP ADR",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-31",
+          "action": "S",
+          "asset": "SAP ADR",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-13",
+          "action": "S",
+          "asset": "WORKDAY INC CL A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-27",
+          "action": "S",
+          "asset": "WORKDAY INC CL A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-28",
+          "action": "S",
+          "asset": "WORKDAY INC CL A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-13",
+          "action": "S",
+          "asset": "SAP ADR",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-05",
+          "action": "S",
+          "asset": "CONOCOPHILLIPS",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-14",
+          "action": "S",
+          "asset": "CONOCOPHILLIPS",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-07",
+          "action": "S",
+          "asset": "BOOKING HOLDINGS INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-04",
+          "action": "S",
+          "asset": "ARISTA NETWORKS INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-07",
+          "action": "S",
+          "asset": "UBER TECHNOLOGIES INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-07",
+          "action": "S",
+          "asset": "REDDIT INC CL A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-20",
+          "action": "S",
+          "asset": "WORKDAY INC CL A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-04",
+          "action": "S",
+          "asset": "INSIGHT ENTERPRISES INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-21",
+          "action": "S",
+          "asset": "HURON CONSULTING GROUP INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-19",
+          "action": "S",
+          "asset": "FORTUNE BRANDS INNOVATIONS INC CO",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-03",
+          "action": "S",
+          "asset": "INSIGHT ENTERPRISES INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-20",
+          "action": "S",
+          "asset": "FORTUNE BRANDS INNOVATIONS INC CO",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-25",
+          "action": "P",
+          "asset": "ACCENTURE PLC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-28",
+          "action": "P",
+          "asset": "ACCENTURE PLC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-28",
+          "action": "S",
+          "asset": "MERCK &CO INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-08-25",
+          "action": "S",
+          "asset": "NUCOR CORP",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 4
+        }
+      ],
+      "sourceSha256": "868a9ff5f287ed4e10a63a66dfc75a38a5309ecdd98d883f1362aab3cb79f662",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "9116377",
@@ -5598,8 +7599,148 @@
       "filed": "2026-10-14",
       "name": "Michael T. McCaul",
       "district": "TX10",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ABBOTT LABS",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ADOBE INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "None",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ADVANCED MICRO D INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "None",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "AERCAP HOLDINGS NV",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ALCOA CORP",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ALPHABET INC CL A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$250,001 - $500,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ALPHABET INC CL C",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "AMAZON COM INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$500,001 - $1,000,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "AON PLC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "APPLE INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "None",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "APPLIED INDUSTRIAL TECHNOLOGIES",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "APTARGROUP INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ARAMARK COM",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ARISTA NETWORKS INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ARROW ELECTRONICS, INC",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 2
+        }
+      ],
+      "sourceSha256": "1a32dc422855b154b82fb44f3425ba65f95df8fa53478bb9b4f7833ba678c770",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "20035652",
@@ -6585,8 +8726,398 @@
       "filed": "2026-10-07",
       "name": "Rohit Khanna",
       "district": "CA17",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-11",
+          "action": "S",
+          "asset": "PROLOGIS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-11",
+          "action": "S (partial)",
+          "asset": "BOOKING HOLDINGS INC, CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-11",
+          "action": "S",
+          "asset": "MONSTER BEVERAGE CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "P",
+          "asset": "VERIZON COMMUNICATIONS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 10
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "P",
+          "asset": "NEXTERA ENERGY INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 10
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "P",
+          "asset": "PEPSICO INC. CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 10
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "P",
+          "asset": "COSTCO WHOLESALE CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 10
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "P",
+          "asset": "PACCAR INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 12
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "P",
+          "asset": "TRACTOR SUPPLY COMPANY CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 12
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "S",
+          "asset": "AMERICAN ELECTRIC POWER INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "S",
+          "asset": "CONSOLIDATED EDISON INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "S (partial)",
+          "asset": "THE HOME DEPOT INC. CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "S",
+          "asset": "AMEREN CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 14
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "S",
+          "asset": "AIR PRODUCTS & CHEMICALS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 15
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "S (partial)",
+          "asset": "BLACKROCK FUNDING INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 16
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "S",
+          "asset": "DOLLAR TREE STORES INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 17
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "S",
+          "asset": "AON PUBLIC LIMITED COMPANY CMN CLASS A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 17
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "S (partial)",
+          "asset": "UBER TECHNOLOGIES INC. CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 17
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-25",
+          "action": "S",
+          "asset": "INTUIT INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 17
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "P",
+          "asset": "THE HOME DEPOT INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "P",
+          "asset": "TIX COMPANIES INC (NEW) CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "P",
+          "asset": "JOHNSON & JOHNSON CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 18
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "P",
+          "asset": "INTEL CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 19
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "P",
+          "asset": "STRYKER CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 19
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "P",
+          "asset": "HUBBELL INCORPORATED CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 20
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "P",
+          "asset": "ADVANCED MICRO DEVICES INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 22
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "S (partial)",
+          "asset": "APPLE INC. CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 23
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "S",
+          "asset": "TEXAS INSTRUMENTS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 23
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "S (partial)",
+          "asset": "SHERWIN WILLIAMS CO CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 24
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "S",
+          "asset": "HILTON WORLDWIDE HOLDINGS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 24
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "S",
+          "asset": "ASSURANT INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 24
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "S (partial)",
+          "asset": "VERTIV HOLDINGS LLC CMN CLASS A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 26
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-04",
+          "action": "S (partial)",
+          "asset": "AMAZON COM INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 26
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-23",
+          "action": "P",
+          "asset": "ON SEMICONDUCTOR CORPORATION CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 28
+        },
+        {
+          "status": "스캔 원문 확인",
+          "traded": "2026-09-23",
+          "action": "S (partial)",
+          "asset": "COHERENT CORP CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 29
+        }
+      ],
+      "sourceSha256": "9112dbf52d805f97500c314cbfacf58b114c9448d0f9a81091bafdff63da1a95",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "20035590",
@@ -7169,8 +9700,12 @@
       "filed": "2026-10-01",
       "name": "Diana Harshbarger",
       "district": "TN01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "470d2adc55e9a76e321d398323ddca8fe4c4037248299e91c32ea1a0eefe83c5",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116356",
@@ -7179,8 +9714,12 @@
       "filed": "2026-10-01",
       "name": "Diana Harshbarger",
       "district": "TN01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "6a7145534565f06a8a399ef611fc51c46cdeaa13fa8392beabb2978b8def98f7",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116355",
@@ -7189,8 +9728,12 @@
       "filed": "2026-10-01",
       "name": "Diana Harshbarger",
       "district": "TN01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "ba4aa68e3aad02aad29efc952b777a0fc3bd416bbeb48e335497e15146d10763",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "20035555",
@@ -8181,8 +10724,9 @@
       "filed": "2026-09-24",
       "name": "Lauren Boebert",
       "district": "CO04",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "extraction": "nothing_reported"
     },
     {
       "id": "9116342",
@@ -8192,7 +10736,11 @@
       "name": "Harold Dallas Rogers",
       "district": "KY05",
       "parsed": false,
-      "rows": []
+      "rows": [],
+      "sourceSha256": "595f56ee7d8b5528b34939d9e7a85ec01981d89432f525289d7320cca4c4ea69",
+      "scanVersion": 2,
+      "extraction": "ambiguous_security",
+      "partial": false
     },
     {
       "id": "20035499",
@@ -13126,8 +15674,9 @@
       "filed": "2026-08-31",
       "name": "Stacey Plaskett",
       "district": "VI00",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "extraction": "nothing_reported"
     },
     {
       "id": "9116230",
@@ -13137,7 +15686,10 @@
       "name": "Vicente Gonzalez",
       "district": "TX34",
       "parsed": false,
-      "rows": []
+      "rows": [],
+      "sourceSha256": "844ed502d031aa8508eb66963a114725d2110e78d843f929453cfcec408e6dd7",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan"
     },
     {
       "id": "10081687",
@@ -13233,8 +15785,1174 @@
       "filed": "2026-08-13",
       "name": "Diana Harshbarger",
       "district": "TN01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT APPLE INC",
+          "ticker": "AAPL",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT ABBVIE INC",
+          "ticker": "ABBV",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT AECOM",
+          "ticker": "ACM",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT ADOBE INC",
+          "ticker": "ADBE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT AUTOMATIC DATA PROCESSING",
+          "ticker": "ADP",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT KONINKLIJKE AHOLD-SP ADR",
+          "ticker": "ADRNY",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT AUTODESK INC",
+          "ticker": "ADSK",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT AMERICAN ELECTRIC POWER",
+          "ticker": "AEP",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT AMERICAN TOWER CORP",
+          "ticker": "AMT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT AMAZON COM INC",
+          "ticker": "AMZN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT BROADCOM INC",
+          "ticker": "AVGO",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT AUTOZONE INC",
+          "ticker": "AZO",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT BANK OF AMERICA CORP",
+          "ticker": "BAC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT BOOZ ALLEN HAMILTON HOLDINGS",
+          "ticker": "BAH",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT BOOKING HOLDINGS INC",
+          "ticker": "BKNG",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT BAKER HUGHES CO",
+          "ticker": "BKR",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT BRISTOL MYERS SQUIBB CO",
+          "ticker": "BMY",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT CBOE GLOBAL MARKETS INC",
+          "ticker": "CBOE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT CDW CORP/DE",
+          "ticker": "CDW",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT COMCAST CORP CLASS A",
+          "ticker": "CMCSA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT CENTENE CORP",
+          "ticker": "CNC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT CENTERPOINT ENERGY INC",
+          "ticker": "CNP",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT CENCORA INC",
+          "ticker": "COR",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT COSTCO WHOLESALE CORP",
+          "ticker": "COST",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT CSX CORP",
+          "ticker": "CSX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT CVS HEALTH CORP",
+          "ticker": "CVS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT CHEVRON CORP",
+          "ticker": "CVX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT WALT DISNEY CO/THE",
+          "ticker": "DIS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT AMDOCS LTD",
+          "ticker": "DOX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT DOMINO S PIZZA INC",
+          "ticker": "DPZ",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT ELECTRONIC ARTS INC",
+          "ticker": "EA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT EVEREST GROUP LTD",
+          "ticker": "EG",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT ELEVANCE HEALTH INC",
+          "ticker": "ELV",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT EOG RESOURCES INC",
+          "ticker": "EOG",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT EATON CORP PLC",
+          "ticker": "ETN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT EDWARDS LIFESCIENCES CORP",
+          "ticker": "EW",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT FIDELITY NATIONAL INFO SERV",
+          "ticker": "FIS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT FORTINET INC",
+          "ticker": "FTNT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT GENPACT LTD",
+          "ticker": "G",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT GEN DIGITAL INC",
+          "ticker": "GEN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT GENERAL MILLS INC",
+          "ticker": "GIS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT ALPHABET INC-CL C",
+          "ticker": "GOOG",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT ALPHABET INC CL A",
+          "ticker": "GOOGL",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT GOLDMAN SACHS GROUP INC",
+          "ticker": "GS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT HYATT HOTELS CORP CL A",
+          "ticker": "H",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT HOME DEPOT INC",
+          "ticker": "HD",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT HOULIHAN LOKEY INC",
+          "ticker": "HLI",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT HONEYWELL INTERNATIONAL INC",
+          "ticker": "HON",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT INTERCONTINENTAL EXCHANGE IN",
+          "ticker": "ICE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT ILLUMINA INC",
+          "ticker": "ILMN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT IQVIA HOLDINGS INC",
+          "ticker": "IQV",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT INGERSOLL RAND INC",
+          "ticker": "IR",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT JOHNSON & JOHNSON",
+          "ticker": "JNJ",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT JPMORGAN CHASE & CO",
+          "ticker": "JPM",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT KEURIG DR PEPPER INC",
+          "ticker": "KDP",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT KLA CORP",
+          "ticker": "KLAC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT KNIGHT-SWIFT TRANSPORTATION",
+          "ticker": "KNX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT COCA-COLA CO/THE",
+          "ticker": "KO",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT LINDE PLC",
+          "ticker": "LIN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT ELI LILLY & CO",
+          "ticker": "LLY",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT LOCKHEED MARTIN CORP",
+          "ticker": "LMT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT LPL FINANCIAL HOLDINGS INC",
+          "ticker": "LPLA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 5
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT LYONDELLBASELL INDU-CL A",
+          "ticker": "LYB",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT MASTERCARD INC A",
+          "ticker": "MA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT MCKESSON CORP",
+          "ticker": "MCK",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT MEDTRONIC PLC",
+          "ticker": "MDT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT META PLATFORMS INC CLASS A",
+          "ticker": "META",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT ALTRIA GROUP INC",
+          "ticker": "MO",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT MERCK & CO INC",
+          "ticker": "MRK",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT MARSH & MCLENNAN COS",
+          "ticker": "MRSH",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT MICROSOFT CORP",
+          "ticker": "MSFT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT MOTOROLA SOLUTIONS INC",
+          "ticker": "MSI",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT NEXTERA ENERGY INC",
+          "ticker": "NEE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT NIKE INC-CL B",
+          "ticker": "NKE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT NORTHROP GRUMMAN CORP",
+          "ticker": "NOC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT SERVICENOW INC",
+          "ticker": "NOW",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT NVIDIA CORP",
+          "ticker": "NVDA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT NXP SEMICONDUCTORS NV",
+          "ticker": "NXPI",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT ORACLE CORP",
+          "ticker": "ORCL",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 6
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT O REILLY AUTOMOTIVE INC",
+          "ticker": "ORLY",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT OTIS WORLDWIDE CORP",
+          "ticker": "OTIS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT PAYCHEX INC",
+          "ticker": "PAYX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT PACCAR INC",
+          "ticker": "PCAR",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT PEPSICO INC",
+          "ticker": "PEP",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT PROCTER & GAMBLE CO/THE",
+          "ticker": "PG",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT PROGRESSIVE CORP",
+          "ticker": "PGR",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT PROLOGIS INC",
+          "ticker": "PLD",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT PHILIP MORRIS INTERNATIONAL",
+          "ticker": "PM",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT PNC FINANCIAL SERVICES GROUP",
+          "ticker": "PNC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT PAYPAL HOLDINGS INC",
+          "ticker": "PYPL",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT QUALCOMM INC",
+          "ticker": "QCOM",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT RESTAURANT BRANDS INTERN",
+          "ticker": "QSR",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT REGENERON PHARMACEUTICALS",
+          "ticker": "REGN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT RELX PLC SPON ADR",
+          "ticker": "RELX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT ROCHE HOLDINGS LTD SPONS ADR",
+          "ticker": "RHHBY",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT REGAL REXNORD CORP",
+          "ticker": "RRX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT RTX CORPORATION",
+          "ticker": "RTX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT SCHWAB (CHARLES) CORP",
+          "ticker": "SCHW",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT SERVICE CORP INTERNATIONAL",
+          "ticker": "SCI",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 7
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT SHELL PLC-ADR",
+          "ticker": "SHEL",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT SELECTIVE INSURANCE GROUP",
+          "ticker": "SIGI",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT SANDISK CORP",
+          "ticker": "SNDK",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT STELLANTIS NV",
+          "ticker": "STLA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT CONSTELLATION BRANDS INC-A",
+          "ticker": "STZ",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT THERMO FISHER SCIENTIFIC INC",
+          "ticker": "TMO",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT T-MOBILE US INC",
+          "ticker": "TMUS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT TEXAS INSTRUMENTS INC",
+          "ticker": "TXN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT UNITEDHEALTH GROUP INC",
+          "ticker": "UNH",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT UNITED RENTALS INC",
+          "ticker": "URI",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT VISA INC-CLASS A SHARES",
+          "ticker": "V",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT VERISIGN INC",
+          "ticker": "VRSN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT VERTEX PHARMACEUTICALS INC",
+          "ticker": "VRTX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT VERIZON COMMUNICATIONS INC",
+          "ticker": "VZ",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT WESTERN DIGITAL CORP",
+          "ticker": "WDC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT WALMART INC",
+          "ticker": "WMT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT WILLIS TOWERS WATSON PLC",
+          "ticker": "WTW",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT XCEL ENERGY INC",
+          "ticker": "XEL",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "DHRT ZOETIS INC",
+          "ticker": "ZTS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "HFT I APPLE INC",
+          "ticker": "AAPL",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "HFT I ABBVIE INC",
+          "ticker": "ABBV",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "HFT I AECOM",
+          "ticker": "ACM",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "HFT I ADOBE INC",
+          "ticker": "ADBE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "HFT I AUTOMATIC DATA PROCESSING",
+          "ticker": "ADP",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "HFT I KONINKLIJKE AHOLD-SP ADR",
+          "ticker": "ADRNY",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "HFT I AUTODESK INC",
+          "ticker": "ADSK",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "HFT I AMERICAN ELECTRIC POWER",
+          "ticker": "AEP",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "HFT I ALIGN TECHNOLOGY INC",
+          "ticker": "ALGN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "HFT I AMERICAN TOWER CORP",
+          "ticker": "AMT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "HFT I AMAZON COM INC",
+          "ticker": "AMZN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 9
+        }
+      ],
+      "sourceSha256": "1604849e3a9fbb94d31b2493b1d5899873213093376cf6f4e67a5c7deed4030f",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "9116295",
@@ -13243,8 +16961,67 @@
       "filed": "2026-08-13",
       "name": "Michael Patrick Guest",
       "district": "MS03",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Wal Mart de Mexico (Computershare ADR)",
+          "ticker": "WMMVY",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ET DC Meta Platforms Inc",
+          "ticker": "META",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ET DC AT&T Inc",
+          "ticker": "T",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ET INV Bank of America Corporation",
+          "ticker": "BAC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ET INV Howard Hughes Holdings Inc",
+          "ticker": "HHH",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ET INV Sirius XM Holdings Inc",
+          "ticker": "SIRI",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        }
+      ],
+      "sourceSha256": "9a844886233a297a466eb5cbdaeeb0c3479b79f2a6935dc3273c84edecdfafdd",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "9116274",
@@ -13254,7 +17031,10 @@
       "name": "Burgess Owens",
       "district": "UT04",
       "parsed": false,
-      "rows": []
+      "rows": [],
+      "sourceSha256": "14339abdcdcf82c697eff922419904d6d4c9a2bca719d60bb91280c149337178",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan"
     },
     {
       "id": "10081643",
@@ -42158,8 +45938,12 @@
       "filed": "2026-08-12",
       "name": "Dina Titus",
       "district": "NV01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "aad95b5799d27269104494df63cc868bbd090d17b60ca09a37821163ecd32165",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116304",
@@ -42168,8 +45952,175 @@
       "filed": "2026-08-12",
       "name": "George Whitesides",
       "district": "CA27",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Vanguard S&P 500 ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$500,001 - $1,000,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "FTSE All-World ex Smallcap ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "None",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "FTSE Emerging Mkt ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "None",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Mid-Cap Growth ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "None",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Mid Cap Value ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "None",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Small Cap Growth ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "None",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Small Cap Value ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "None",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "iShares Mid Cap ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$50,001 - $100,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "iShares Tech Software ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "None",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "MSCI USA Quality ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$250,001 - $500,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Russell 1000 Value ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Financial Select Sector ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Technology Sector ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$250,001 - $500,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "VanEck Semiconductor ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "S&P 500 Equal Weight ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "$250,001 - $500,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "S&P 500 Quality ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "$500,001 - $1,000,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Invesco QQQ ETF",
+          "ticker": "QQQ",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "$250,001 - $500,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "S&P Mid Cap ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "None",
+          "sourcePage": 4
+        }
+      ],
+      "sourceSha256": "fd0d9cf57f9acf32ff040bd7b80bb128a082b5f0e5ec324fa927a3574401395f",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "9116275",
@@ -42178,8 +46129,12 @@
       "filed": "2026-08-12",
       "name": "Joaquin Castro",
       "district": "TX20",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "1a02c5408937d608ae4a756eaf40d81433b347d1191778915939ca733a132fcc",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "10081600",
@@ -42612,8 +46567,9 @@
       "filed": "2026-08-12",
       "name": "James Michael Johnson",
       "district": "LA04",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "extraction": "nothing_reported"
     },
     {
       "id": "10078096",
@@ -50349,8 +54305,67 @@
       "filed": "2026-08-10",
       "name": "Rohit Khanna",
       "district": "CA17",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ABBOTT LABORATORIES CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ABBVIE INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "None",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ACCENTURE PLC CMN CLASS A",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ADOBE INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "AIR PRODUCTS & CHEMICALS INC CMN",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ALLSTATE CORPORATION COMMON STOCK",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "None",
+          "sourcePage": 2
+        }
+      ],
+      "sourceSha256": "a5fe8e8dc1ae06d1ee65efbb513f3f1e52523c876fb983c3eb8bf9550c115efc",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "10077978",
@@ -56690,8 +60705,12 @@
       "filed": "2026-08-04",
       "name": "Elise M. Stefanik",
       "district": "NY21",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "90d630fab7ce0f1cfc930839bdf00a47dc13d9263e1bb734cad1b7e56238c5bf",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "10081384",
@@ -58233,7 +62252,10 @@
       "name": "Harold Dallas Rogers",
       "district": "KY05",
       "parsed": false,
-      "rows": []
+      "rows": [],
+      "sourceSha256": "00ba074e0adf96dfe973bdb92ef4694a6c1b75d54ebd7f51dba53bd909d2f6bc",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan"
     },
     {
       "id": "10078029",
@@ -58613,7 +62635,10 @@
       "name": "Danny K. Davis",
       "district": "IL07",
       "parsed": false,
-      "rows": []
+      "rows": [],
+      "sourceSha256": "77637414c1a122e1afc997e68ea35e6e72065e6d9d798e406c1b5db217c15452",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan"
     },
     {
       "id": "10078334",
@@ -59730,8 +63755,94 @@
       "filed": "2026-07-10",
       "name": "Brad Sherman",
       "district": "CA32",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Walt Disney Company Stock",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Procter + Gamble Corporation Stock",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Verizon Communications Inc Stock",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Vanguard Mid Cap Growth ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$500,001 - $1,000,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "iShares 0-5 Year TIPS ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$250,001 - $500,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Vanguard Growth ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$500,001 - $1,000,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "iShares 0-5 Year TIPS ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 10
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "iShares 0-5 Year TIPS ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 10
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "iShares 0-5 Year TIPS ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 10
+        }
+      ],
+      "sourceSha256": "1e62674c0e2f3514f7b058325cb6d9b999764e4542647aa710fe92d1133a9eda",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "10076866",
@@ -59939,8 +64050,130 @@
       "filed": "2026-06-30",
       "name": "Keith Alan Self",
       "district": "TX03",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Merck & Co, Inc.",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Chevron Corp.",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "ATT",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Exxon Mobile Corp.",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "IBM",
+          "ticker": "IBM",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Warner Bros - Discovery",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1 - $1,000",
+          "sourcePage": 2
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Organon + Co.",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1 - $1,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Kyndryl Holdings Inc.",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1 - $1,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Genuine Parts Co",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "NVIDIA Corp",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Pepsico Inc",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Leidos Holdings Inc.",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Science Applications Intl Corp",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1 - $1,000",
+          "sourcePage": 3
+        }
+      ],
+      "sourceSha256": "b85b95eba2e56c6fd07af7c604f9befbb0f94c334b020b05fcb512c59f0f21cc",
+      "scanVersion": 2,
+      "extraction": "reviewed",
+      "partial": false
     },
     {
       "id": "10081164",
@@ -61960,7 +66193,10 @@
       "name": "Bonnie Watson Coleman",
       "district": "NJ12",
       "parsed": false,
-      "rows": []
+      "rows": [],
+      "sourceSha256": "9815a323904a1740cd56a9a337da002de6ccc6fe405bb247ad4d5a6748893fab",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan"
     },
     {
       "id": "10078554",
@@ -66422,8 +70658,9 @@
       "filed": "2026-05-15",
       "name": "David G. Valadao",
       "district": "CA22",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "extraction": "nothing_reported"
     },
     {
       "id": "10075170",
@@ -67543,7 +71780,10 @@
       "name": "Jeff Mr Van Drew",
       "district": "NJ02",
       "parsed": false,
-      "rows": []
+      "rows": [],
+      "sourceSha256": "014622e7590e6690a3065ad9d7974787179d1c623a0aaf6f0481d582ef3ffeb7",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan"
     },
     {
       "id": "9116168",
@@ -67552,8 +71792,12 @@
       "filed": "2026-05-14",
       "name": "Mike Thompson",
       "district": "CA04",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "047bb72e5f7239961ecb4ac5162c2cb6fd8dfac6f7f68fd4f7ed79a138663f42",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116167",
@@ -67562,8 +71806,31 @@
       "filed": "2026-05-14",
       "name": "Mike Rogers",
       "district": "AL03",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Noble Bank Stock",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$100,001 - $250,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "So. Company Stock",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        }
+      ],
+      "sourceSha256": "09a2e7819baf261a6d667bdf235407eee5c8b31914238acac261765943219a4d",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "9116166",
@@ -67572,8 +71839,12 @@
       "filed": "2026-05-14",
       "name": "Mike Quigley",
       "district": "IL05",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "149da72ce3b5401b07e6a1cb8a4b8bca064df1ed3d0b63639aa370e95b991f41",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116165",
@@ -67582,8 +71853,12 @@
       "filed": "2026-05-14",
       "name": "Jerrold Nadler",
       "district": "NY12",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "a4f0144eea319e54d35d03a1cb94ff0f618bdf27252bd4230d026fba6cd055fb",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116163",
@@ -67592,8 +71867,85 @@
       "filed": "2026-05-14",
       "name": "Doris O. Matsui",
       "district": "CA07",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Aspen Charitable Remainder Trust - Vanguard Total Stock Market ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "Over $1,000,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Aspen Charitable Remainder Trust - Vanguard ESG US Stock ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "Over $1,000,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Aspen Charitable Remainder Trust 2 - Vanguard Total Stock Market ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "Over $1,000,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Aspen Charitable Remainder Trust 2 - Vanguard ESG US Stock ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "Over $1,000,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Landmark Charitable Remainder Trust - Vanguard ESG US Stock ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "Over $1,000,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Landmark Charitable Remainder Trust - Vanguard Total Stock Market ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "Over $1,000,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Persimmon Charitable Remainder Trust - Vanguard Total Stock Market ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "Over $1,000,000",
+          "sourcePage": 4
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Persimmon Charitable Remainder Trust - Vanguard ESG US Stock ETF",
+          "ticker": "",
+          "assetType": "EF",
+          "owner": "SP",
+          "value": "Over $1,000,000",
+          "sourcePage": 4
+        }
+      ],
+      "sourceSha256": "c15dc176745b17aeeccd7a15244523688915d8575ae336f029edca3e337052fd",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "9116161",
@@ -67602,8 +71954,211 @@
       "filed": "2026-05-14",
       "name": "Brett Guthrie",
       "district": "KY02",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Agency Bond iShares Agency Bond Fund",
+          "ticker": "AGZ",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 8
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Core MSCI EAFE",
+          "ticker": "IEFA",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Core MSCI Emerging Mkt",
+          "ticker": "IEMG",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "MSCI USA Quality Factor",
+          "ticker": "QUAL",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Core US Aggregate Bond",
+          "ticker": "AGG",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1 - $1,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Broad US Investment Grade Corp Bond",
+          "ticker": "USIG",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1 - $1,000",
+          "sourcePage": 9
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "High Yield Corp Bond",
+          "ticker": "HYG",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 10
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Core S&P Small Cap",
+          "ticker": "IJR",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 10
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "S&P Value",
+          "ticker": "IVE",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 10
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "S&P Growth",
+          "ticker": "IVW",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 10
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Dividend Growth",
+          "ticker": "DGRO",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 10
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "MSCI Japan",
+          "ticker": "EWJ",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 11
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Emerging Markets Except China",
+          "ticker": "EMXC",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 11
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Schwab Intermediate Term US Treasury",
+          "ticker": "SCHR",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 11
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Schwab Short Term US Treasury",
+          "ticker": "SCHO",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 11
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "State Street SPDR Long Term Treasury",
+          "ticker": "SPTL",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 12
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Vanguard Russell 2000",
+          "ticker": "VTWO",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 12
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Vanguard Mortgage Backed Securities",
+          "ticker": "VMBS",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 12
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Vanguard Mid Cap Growth",
+          "ticker": "VOT",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 12
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Vanguard Mid Cap Value",
+          "ticker": "VOE",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Vanguard S&P 500",
+          "ticker": "VOO",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 13
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "First Trust NASDAQ 100 Tech Sector Index Fund",
+          "ticker": "QTEC",
+          "assetType": "EF",
+          "owner": "JT",
+          "value": "None",
+          "sourcePage": 13
+        }
+      ],
+      "sourceSha256": "c1f5d6d8b43e23e833b18a879b01687825e6b3c83f2c04fb95abb6dde154560e",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "9116157",
@@ -67612,8 +72167,12 @@
       "filed": "2026-05-14",
       "name": "Angela Dawn Craig",
       "district": "MN02",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "100b131b3a6ad55f54321eca8a56bcd964cfb057a594e5ec428c8576d63a1277",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116155",
@@ -67622,8 +72181,40 @@
       "filed": "2026-05-14",
       "name": "Troy A. Carter Sr",
       "district": "LA02",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [
+        {
+          "status": "스캔 원문 확인",
+          "asset": "Apple",
+          "ticker": "",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "GE",
+          "ticker": "GE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "sourcePage": 3
+        },
+        {
+          "status": "스캔 원문 확인",
+          "asset": "INTC",
+          "ticker": "INTC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "None",
+          "sourcePage": 3
+        }
+      ],
+      "sourceSha256": "722fa1b8daf3552d3c6bfc0f80678d3c92891e6ac985241191b1b68a4487d377",
+      "scanVersion": 2,
+      "extraction": "partial",
+      "partial": true
     },
     {
       "id": "10078274",
@@ -72172,8 +76763,9 @@
       "filed": "2026-05-13",
       "name": "Maxwell Alejandro Frost",
       "district": "FL10",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "extraction": "nothing_reported"
     },
     {
       "id": "10077869",
@@ -72202,8 +76794,9 @@
       "filed": "2026-05-13",
       "name": "Kimberlyn Kay King-Hinds",
       "district": "MP00",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "extraction": "nothing_reported"
     },
     {
       "id": "10077463",
@@ -73465,8 +78058,12 @@
       "filed": "2026-05-12",
       "name": "Gwen Moore",
       "district": "WI04",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "cb0785cccb5331cb9aee2ae634e507c4859e8aa1170d6e293288ac1844883924",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116162",
@@ -73476,7 +78073,10 @@
       "name": "Gus M. Bilirakis",
       "district": "FL12",
       "parsed": false,
-      "rows": []
+      "rows": [],
+      "sourceSha256": "e26c950c38a35e795abd3312899ee12eabf646dc23a04336ffae608a69e2f810",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan"
     },
     {
       "id": "9116159",
@@ -73486,7 +78086,10 @@
       "name": "Charles J. \"Chuck\" Fleischmann",
       "district": "TN03",
       "parsed": false,
-      "rows": []
+      "rows": [],
+      "sourceSha256": "0507b202848291152d94f703a5dcacb910fc3496f7f2a3d7f5d06161be44f3bf",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan"
     },
     {
       "id": "10077643",
@@ -75335,8 +79938,9 @@
       "filed": "2026-05-06",
       "name": "Clay Captain Higgins",
       "district": "LA03",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "extraction": "nothing_reported"
     },
     {
       "id": "10076771",
@@ -75662,8 +80266,12 @@
       "filed": "2026-04-29",
       "name": "Paul A. Gosar",
       "district": "AZ09",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "ea262559466cabe7bf4a777ef47319e7a972c06fcba29ab52504caa3c6d58b2a",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "9116158",
@@ -75672,8 +80280,12 @@
       "filed": "2026-04-29",
       "name": "Thomas Earl Emmer Jr",
       "district": "MN06",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "sourceSha256": "91a8db733875e19d1349022ccbbb9f72725137cc0ab0b79f0f314860079a905c",
+      "scanVersion": 2,
+      "extraction": "outside_scope",
+      "partial": false
     },
     {
       "id": "10076378",
@@ -78366,8 +82978,9 @@
       "filed": "2026-04-06",
       "name": "Eric A. \"Rick\" Crawford",
       "district": "AR01",
-      "parsed": false,
-      "rows": []
+      "parsed": true,
+      "rows": [],
+      "extraction": "nothing_reported"
     },
     {
       "id": "10074953",

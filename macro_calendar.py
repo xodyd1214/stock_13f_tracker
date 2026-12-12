@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 FOMC_URL = "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
 FOMC_TIME_URL = "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
 FRED_CALENDAR = "https://fred.stlouisfed.org/releases/calendar"
+BLS_SCHEDULE = "https://www.bls.gov/schedule/{}/home.htm"
 EASTERN = ZoneInfo("America/New_York")
 CENTRAL = ZoneInfo("America/Chicago")
 RELEASES = {
@@ -73,6 +74,24 @@ def parse_fred_calendar(html, year, key):
     return events
 
 
+def parse_bls_schedule(html, year, key):
+    """Use the Eastern time printed on each release row, including DST changes."""
+    label = "Consumer Price Index" if key == "calendarCpi" else "Employment Situation"
+    _, category, name = RELEASES[key]
+    result = []
+    for row in re.findall(r"<tr\b[^>]*>(.*?)</tr>", html, re.I | re.S):
+        line = " ".join(unescape(re.sub(r"<[^>]*>", " ", row)).split())
+        match = re.search(r"([A-Za-z]+ \d{1,2}, " + str(year) + r") (\d{1,2}:\d{2} [AP]M) "
+                          + label + r" for \w+ \d{4}\b", line, re.I)
+        if match:
+            day = datetime.strptime(match[1], "%B %d, %Y").date()
+            stamp = release_stamp(day, datetime.strptime(match[2], "%I:%M %p").time(), EASTERN)
+            result.append(dict(name=name, category=category, date=day.isoformat(), releaseAt=stamp,
+                               source=key, sourceUrl=BLS_SCHEDULE.format(year)))
+    validate_calendar(result)
+    return result
+
+
 def validate_calendar(events):
     if not isinstance(events, list):
         raise ValueError("Macro calendar must be a list")
@@ -89,9 +108,11 @@ def validate_calendar(events):
                 raise ValueError("Invalid FOMC release timestamp")
         else:
             release_id, category, name = RELEASES[key]
-            expected = (category, name, f"{FRED_CALENDAR}?rid={release_id}&y={start.year}")
-            if published.astimezone(CENTRAL).date() != start:
-                raise ValueError("Invalid FRED release timestamp")
+            bls = event["sourceUrl"] == BLS_SCHEDULE.format(start.year)
+            expected = (category, name, BLS_SCHEDULE.format(start.year) if bls else
+                        f"{FRED_CALENDAR}?rid={release_id}&y={start.year}")
+            if published.astimezone(EASTERN if bls else CENTRAL).date() != start:
+                raise ValueError("Invalid release timestamp")
         identity = (key, published)
         if (event["category"], event["name"], event["sourceUrl"]) != expected or identity in seen:
             raise ValueError("Invalid or duplicate macro calendar event")
