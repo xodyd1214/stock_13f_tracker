@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-12T21:14:25Z",
+  "checkedAt": "2026-12-12T22:35:55Z",
   "datasets": {
     "form13f": {
       "asOf": "2026-09-30",
@@ -12,7 +12,7 @@
         "2026-09-30": 41
       },
       "name": "Form 13F",
-      "lastSuccessAt": "2026-12-12T21:14:25Z"
+      "lastSuccessAt": "2026-12-12T22:35:55Z"
     },
     "direct": {
       "asOf": "2026-12-11",
@@ -20,7 +20,7 @@
       "issue": "",
       "status": "ok",
       "name": "Form 4 · 직접 매수",
-      "lastSuccessAt": "2026-12-12T21:14:25Z"
+      "lastSuccessAt": "2026-12-12T22:35:55Z"
     },
     "archive": {
       "asOf": "2026-12-11",
@@ -28,7 +28,7 @@
       "issue": "",
       "status": "ok",
       "name": "Form 4 · 주요 기업 전체 거래",
-      "lastSuccessAt": "2026-12-12T21:14:25Z"
+      "lastSuccessAt": "2026-12-12T22:35:55Z"
     },
     "listings": {
       "asOf": "2026-12-11",
@@ -36,7 +36,7 @@
       "issue": "",
       "status": "ok",
       "name": "미국 상장 종목",
-      "lastSuccessAt": "2026-12-12T21:14:25Z"
+      "lastSuccessAt": "2026-12-12T22:35:55Z"
     },
     "13D": {
       "asOf": "2026-12-11",
