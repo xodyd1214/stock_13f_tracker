@@ -7,6 +7,7 @@ from io import BytesIO
 import json
 import re
 import time
+from typing import NamedTuple
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
@@ -37,21 +38,23 @@ def edgar_date(value):
     return date(int(value[:4]), int(value[4:6]), int(value[6:]))
 
 
-def index_dates(get, start, cutoff):
-    dates = set()
+def daily_indexes(get, start, cutoff):
+    indexes = {}
     quarters = {(d.year, (d.month - 1) // 3 + 1) for d in (start, cutoff)}
     for year, quarter in sorted(quarters):
         path = f"/Archives/edgar/daily-index/{year}/QTR{quarter}/index.json"
         items = json.loads(get(path))["directory"]["item"]
         for item in items:
-            match = re.fullmatch(r"master\.([0-9]{8})\.idx", item["name"])
+            # Some EDGAR days have only a company index. Prefer master when
+            # both are present, regardless of the directory's sort order.
+            match = re.fullmatch(r"(master|company)\.([0-9]{8})\.idx", item["name"])
             if match:
-                day = edgar_date(match[1])
-                if start <= day <= cutoff:
-                    dates.add(day)
-    if not dates:
+                day = edgar_date(match[2])
+                if start <= day <= cutoff and (match[1] == "master" or day not in indexes):
+                    indexes[day] = match[1]
+    if not indexes:
         raise ValueError("No recent EDGAR daily indexes were available")
-    return sorted(dates)
+    return indexes
 
 
 def validate_listed_companies(snapshot):
@@ -82,17 +85,37 @@ def listed_companies(get):
     return snapshot
 
 
-def indexed_filings(raw, issuers):
-    lines = raw.decode("latin-1").splitlines()
+def daily_rows(raw, kind):
+    text = raw.decode("latin-1")
+    if kind == "company":
+        header = re.search(r"(?m)^Company Name\s+Form Type\s+CIK\s+Date Filed\s+File Name\s+-+\s*$", text)
+        if not header or not text[header.end():].strip():
+            raise ValueError("Missing or empty EDGAR company index")
+        # Company names contain spaces and some headers wrap across lines.
+        # Form 4 and 4/A are single tokens immediately before the CIK.
+        for line in text[header.end():].splitlines():
+            if not line.strip():
+                continue
+            _, form, cik, filed, filename = line.rsplit(None, 4)
+            if not cik.isdigit() or not re.fullmatch(r"[0-9]{8}", filed) or not INDEX_PATH.fullmatch(filename):
+                raise ValueError("Malformed EDGAR company index row")
+            yield cik, form, filed, filename
+        return
+    lines = text.splitlines()
     try:
         offset = lines.index(INDEX_HEADER)
     except ValueError as error:
         raise ValueError("EDGAR master index header missing") from error
-    candidates = {}
     for line in lines[offset + 1:]:
         if not line.strip() or not line.strip("-"):
             continue
         cik, _, form, filed, filename = line.split("|")
+        yield cik, form, filed, filename
+
+
+def indexed_filings(raw, issuers, kind="master"):
+    candidates = {}
+    for cik, form, filed, filename in daily_rows(raw, kind):
         if form not in ("4", "4/A") or cik not in issuers:
             continue
         match = INDEX_PATH.fullmatch(filename)
@@ -107,8 +130,19 @@ def indexed_filings(raw, issuers):
     return {key: (form, filed, sorted(ciks)) for key, (form, filed, ciks) in sorted(candidates.items())}
 
 
+class QuarterIndex(NamedTuple):
+    updated: date
+    accessions: set
+    form4_days: set
+    ownership: dict
+
+    def confirms(self, accession, form, filed, cik):
+        entry = self.ownership.get(accession)
+        return entry is not None and entry[:2] == (form, filed) and cik in entry[2]
+
+
 def quarter_index(get, day):
-    """Use the rebuilt SEC index to distinguish a removed filing from a temporary 404."""
+    """Keep identity and dates for SEC corrections, and all accessions for 404 checks."""
     quarter = (day.month - 1) // 3 + 1
     path = f"/Archives/edgar/full-index/{day.year}/QTR{quarter}/master.gz"
     with gzip.GzipFile(fileobj=BytesIO(get(path))) as zipped:
@@ -124,17 +158,22 @@ def quarter_index(get, day):
         raise ValueError("SEC full-index header missing") from error
     accessions = set()
     form4_days = set()
+    ownership = {}
     for line in lines[offset + 1:]:
         if not line.strip() or not line.strip("-"):
             continue
-        _, _, form, filed, filename = line.split("|")
+        cik, _, form, filed, filename = line.split("|")
         match = INDEX_PATH.fullmatch(filename)
         if not match:
             raise ValueError("Invalid SEC full-index filing path")
         accessions.add(match[2])
         if form in ("4", "4/A"):
+            entry = ownership.setdefault(match[2], (form, filed, set()))
+            if match[1] != cik or entry[:2] != (form, filed):
+                raise ValueError(f"Conflicting SEC full-index entry: {match[2]}")
+            entry[2].add(cik)
             form4_days.add(date.fromisoformat(filed))
-    return updated, accessions, form4_days
+    return QuarterIndex(updated, accessions, form4_days, ownership)
 
 
 def filing_path(cik, accession):
@@ -146,7 +185,7 @@ def header_field(header, label):
     return match[1].decode("ascii").strip() if match else ""
 
 
-def filing_findings(get, accession, candidate, issuers):
+def filing_findings(get, accession, candidate, issuers, day, rebuilt_index):
     form, filed, ciks = candidate
     for cik in ciks:
         path = filing_path(cik, accession)
@@ -160,9 +199,18 @@ def filing_findings(get, accession, candidate, issuers):
 
     header = raw.split(b"<DOCUMENT>", 1)[0]
     if (header_field(header, b"ACCESSION NUMBER") != accession
-            or header_field(header, b"CONFORMED SUBMISSION TYPE") != form
-            or edgar_date(header_field(header, b"FILED AS OF DATE")).isoformat() != filed):
+            or header_field(header, b"CONFORMED SUBMISSION TYPE") != form):
         raise ValueError(f"SEC submission does not match its index: {accession}")
+    actual = edgar_date(header_field(header, b"FILED AS OF DATE")).isoformat()
+    if actual != filed:
+        # EDGAR may retroactively change the effective filing date without
+        # rewriting the original daily index. Require independent confirmation.
+        quarter = rebuilt_index(day)
+        if (quarter.updated < day or actual > day.isoformat()
+                or not quarter.confirms(accession, form, actual, cik)):
+            raise ValueError(f"SEC submission does not match its index: {accession} ({filed} vs {actual})")
+        print(f"EDGAR {accession}: full index confirms filing date {actual} (daily index {filed})", flush=True)
+        filed = actual
     xml = ownership_xml(raw, form)
     root = ET.fromstring(xml)
     if root.tag != "ownershipDocument" or field(root, "documentType") != form:
@@ -206,14 +254,15 @@ def compile_transactions(days):
 
 def collect(get, cutoff, previous=None, *, listings=None):
     start = cutoff - timedelta(days=WINDOW_DAYS - 1)
-    dates = index_dates(get, start, cutoff)
-    through = dates[-1]
+    indexes = daily_indexes(get, start, cutoff)
+    through = max(indexes)
     if through < cutoff:
         # Keep the same filing-date range over weekends and market holidays.
         start = through - timedelta(days=WINDOW_DAYS - 1)
-        dates = index_dates(get, start, through)
-        if dates[-1] != through:
+        indexes = daily_indexes(get, start, through)
+        if max(indexes) != through:
             raise ValueError("The latest confirmed EDGAR index changed during collection")
+    dates = sorted(indexes)
     issuers = validate_listed_companies(listings if listings is not None else listed_companies(get))
     old_days = {}
     if previous:
@@ -227,29 +276,44 @@ def collect(get, cutoff, previous=None, *, listings=None):
     days = []
     rebuilt_indexes = {}
 
-    def removed_from_edgar(accession, candidate, day):
+    def rebuilt_index(day):
         key = (day.year, (day.month - 1) // 3 + 1)
         if key not in rebuilt_indexes:
             rebuilt_indexes[key] = quarter_index(get, day)
-        updated, active_accessions, form4_days = rebuilt_indexes[key]
+        return rebuilt_indexes[key]
+
+    def removed_from_edgar(accession, candidate, day):
+        quarter = rebuilt_index(day)
         filed = date.fromisoformat(candidate[1])
-        return updated > day and filed in form4_days and accession not in active_accessions
+        return quarter.updated > day and filed in quarter.form4_days and accession not in quarter.accessions
+
+    def confirmed_purchases(day, rows):
+        if not rows:
+            return True
+        quarter = rebuilt_index(day)
+        return quarter.updated < day or all(
+            quarter.confirms(row["accessionNumber"], "4", row["filingDate"], str(int(row["issuerCik"])))
+            for row in rows)
 
     for day in dates:
         date_key = day.isoformat()
-        path = f"/Archives/edgar/daily-index/{day.year}/QTR{(day.month - 1) // 3 + 1}/master.{day:%Y%m%d}.idx"
-        filings = indexed_filings(get(path), issuers)
+        kind = indexes[day]
+        path = f"/Archives/edgar/daily-index/{day.year}/QTR{(day.month - 1) // 3 + 1}/{kind}.{day:%Y%m%d}.idx"
+        filings = indexed_filings(get(path), issuers, kind)
         digest = hashlib.sha256(json.dumps([RULESET_VERSION, filings], sort_keys=True).encode()).hexdigest()
         cached = old_days.get(date_key)
-        if (cached and cached["indexSha256"] == digest and
+        # Corrections may leave the daily digest unchanged. Re-read the source
+        # documents for the affected day and check the new purchases again.
+        recheck = cached and not confirmed_purchases(day, cached["purchases"])
+        if (cached and not recheck and cached["indexSha256"] == digest and
                 all(accession in filings and removed_from_edgar(accession, filings[accession], day)
                     for accession in cached.get("removedAccessions", []))):
-            days.append(cached)
+            days.append(dict(cached))
             continue
         purchases, amendments, removed = [], [], []
         for accession, candidate in filings.items():
             try:
-                rows, corrections = filing_findings(get, accession, candidate, issuers)
+                rows, corrections = filing_findings(get, accession, candidate, issuers, day, rebuilt_index)
             except FileNotFoundError:
                 if not removed_from_edgar(accession, candidate, day):
                     raise
@@ -257,17 +321,24 @@ def collect(get, cutoff, previous=None, *, listings=None):
                 continue
             purchases.extend(rows)
             amendments.extend(corrections)
+        if recheck and not confirmed_purchases(day, purchases):
+            raise ValueError(f"SEC purchases still disagree with the full index: {date_key}")
         print(f"EDGAR {date_key}: checked {len(filings)} filings, found {len(purchases)} direct purchase rows", flush=True)
         days.append({"date": date_key, "indexSha256": digest, "filings": len(filings),
                      "purchases": purchases, "amendments": amendments})
         if removed:
             days[-1]["removedAccessions"] = removed
+    # A corrected filing date may fall out of the window before its index
+    # day does. Apply the same boundary to cached and newly verified rows.
+    start_key = start.isoformat()
+    for item in days:
+        item["purchases"] = [row for row in item["purchases"] if row["filingDate"] >= start_key]
     count = sum(day["filings"] for day in days)
     result = {
         "schemaVersion": 1,
         "sourceFilings": count,
         "verifiedFilings": count,
-        "coverage": {"from": start.isoformat(), "through": dates[-1].isoformat(),
+        "coverage": {"from": start_key, "through": through.isoformat(),
                      "listedIssuers": len(issuers), "markets": list(MARKETS)},
         "days": days,
         "transactions": compile_transactions(days),
@@ -311,7 +382,7 @@ def validate_recent_snapshot(snapshot):
             require(row.get("directInsiderPurchase") is True and row.get("txTypeCode") == "P"
                     and accession not in removed
                     and row.get("ownership") == "D" and iso_day(row["transDate"]) and iso_day(row["filingDate"])
-                    and row["filingDate"] <= day["date"] and row["transDate"] <= row["filingDate"]
+                    and coverage["from"] <= row["filingDate"] <= day["date"] and row["transDate"] <= row["filingDate"]
                     and re.fullmatch(r"[0-9]{10}", row["issuerCik"])
                     and bool(row["insiderName"] and row["officerTitle"] and row["companyName"])
                     and COMMON_SHARE_TITLE.fullmatch(row["securityTitle"])

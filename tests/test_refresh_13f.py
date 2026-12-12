@@ -156,8 +156,72 @@ class Refresh13FTests(unittest.TestCase):
                 self.assertEqual(manifest['lastChecked'], '2026-08-10T00:00:00+00:00')
                 self.assertEqual(coverage['labels'][0]['reportDate'], Q2)
                 self.assertIs(publish.call_args.args[4], rows)
-                self.assertTrue(refresh(root, second, make_client(june, notice)))
+                repeated = make_client(june, notice)
+                self.assertFalse(refresh(root, second, repeated))
+                self.assertEqual(repeated.transport.calls, [SUB])
+                self.assertEqual(coverage['labels'][0]['reportDate'], Q2)
                 publish.assert_called_once()
+
+    def test_consecutive_notice_quarters_only_report_a_new_notice_once(self):
+        march = synthetic(period='03-31-2026', filing='2026-05-12')
+        june = synthetic(number=2, period='06-30-2026', filing='2026-08-10')
+        september = synthetic(number=3, period='09-30-2026', filing='2026-10-28')
+        june[2]['form'] = september[2]['form'] = '13F-NT'
+        previous = resolve_original(march)
+        manifest = {'sources': source_rows(CIK, NAME, previous)}
+        coverage = {'labels': [published(previous)]}
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work).resolve()
+            with patch('refresh_13f.load_generation', return_value=({}, 'active', manifest, coverage, [], {})), \
+                 patch('refresh_13f.historical_quarters', return_value=[]), patch('refresh_13f.publish') as publish:
+                self.assertTrue(refresh(root, root, make_client(march, june, september)))
+                self.assertFalse(refresh(root, root, make_client(march, june, september)))
+                publish.assert_called_once()
+                self.assertEqual(coverage['labels'][0]['reportDate'], '2026-03-31')
+                self.assertEqual(manifest['filingHoldbacks'][CIK]['priorNotices'], {Q2: june[2]['accessionNumber']})
+
+    def test_notice_never_suppresses_other_filings_or_source_errors(self):
+        june = synthetic(period='06-30-2026', filing='2026-08-10')
+        prior_amendment = synthetic(number=1, kind='RESTATEMENT', period='06-30-2026', filing='2026-10-30')
+        notice = synthetic(number=3, period='09-30-2026', filing='2026-10-28')
+        notice[2]['form'] = '13F-NT'
+        changed = synthetic(number=4, period='09-30-2026', filing='2026-10-29')
+        changed[2]['form'] = '13F-NT'
+        amended = synthetic(number=5, period='09-30-2026', filing='2026-10-30')
+        amended[2]['form'] = '13F-NT/A'
+        report = synthetic(number=6, period='09-30-2026', filing='2026-11-02')
+        previous = resolve_original(june)
+        recorded = {'period': Q3, 'accession': notice[2]['accessionNumber'], 'form': '13F-NT',
+                    'reason': 'reporting_notice'}
+        for filings in [(june, changed), (june, notice, amended), (june, notice, report),
+                        (june, notice, prior_amendment), (notice,)]:
+            with self.subTest(accessions=[f[2]['accessionNumber'] for f in filings]), tempfile.TemporaryDirectory() as work:
+                root = Path(work).resolve()
+                manifest = {'sources': source_rows(CIK, NAME, previous), 'filingHoldbacks': {CIK: recorded}}
+                coverage = {'labels': [published(previous)]}
+                with patch('refresh_13f.load_generation', return_value=({}, 'active', manifest, coverage, [], {})), \
+                     patch('refresh_13f.historical_quarters', return_value=[]), patch('refresh_13f.publish'):
+                    self.assertTrue(refresh(root, root, make_client(*filings)))
+                    self.assertEqual(coverage['labels'][0]['reportDate'], Q2)
+
+    def test_acquisition_failure_with_notice_is_retried_before_recording_notice(self):
+        june = synthetic(period='06-30-2026', filing='2026-08-10')
+        notice = synthetic(number=3, period='09-30-2026', filing='2026-10-28')
+        notice[2]['form'] = '13F-NT'
+        previous = resolve_original(june)
+        manifest = {'sources': source_rows(CIK, NAME, previous)}
+        coverage = {'labels': [published(previous)]}
+        unavailable = make_client(june, notice)
+        unavailable.transport.data[SUB] = [unavailable.transport.data[SUB], (403, {}, b'', SUB)]
+        with tempfile.TemporaryDirectory() as work:
+            root = Path(work).resolve()
+            (root / 'retry').mkdir()
+            with patch('refresh_13f.load_generation', return_value=({}, 'active', manifest, coverage, [], {})), \
+                 patch('refresh_13f.historical_quarters', return_value=[]), patch('refresh_13f.publish'):
+                self.assertTrue(refresh(root, root, unavailable))
+                self.assertEqual(manifest['filingHoldbacks'][CIK]['reason'], 'verification_pending')
+                self.assertTrue(refresh(root, root / 'retry', make_client(june, notice)))
+                self.assertEqual(manifest['filingHoldbacks'][CIK]['reason'], 'reporting_notice')
 
     def test_late_amendment_updates_archive_and_recomputes_next_quarter(self):
         june = synthetic(period='06-30-2026', filing='2026-08-10')

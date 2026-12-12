@@ -24,6 +24,12 @@ class ShareClassReviewRequired(StageError):
     pass
 
 
+class ReportingNoticeReviewRequired(StageError):
+    def __init__(self, reason, notices):
+        super().__init__(reason)
+        self.notices = notices
+
+
 def load_generation(sec_data):
     policy_bytes = (sec_data / 'display-policy.json').read_bytes()
     check(policy_bytes == SCOPE_PATH.read_bytes(), 'Published policy differs from the reviewed scope')
@@ -94,16 +100,39 @@ def refresh_period(client, current):
     return new_period(current, recent_filings(client, current))
 
 
-def filing_holdback(filings, period, error):
+def unchanged_reporting_notice(current, filings, holdback):
+    if not holdback or holdback.get('reason') != 'reporting_notice' or holdback.get('form') != '13F-NT':
+        return False
+    # Only the same standalone notice is expected. A missing baseline, another
+    # report or an amendment must go through the normal verification path.
+    baseline = [row for row in filings if row['reportDate'] == current['reportDate']]
+    newer = [row for row in filings if row['reportDate'] > current['reportDate']]
+    expected = {**holdback.get('priorNotices', {}), holdback['period']: holdback['accession']}
+    return ({row['accessionNumber'] for row in baseline} == set(current['sourceAccessions'])
+            and all(row['form'] in ('13F-HR', '13F-HR/A') for row in baseline)
+            and len(newer) == len(expected)
+            and all(row['form'] == '13F-NT' for row in newer)
+            and {row['reportDate']: row['accessionNumber'] for row in newer} == expected)
+
+
+def filing_holdback(filings, period, error, baseline):
     candidates = [row for row in filings if row['reportDate'] == period]
-    notices = [row for row in candidates if row['form'].startswith('13F-NT')]
+    notices = [row for row in candidates if isinstance(error, ReportingNoticeReviewRequired) and row in error.notices]
     source = max(notices or candidates, key=lambda row: (row['filingDate'], row['accessionNumber']))
     reason = 'verification_pending'
     if notices:
         reason = 'reporting_notice'
     elif isinstance(error, ShareClassReviewRequired):
         reason = 'share_class_review'
-    return {'period': period, 'accession': source['accessionNumber'], 'form': source['form'], 'reason': reason}
+    holdback = {'period': period, 'accession': source['accessionNumber'], 'form': source['form'], 'reason': reason}
+    if notices:
+        # A manager may file notices for consecutive quarters without a new
+        # holdings table. Never ignore an unrecorded intervening filing.
+        earlier = {row['reportDate']: row['accessionNumber'] for row in error.notices
+                   if baseline < row['reportDate'] < period and row['form'] == '13F-NT'}
+        if earlier:
+            holdback['priorNotices'] = earlier
+    return holdback
 
 
 def resolve(filings, period, policy, accessions=None):
@@ -152,8 +181,16 @@ def refresh_comparison(cik, current, prior, baseline, existing, policy):
 
 def acquire_filings(client, directory, spec, policy, *, require_latest=False, excluded=None):
     report = acquire({'managers': [spec]}, directory, client=client)
-    check(report['complete'], '; '.join(item['reason'] for item in report['failures']))
-    evidence = Evidence(directory / 'evidence-manifest.json', clock(), policy)
+    manifest_path = directory / 'evidence-manifest.json'
+    if not report['complete']:
+        reason = '; '.join(item['reason'] for item in report['failures'])
+        # Only the acquisition's explicit notice rejection can establish a
+        # reporting holdback. Network and integrity errors must be retried.
+        notices = parse_json(manifest_path.read_bytes())['managers'][0].get('notices')
+        if notices:
+            raise ReportingNoticeReviewRequired(reason, notices)
+        raise StageError(reason)
+    evidence = Evidence(manifest_path, clock(), policy)
     filings, _ = evidence.filing_records(evidence.manifest['managers'][0], spec,
                                          comparison_periods=spec['reportPeriods'], require_latest=require_latest,
                                          excluded_accessions=excluded)
@@ -364,7 +401,10 @@ def refresh(sec_data, evidence_dir, client):
             continue
 
         period = new_period(current, filings)
-        if period is not None:
+        if period is not None and unchanged_reporting_notice(current, filings, holdbacks.get(cik)):
+            print(f'{cik} {current["legalName"]}: unchanged {period} 13F-NT. '
+                  f'Keeping {current["reportDate"]} holdings pending review.', flush=True)
+        elif period is not None:
             try:
                 snapshot, old_partition, comparison, proof = refresh_entity(
                     client, evidence_dir, current, period, sources_by_cik[cik], comparisons.get(cik), policy)
@@ -381,7 +421,7 @@ def refresh(sec_data, evidence_dir, client):
                 print(f'{cik} {current["legalName"]}: {error}. Keeping published snapshot.', flush=True)
                 failed += 1
                 if period > current['reportDate']:
-                    holdback = filing_holdback(filings, period, error)
+                    holdback = filing_holdback(filings, period, error, current['reportDate'])
                     previous = holdbacks.get(cik)
                     if (holdback['reason'] != 'verification_pending' or not previous
                             or previous['accession'] != holdback['accession']):

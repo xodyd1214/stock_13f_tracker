@@ -30,10 +30,16 @@ class QuietHandler(server.Alpha13FHandler):
         pass
 
 
+class LocalTestServer(ThreadingHTTPServer):
+    # The concurrent refresh test opens 12 connections together. A smaller
+    # listen backlog can reset connections before the handler sees them.
+    request_queue_size = 16
+
+
 class ServerTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.httpd = ThreadingHTTPServer(("127.0.0.1", 0), QuietHandler)
+        cls.httpd = LocalTestServer(("127.0.0.1", 0), QuietHandler)
         cls.httpd.daemon_threads = True
         cls.server_thread = threading.Thread(target=cls.httpd.serve_forever, daemon=True)
         cls.server_thread.start()
