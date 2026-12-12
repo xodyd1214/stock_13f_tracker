@@ -1,9 +1,91 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-11",
-  "ptrFrom": "2026-09-13",
+  "asOf": "2026-12-12",
+  "ptrFrom": "2026-09-14",
   "annualYear": 2025,
   "filings": [
+    {
+      "id": "9116437",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-10",
+      "name": "Rohit Khanna",
+      "district": "CA17",
+      "parsed": false,
+      "rows": []
+    },
+    {
+      "id": "20038015",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-10",
+      "name": "David J. Taylor",
+      "district": "OH02",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "AT&T Inc.",
+          "ticker": "T",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-09",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "AT&T Inc.",
+          "ticker": "T",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-09",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "JP Morgan Chase & Co. Common Stock",
+          "ticker": "JPM",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-09",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "JP Morgan Chase & Co. Common Stock",
+          "ticker": "JPM",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-09",
+          "action": "P",
+          "status": "New"
+        }
+      ]
+    },
+    {
+      "id": "20036867",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-10",
+      "name": "Jake Auchincloss",
+      "district": "MA04",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "State Street Corporation Common Stock",
+          "ticker": "STT",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$50,001 - $100,000",
+          "traded": "2026-11-17",
+          "action": "S (partial)",
+          "status": "New"
+        }
+      ]
+    },
     {
       "id": "20037975",
       "kind": "ptr",
