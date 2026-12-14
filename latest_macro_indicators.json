@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-13T08:58:01Z",
-  "collectedAt": "2026-12-13T08:58:01Z",
+  "lastUpdated": "2026-12-14T09:18:14Z",
+  "collectedAt": "2026-12-14T09:18:14Z",
   "status": "success",
   "fedRate": {
     "targetRange": "4.00% ~ 4.25%",
@@ -52,22 +52,22 @@
   },
   "commoditiesAndFx": {
     "dxy": {
-      "val": 105.49,
-      "change": -0.01,
+      "val": 105.7,
+      "change": 0.18,
       "label": "달러 인덱스 (DXY)",
-      "asOf": "2026-12-11"
+      "asOf": "2026-12-14"
     },
     "wtiOil": {
-      "val": 77.2,
-      "change": -5.75,
+      "val": 78.06,
+      "change": 1.11,
       "label": "WTI 원유 선물 ($)",
-      "asOf": "2026-12-11"
+      "asOf": "2026-12-14"
     },
     "gold": {
-      "val": 3743.7,
-      "change": -0.06,
+      "val": 3713.2,
+      "change": -0.81,
       "label": "금 선물 ($)",
-      "asOf": "2026-12-11"
+      "asOf": "2026-12-14"
     }
   },
   "calendar": [
@@ -2524,10 +2524,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-10",
-      "ageDays": 3,
+      "ageDays": 4,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-13T08:58:01Z",
-      "lastSuccessAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
+      "lastSuccessAt": "2026-12-14T09:18:14Z",
       "error": null
     },
     "blsInflation": {
@@ -2535,10 +2535,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11",
-      "ageDays": 42,
+      "ageDays": 43,
       "maxAgeDays": 75,
-      "checkedAt": "2026-12-13T08:58:01Z",
-      "lastSuccessAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
+      "lastSuccessAt": "2026-12-14T09:18:14Z",
       "error": null
     },
     "blsLabor": {
@@ -2546,10 +2546,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11",
-      "ageDays": 42,
+      "ageDays": 43,
       "maxAgeDays": 75,
-      "checkedAt": "2026-12-13T08:58:01Z",
-      "lastSuccessAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
+      "lastSuccessAt": "2026-12-14T09:18:14Z",
       "error": null
     },
     "policyMonthly": {
@@ -2557,10 +2557,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11",
-      "ageDays": 42,
+      "ageDays": 43,
       "maxAgeDays": 75,
-      "checkedAt": "2026-12-13T08:58:01Z",
-      "lastSuccessAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
+      "lastSuccessAt": "2026-12-14T09:18:14Z",
       "error": null
     },
     "yield10Y": {
@@ -2568,10 +2568,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-11",
-      "ageDays": 2,
+      "ageDays": 3,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-13T08:58:01Z",
-      "lastSuccessAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
+      "lastSuccessAt": "2026-12-14T09:18:14Z",
       "error": null
     },
     "yield13W": {
@@ -2579,10 +2579,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-11",
-      "ageDays": 2,
+      "ageDays": 3,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-13T08:58:01Z",
-      "lastSuccessAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
+      "lastSuccessAt": "2026-12-14T09:18:14Z",
       "error": null
     },
     "yield5Y": {
@@ -2590,43 +2590,43 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-11",
-      "ageDays": 2,
+      "ageDays": 3,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-13T08:58:01Z",
-      "lastSuccessAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
+      "lastSuccessAt": "2026-12-14T09:18:14Z",
       "error": null
     },
     "dxy": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1d&interval=1d",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-11",
-      "ageDays": 2,
+      "asOf": "2026-12-14",
+      "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-13T08:58:01Z",
-      "lastSuccessAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
+      "lastSuccessAt": "2026-12-14T09:18:14Z",
       "error": null
     },
     "wtiOil": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=1d&interval=1d",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-11",
-      "ageDays": 2,
+      "asOf": "2026-12-14",
+      "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-13T08:58:01Z",
-      "lastSuccessAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
+      "lastSuccessAt": "2026-12-14T09:18:14Z",
       "error": null
     },
     "gold": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1d&interval=1d",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-11",
-      "ageDays": 2,
+      "asOf": "2026-12-14",
+      "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-13T08:58:01Z",
-      "lastSuccessAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
+      "lastSuccessAt": "2026-12-14T09:18:14Z",
       "error": null
     },
     "treasuryDaily": {
@@ -2634,21 +2634,21 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-11",
-      "ageDays": 2,
+      "ageDays": 3,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-13T08:58:01Z",
-      "lastSuccessAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
+      "lastSuccessAt": "2026-12-14T09:18:14Z",
       "error": null
     },
     "calendarFomc": {
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-13",
+      "asOf": "2026-12-14",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-13T08:58:01Z",
-      "lastSuccessAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
+      "lastSuccessAt": "2026-12-14T09:18:14Z",
       "error": null
     },
     "calendarCpi": {
@@ -2658,7 +2658,7 @@
       "asOf": "2026-12-12",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
       "lastSuccessAt": "2026-12-12T20:57:53Z",
       "error": null,
       "retainedMonths": [
@@ -2683,7 +2683,7 @@
       "asOf": "2026-12-12",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-13T08:58:01Z",
+      "checkedAt": "2026-12-14T09:18:14Z",
       "lastSuccessAt": "2026-12-12T20:57:53Z",
       "error": null,
       "retainedMonths": [

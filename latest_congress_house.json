@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-13",
-  "ptrFrom": "2026-09-15",
+  "asOf": "2026-12-14",
+  "ptrFrom": "2026-09-16",
   "annualYear": 2025,
   "filings": [
     {
@@ -11003,77 +11003,6 @@
           "value": "$1,001 - $15,000",
           "traded": "2026-08-26",
           "action": "P",
-          "status": "New"
-        }
-      ]
-    },
-    {
-      "id": "20035420",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-15",
-      "name": "Byron Donalds",
-      "district": "FL19",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Howmet Aerospace Inc. Common Stock",
-          "ticker": "HWM",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-11",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Howmet Aerospace Inc. Common Stock",
-          "ticker": "HWM",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-11",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Netflix, Inc. - Common Stock",
-          "ticker": "NFLX",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-12",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Netflix, Inc. - Common Stock",
-          "ticker": "NFLX",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-12",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Parker-Hannifin Corporation Common Stock",
-          "ticker": "PH",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-11",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Parker-Hannifin Corporation Common Stock",
-          "ticker": "PH",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-11",
-          "action": "S (partial)",
           "status": "New"
         }
       ]
