@@ -1,9 +1,19 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-14",
-  "ptrFrom": "2026-09-16",
+  "asOf": "2026-12-15",
+  "ptrFrom": "2026-09-17",
   "annualYear": 2025,
   "filings": [
+    {
+      "id": "20037991",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-11",
+      "name": "Nancy Pelosi",
+      "district": "CA11",
+      "parsed": true,
+      "rows": []
+    },
     {
       "id": "9116437",
       "kind": "ptr",
