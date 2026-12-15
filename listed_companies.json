@@ -169,6 +169,12 @@
       "Nasdaq"
     ],
     [
+      930245,
+      "Agassi Sports Entertainment Corp.",
+      "AASE",
+      "Nasdaq"
+    ],
+    [
       1500217,
       "American Assets Trust, Inc.",
       "AAT",
@@ -1013,12 +1019,6 @@
       "Aeries Technology, Inc.",
       "AERTW",
       "Nasdaq"
-    ],
-    [
-      874761,
-      "AES CORP",
-      "AES",
-      "NYSE"
     ],
     [
       1984060,
@@ -2719,6 +2719,12 @@
       "NYSE"
     ],
     [
+      798528,
+      "ODYSSEY MARINE EXPLORATION INC",
+      "AOMC",
+      "Nasdaq"
+    ],
+    [
       1766478,
       "Angel Oak Mortgage REIT, Inc.",
       "AOMD",
@@ -3729,12 +3735,6 @@
     [
       1464343,
       "Atlanticus Holdings Corp",
-      "ATLCL",
-      "Nasdaq"
-    ],
-    [
-      1464343,
-      "Atlanticus Holdings Corp",
       "ATLCP",
       "Nasdaq"
     ],
@@ -4096,6 +4096,12 @@
       2011514,
       "Anteris Technologies Global Corp.",
       "AVR",
+      "Nasdaq"
+    ],
+    [
+      1661059,
+      "NextCure, Inc.",
+      "AVRX",
       "Nasdaq"
     ],
     [
@@ -4766,7 +4772,7 @@
     ],
     [
       1795815,
-      "California BanCorp \\ CA",
+      "California BanCorp CA",
       "BCAL",
       "Nasdaq"
     ],
@@ -5275,12 +5281,6 @@
       "NYSE"
     ],
     [
-      1602409,
-      "BLUEFLARE, INC.",
-      "BFLR",
-      "Nasdaq"
-    ],
-    [
       1804176,
       "Butterfly Network, Inc.",
       "BFLY",
@@ -5447,6 +5447,18 @@
       "Biglari Holdings Inc.",
       "BH-A",
       "NYSE"
+    ],
+    [
+      2142627,
+      "BHAV Acquisition Corp II",
+      "BHAI",
+      "Nasdaq"
+    ],
+    [
+      2142627,
+      "BHAV Acquisition Corp II",
+      "BHAIR",
+      "Nasdaq"
     ],
     [
       2142627,
@@ -5767,6 +5779,12 @@
       "NYSE"
     ],
     [
+      1793497,
+      "VS Trust",
+      "BITH",
+      "CBOE"
+    ],
+    [
       1723788,
       "Bitwise 10 Crypto Index ETF",
       "BITW",
@@ -5972,7 +5990,7 @@
     ],
     [
       1429764,
-      "Blink Charging Co.",
+      "Blink Energy Co.",
       "BLNK",
       "Nasdaq"
     ],
@@ -6313,12 +6331,6 @@
       "NYSE"
     ],
     [
-      1837429,
-      "Brookfield Wealth Solutions Ltd.",
-      "BNT",
-      "NYSE"
-    ],
-    [
       1808898,
       "Benitec Biopharma Inc.",
       "BNTC",
@@ -6455,12 +6467,6 @@
       "BANK OF THE JAMES FINANCIAL GROUP INC",
       "BOTJ",
       "Nasdaq"
-    ],
-    [
-      2002473,
-      "Bowhead Specialty Holdings Inc.",
-      "BOW",
-      "NYSE"
     ],
     [
       1372612,
@@ -7153,12 +7159,6 @@
       "NYSE"
     ],
     [
-      1814215,
-      "Nuburu, Inc.",
-      "BURU",
-      "NYSE"
-    ],
-    [
       314489,
       "FIRST BUSEY CORP /NV/",
       "BUSE",
@@ -7414,12 +7414,6 @@
       1828972,
       "BuzzFeed, Inc.",
       "BZFD",
-      "Nasdaq"
-    ],
-    [
-      1828972,
-      "BuzzFeed, Inc.",
-      "BZFDW",
       "Nasdaq"
     ],
     [
@@ -8236,12 +8230,6 @@
       1866782,
       "Codere Online Luxembourg, S.A.",
       "CDRO",
-      "Nasdaq"
-    ],
-    [
-      1866782,
-      "Codere Online Luxembourg, S.A.",
-      "CDROW",
       "Nasdaq"
     ],
     [
@@ -9064,12 +9052,6 @@
       1862150,
       "Cingulate Inc.",
       "CING",
-      "Nasdaq"
-    ],
-    [
-      1862150,
-      "Cingulate Inc.",
-      "CINGW",
       "Nasdaq"
     ],
     [
@@ -10375,12 +10357,6 @@
       "Nasdaq"
     ],
     [
-      721693,
-      "Smart Powerr Corp.",
-      "CREG",
-      "Nasdaq"
-    ],
-    [
       1034957,
       "CRESUD INC",
       "CRESY",
@@ -10474,12 +10450,6 @@
       2031009,
       "Skyline Builders Group Holding Ltd",
       "CRMN",
-      "Nasdaq"
-    ],
-    [
-      799850,
-      "AMERICAS CARMART INC",
-      "CRMT",
       "Nasdaq"
     ],
     [
@@ -12457,12 +12427,6 @@
       "Nasdaq"
     ],
     [
-      703604,
-      "Distribution Solutions Group, Inc.",
-      "DSGR",
-      "Nasdaq"
-    ],
-    [
       1050140,
       "DESCARTES SYSTEMS GROUP INC",
       "DSGX",
@@ -12514,12 +12478,6 @@
       1318885,
       "DIANA SHIPPING INC.",
       "DSX-PB",
-      "NYSE"
-    ],
-    [
-      1318885,
-      "DIANA SHIPPING INC.",
-      "DSX-WT",
       "NYSE"
     ],
     [
@@ -12691,12 +12649,6 @@
       "Nasdaq"
     ],
     [
-      1819928,
-      "DoubleVerify Holdings, Inc.",
-      "DV",
-      "NYSE"
-    ],
-    [
       927066,
       "DAVITA INC.",
       "DVA",
@@ -12713,6 +12665,12 @@
       "DAWSON GEOPHYSICAL CO",
       "DWSN",
       "Nasdaq"
+    ],
+    [
+      831001,
+      "CITIGROUP INC",
+      "DWTS",
+      "NYSE"
     ],
     [
       1818844,
@@ -14215,6 +14173,12 @@
       "NYSE"
     ],
     [
+      1793497,
+      "VS Trust",
+      "ETHK",
+      "CBOE"
+    ],
+    [
       1860788,
       "VanEck Ethereum ETF",
       "ETHV",
@@ -14889,7 +14853,19 @@
     [
       2133939,
       "Football Manager SPAC Inc.",
+      "FBLL",
+      "Nasdaq"
+    ],
+    [
+      2133939,
+      "Football Manager SPAC Inc.",
       "FBLLU",
+      "Nasdaq"
+    ],
+    [
+      2133939,
+      "Football Manager SPAC Inc.",
+      "FBLLW",
       "Nasdaq"
     ],
     [
@@ -15871,6 +15847,12 @@
       "Nasdaq"
     ],
     [
+      1873454,
+      "Ruanyun Edai Technology Inc.",
+      "FMND",
+      "Nasdaq"
+    ],
+    [
       1333141,
       "Fresenius Medical Care AG",
       "FMS",
@@ -16432,12 +16414,6 @@
       2097986,
       "Forefront Tech Holdings Acquisition Corp",
       "FTHAW",
-      "Nasdaq"
-    ],
-    [
-      1753162,
-      "Fathom Holdings Inc.",
-      "FTHM",
       "Nasdaq"
     ],
     [
@@ -17695,6 +17671,12 @@
       "NYSE"
     ],
     [
+      1793497,
+      "VS Trust",
+      "GLDU",
+      "CBOE"
+    ],
+    [
       1908705,
       "Global Engine Group Holding Ltd",
       "GLE",
@@ -18235,12 +18217,6 @@
       "NYSE"
     ],
     [
-      1703644,
-      "Granite Point Mortgage Trust Inc.",
-      "GPMT-PA",
-      "NYSE"
-    ],
-    [
       1123360,
       "GLOBAL PAYMENTS INC",
       "GPN",
@@ -18286,12 +18262,6 @@
       1855612,
       "Grab Holdings Ltd",
       "GRAB",
-      "Nasdaq"
-    ],
-    [
-      1855612,
-      "Grab Holdings Ltd",
-      "GRABW",
       "Nasdaq"
     ],
     [
@@ -18815,6 +18785,12 @@
       "GRANITE CONSTRUCTION INC",
       "GVA",
       "NYSE"
+    ],
+    [
+      2026767,
+      "Calisa Acquisition Corp",
+      "GVAI",
+      "Nasdaq"
     ],
     [
       1978527,
@@ -20335,12 +20311,6 @@
       "NYSE"
     ],
     [
-      1057060,
-      "MARINEMAX INC",
-      "HZO",
-      "NYSE"
-    ],
-    [
       836690,
       "INNOVATIVE SOLUTIONS & SUPPORT INC",
       "IA",
@@ -21592,24 +21562,6 @@
       1898601,
       "IPERIONX Ltd",
       "IPX",
-      "Nasdaq"
-    ],
-    [
-      2088805,
-      "Elroy Air, Inc.",
-      "IPXG",
-      "Nasdaq"
-    ],
-    [
-      2088805,
-      "Elroy Air, Inc.",
-      "IPXGU",
-      "Nasdaq"
-    ],
-    [
-      2088805,
-      "Elroy Air, Inc.",
-      "IPXGW",
       "Nasdaq"
     ],
     [
@@ -23528,7 +23480,7 @@
     ],
     [
       1162194,
-      "STANDARD BIOTOOLS INC.",
+      "TREELINE BIOSCIENCES, INC.",
       "LAB",
       "Nasdaq"
     ],
@@ -27619,6 +27571,12 @@
       "NYSE"
     ],
     [
+      1947463,
+      "National Capital Bancorp, Inc.",
+      "NACB",
+      "Nasdaq"
+    ],
+    [
       1083839,
       "Nuveen Quality Municipal Income Fund",
       "NAD",
@@ -27719,6 +27677,12 @@
       "NATURES SUNSHINE PRODUCTS INC",
       "NATR",
       "Nasdaq"
+    ],
+    [
+      1793497,
+      "VS Trust",
+      "NATX",
+      "CBOE"
     ],
     [
       1808805,
@@ -28466,13 +28430,13 @@
     ],
     [
       1981662,
-      "NewGenIvf Group Ltd",
+      "NewGen Global Ltd",
       "NIVF",
       "Nasdaq"
     ],
     [
       1981662,
-      "NewGenIvf Group Ltd",
+      "NewGen Global Ltd",
       "NIVFW",
       "Nasdaq"
     ],
@@ -29198,13 +29162,13 @@
     ],
     [
       2102713,
-      "Kensington Capital Acquisition Corp. VI",
+      "NTH CYCLE HOLDINGS, INC.",
       "NTH",
       "NYSE"
     ],
     [
       2102713,
-      "Kensington Capital Acquisition Corp. VI",
+      "NTH CYCLE HOLDINGS, INC.",
       "NTH-WT",
       "NYSE"
     ],
@@ -30205,6 +30169,12 @@
       "NYSE"
     ],
     [
+      1793497,
+      "VS Trust",
+      "OILY",
+      "CBOE"
+    ],
+    [
       2088325,
       "OneIM Acquisition Corp.",
       "OIM",
@@ -31063,12 +31033,6 @@
       "Nasdaq"
     ],
     [
-      1495222,
-      "Oxford Lane Capital Corp.",
-      "OXLCZ",
-      "Nasdaq"
-    ],
-    [
       75288,
       "OXFORD INDUSTRIES INC",
       "OXM",
@@ -31511,12 +31475,6 @@
       "PITNEY BOWES INC /DE/",
       "PBI-PB",
       "NYSE"
-    ],
-    [
-      2011053,
-      "POWERBANK Corp",
-      "PBK",
-      "Nasdaq"
     ],
     [
       1657677,
@@ -32296,12 +32254,6 @@
       1832511,
       "P3 Health Partners Inc.",
       "PIII",
-      "Nasdaq"
-    ],
-    [
-      1832511,
-      "P3 Health Partners Inc.",
-      "PIIIW",
       "Nasdaq"
     ],
     [
@@ -33487,12 +33439,6 @@
       "NYSE"
     ],
     [
-      1527753,
-      "Personalis, Inc.",
-      "PSNL",
-      "Nasdaq"
-    ],
-    [
       1884082,
       "Polestar Automotive Holding UK PLC",
       "PSNY",
@@ -34594,12 +34540,6 @@
       1867949,
       "Chicago Atlantic Real Estate Finance, Inc.",
       "REFI",
-      "Nasdaq"
-    ],
-    [
-      793524,
-      "RESEARCH FRONTIERS INC",
-      "REFR",
       "Nasdaq"
     ],
     [
@@ -37555,12 +37495,6 @@
       "Nasdaq"
     ],
     [
-      1621672,
-      "Superplanet, Inc.",
-      "SLE",
-      "Nasdaq"
-    ],
-    [
       1097362,
       "SUN LIFE FINANCIAL INC",
       "SLF",
@@ -37691,6 +37625,12 @@
       "iShares Silver Trust",
       "SLV",
       "NYSE"
+    ],
+    [
+      1793497,
+      "VS Trust",
+      "SLVK",
+      "CBOE"
     ],
     [
       1856485,
@@ -38771,12 +38711,6 @@
       "SSR MINING INC.",
       "SSRM",
       "Nasdaq"
-    ],
-    [
-      1805833,
-      "System1, Inc.",
-      "SST",
-      "NYSE"
     ],
     [
       1549346,
@@ -40021,12 +39955,6 @@
       "Nasdaq"
     ],
     [
-      842023,
-      "BIO-TECHNE Corp",
-      "TECH",
-      "Nasdaq"
-    ],
-    [
       886986,
       "TECK RESOURCES LTD",
       "TECK",
@@ -40561,6 +40489,12 @@
       "Nasdaq"
     ],
     [
+      2140859,
+      "Talawar Tx Inc.",
+      "TLWR",
+      "Nasdaq"
+    ],
+    [
       2007191,
       "Telix Pharmaceuticals Ltd",
       "TLX",
@@ -41050,6 +40984,12 @@
       1526520,
       "TripAdvisor, Inc.",
       "TRIP",
+      "Nasdaq"
+    ],
+    [
+      1162194,
+      "TREELINE BIOSCIENCES, INC.",
+      "TRLN",
       "Nasdaq"
     ],
     [
@@ -42296,43 +42236,43 @@
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PA",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PH",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PP",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PQ",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PR",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PS",
       "NYSE"
     ],
@@ -42517,6 +42457,12 @@
       "NYSE"
     ],
     [
+      831001,
+      "CITIGROUP INC",
+      "UWTU",
+      "NYSE"
+    ],
+    [
       1729173,
       "Uxin Ltd",
       "UXIN",
@@ -42587,12 +42533,6 @@
       "Valor Energy Inc",
       "VAI",
       "Nasdaq"
-    ],
-    [
-      314808,
-      "Valaris Ltd",
-      "VAL",
-      "NYSE"
     ],
     [
       917851,
@@ -45832,6 +45772,12 @@
       1937653,
       "Zymeworks Inc.",
       "ZYME",
+      "Nasdaq"
+    ],
+    [
+      1964314,
+      "JBDI Holdings Ltd",
+      "ZYMX",
       "Nasdaq"
     ],
     [
