@@ -1,9 +1,120 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-15",
-  "ptrFrom": "2026-09-17",
+  "asOf": "2026-12-16",
+  "ptrFrom": "2026-09-18",
   "annualYear": 2025,
   "filings": [
+    {
+      "id": "20038041",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-14",
+      "name": "Rudy C. Yakym III",
+      "district": "IN02",
+      "parsed": true,
+      "rows": []
+    },
+    {
+      "id": "20037982",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-14",
+      "name": "Suzan K. DelBene",
+      "district": "WA01",
+      "parsed": true,
+      "rows": []
+    },
+    {
+      "id": "20037936",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-14",
+      "name": "Jonathan Jackson",
+      "district": "IL01",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Citigroup, Inc. Common Stock",
+          "ticker": "C",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-30",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Datadog, Inc. - Class A Common Stock",
+          "ticker": "DDOG",
+          "assetType": "ST",
+          "owner": "JT",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-17",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "e.l.f. Beauty, Inc. Common Stock",
+          "ticker": "ELF",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-30",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Guardant Health, Inc. - Common Stock",
+          "ticker": "GH",
+          "assetType": "ST",
+          "owner": "JT",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-17",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "NVIDIA Corporation - Common Stock",
+          "ticker": "NVDA",
+          "assetType": "ST",
+          "owner": "JT",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-02",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Palo Alto Networks, Inc.",
+          "ticker": "PANW",
+          "assetType": "ST",
+          "owner": "JT",
+          "value": "$50,001 - $100,000",
+          "traded": "2026-11-17",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Palo Alto Networks, Inc.",
+          "ticker": "PANW",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-19",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Williams Companies, Inc.",
+          "ticker": "WMB",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-30",
+          "action": "S",
+          "status": "New"
+        }
+      ]
+    },
     {
       "id": "20037991",
       "kind": "ptr",
@@ -10861,158 +10972,6 @@
           "value": "$15,001 - $50,000",
           "traded": "2026-09-14",
           "action": "S",
-          "status": "New"
-        }
-      ]
-    },
-    {
-      "id": "20035471",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-17",
-      "name": "David J. Taylor",
-      "district": "OH02",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Installed Building Products, Inc. Common Stock",
-          "ticker": "IBP",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-09-08",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Procter & Gamble Company",
-          "ticker": "PG",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-09-08",
-          "action": "P",
-          "status": "New"
-        }
-      ]
-    },
-    {
-      "id": "20035450",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-17",
-      "name": "Scott Scott Franklin",
-      "district": "FL18",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Accenture plc Class A Ordinary Shares",
-          "ticker": "ACN",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Accenture plc Class A Ordinary Shares",
-          "ticker": "ACN",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Alphabet Inc. - Class C Capital Stock",
-          "ticker": "GOOG",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-20",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Alphabet Inc. - Class C Capital Stock",
-          "ticker": "GOOG",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-20",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Apple Inc. - Common Stock",
-          "ticker": "AAPL",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-20",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "JP Morgan Chase & Co. Common Stock",
-          "ticker": "JPM",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-20",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "JP Morgan Chase & Co. Common Stock",
-          "ticker": "JPM",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-20",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "McDonald's Corporation Common Stock",
-          "ticker": "MCD",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Novo Nordisk A/S Common Stock",
-          "ticker": "NVO",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Pepsico, Inc.",
-          "ticker": "PEP",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Pepsico, Inc.",
-          "ticker": "PEP",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-26",
-          "action": "P",
           "status": "New"
         }
       ]

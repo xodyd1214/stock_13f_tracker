@@ -1,5 +1,35 @@
 [
   {
+    "filingDate": "2026-12-15",
+    "formType": "SCHEDULE 13D/A",
+    "isActivist": true,
+    "investorName": "ICAHN CARL C",
+    "fundName": "Carl Icahn",
+    "cik": "0000921669",
+    "issuerCik": "0001376139",
+    "targetCompany": "CVR Energy, Inc.",
+    "percentOwned": 58.0,
+    "cusip": "12662P108",
+    "accessionNumber": "0001193125-26-498040",
+    "docUrl": "https://www.sec.gov/Archives/edgar/data/921669/000119312526498040/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "targetTicker": "CVI"
+  },
+  {
+    "filingDate": "2026-12-15",
+    "formType": "SCHEDULE 13D/A",
+    "isActivist": true,
+    "investorName": "Cohen Ryan",
+    "fundName": "Ryan Cohen",
+    "cik": "0001767470",
+    "issuerCik": "0001326380",
+    "targetCompany": "GameStop Corp.",
+    "percentOwned": 8.4,
+    "cusip": "36467W109",
+    "accessionNumber": "0000921895-26-003336",
+    "docUrl": "https://www.sec.gov/Archives/edgar/data/1767470/000092189526003336/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "targetTicker": "GME"
+  },
+  {
     "filingDate": "2026-12-11",
     "formType": "SCHEDULE 13D/A",
     "isActivist": true,

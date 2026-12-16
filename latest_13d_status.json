@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-15T15:17:54Z",
-  "checkedThrough": "2026-12-15",
+  "checkedAt": "2026-12-16T09:28:39Z",
+  "checkedThrough": "2026-12-16",
   "tracked": 12,
   "checked": 12,
   "trackedCiks": 17,
   "checkedCiks": 17,
   "index": {
-    "asOf": "2026-12-14",
-    "matched": 30
+    "asOf": "2026-12-15",
+    "matched": 32
   },
   "13D": {
-    "expected": 87,
-    "verified": 87
+    "expected": 89,
+    "verified": 89
   },
   "13G": {
     "expected": 26,
     "verified": 26
   },
-  "accessionsSha256": "7d740869a51f600f49877d28509a0f4a2b51b2e9ded0f52a38ff81adaaf9e09c",
+  "accessionsSha256": "92f836a1230c5f085d7b85aa4ac296a8a19bd6ba9ebfb2aaed9252bf26561d56",
   "subjectOnly": 3
 }
