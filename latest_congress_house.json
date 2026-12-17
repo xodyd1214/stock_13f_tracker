@@ -5,6 +5,939 @@
   "annualYear": 2025,
   "filings": [
     {
+      "id": "20038054",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-15",
+      "name": "William R. Timmons IV",
+      "district": "SC04",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+          "ticker": "SPCX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$50,001 - $100,000",
+          "traded": "2026-11-17",
+          "action": "S",
+          "status": "New"
+        }
+      ]
+    },
+    {
+      "id": "20038026",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-15",
+      "name": "Gilbert Cisneros",
+      "district": "CA31",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Accenture plc Class A Ordinary Shares",
+          "ticker": "ACN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Adobe Inc. - Common Stock",
+          "ticker": "ADBE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-12",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Advanced Energy Industries, Inc. - Common Stock",
+          "ticker": "AEIS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-12",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Advanced Micro Devices, Inc.",
+          "ticker": "AMD",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Alexandria Real Estate Equities, Inc. Common Stock",
+          "ticker": "ARE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Alkami Technology, Inc. - Common Stock",
+          "ticker": "ALKT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-05",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Applovin Corporation - Class A Common Stock",
+          "ticker": "APP",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Arista Networks, Inc. Common Stock",
+          "ticker": "ANET",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-12",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Arista Networks, Inc. Common Stock",
+          "ticker": "ANET",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Azenta, Inc. - Common Stock",
+          "ticker": "AZTA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-01",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Bank Nova Scotia Halifax Pfd 3 Ordinary Shares",
+          "ticker": "BNS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-01",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Bloom Energy Corporation Class A Common Stock",
+          "ticker": "BE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Bloom Energy Corporation Class A Common Stock",
+          "ticker": "BE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-09",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Boot Barn Holdings, Inc. Common Stock",
+          "ticker": "BOOT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-01",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Bright Horizon Energy Corporation Common Stock",
+          "ticker": "HZN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-16",
+          "action": "E",
+          "status": "New"
+        },
+        {
+          "asset": "CarMax Inc",
+          "ticker": "KMX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-17",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "CECO Environmental Corp. - Common Stock",
+          "ticker": "CECO",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-12",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "CF Industries Holdings, Inc. Common Stock",
+          "ticker": "CF",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Chugai Pharmaceutical Co Ltd Ordinary Shares",
+          "ticker": "CHGCF",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-13",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Cisco Systems, Inc. - Common Stock",
+          "ticker": "CSCO",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Coherent Corp.",
+          "ticker": "COHR",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Coinbase Global, Inc. - Class A Common Stock",
+          "ticker": "COIN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Comcast Corporation - Class A Common Stock",
+          "ticker": "CMCSA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Compass, Inc. Class A Common Stock",
+          "ticker": "COMP",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-01",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Costco Wholesale Corporation - Common Stock",
+          "ticker": "COST",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-09",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "CrowdStrike Holdings, Inc. - Class A Common Stock",
+          "ticker": "CRWD",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Cytokinetics, Incorporated - Common Stock",
+          "ticker": "CYTK",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-01",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Dell Technologies Inc. Class C Common Stock",
+          "ticker": "DELL",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Deutsche Bank AG Common Stock",
+          "ticker": "DB",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-17",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Eaton Corporation, PLC Ordinary Shares",
+          "ticker": "ETN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-01",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Edison International Common Stock",
+          "ticker": "EIX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Enphase Energy, Inc. - Common Stock",
+          "ticker": "ENPH",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-12",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "FactSet Research Systems Inc. Common Stock",
+          "ticker": "FDS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Fidelity National Information Services, Inc. Common Stock",
+          "ticker": "FIS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Fox Corporation - Class A Common Stock",
+          "ticker": "FOXA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "General Mills, Inc. Common Stock",
+          "ticker": "GIS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Insulet Corporation - Common Stock",
+          "ticker": "PODD",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "International Business Machines Corporation Common Stock",
+          "ticker": "IBM",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "International Paper Company Common Stock",
+          "ticker": "IP",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "KLA Corporation - Common Stock",
+          "ticker": "KLAC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "LEONARDO SPA ORD",
+          "ticker": "FINMF",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-27",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Lumentum Holdings Inc. - Common Stock",
+          "ticker": "LITE",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Marvell Technology, Inc. - Common Stock",
+          "ticker": "MRVL",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Moderna, Inc. - Common Stock",
+          "ticker": "MRNA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Moog Inc. Class A Common Stock",
+          "ticker": "MOG.A",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-12",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Mosaic Company",
+          "ticker": "MOS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Murata Manufacturing Ordinary Shares",
+          "ticker": "MRAAF",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-13",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "National Health Investors, Inc. Common Stock",
+          "ticker": "NHI",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-12",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "NeoGenomics, Inc. - Common Stock",
+          "ticker": "NEO",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-12",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "News Corporation - Class B Common Stock",
+          "ticker": "NWS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Novartis AG Common Stock",
+          "ticker": "NVS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-23",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "NVIDIA Corporation - Common Stock",
+          "ticker": "NVDA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-20",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "NVIDIA Corporation - Common Stock",
+          "ticker": "NVDA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-13",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "NVIDIA Corporation - Common Stock",
+          "ticker": "NVDA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Okta, Inc. - Class A Common Stock",
+          "ticker": "OKTA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "PBT Land and Minerals, Inc. Class A Common Stock",
+          "ticker": "PBT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-23",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Quanta Services, Inc. Common Stock",
+          "ticker": "PWR",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Revvity, Inc. Common Stock",
+          "ticker": "RVTY",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-17",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Robinhood Markets, Inc. - Class A Common Stock",
+          "ticker": "HOOD",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Shake Shack, Inc. Class A Common Stock",
+          "ticker": "SHAK",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-01",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Skydance Corporation Class B Common Stock",
+          "ticker": "SKYD",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Supernus, Inc. - Common Stock",
+          "ticker": "SUPN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-02",
+          "action": "E",
+          "status": "New"
+        },
+        {
+          "asset": "Take-Two Interactive Software, Inc. - Common Stock",
+          "ticker": "TTWO",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Teledyne Technologies Incorporated Common Stock",
+          "ticker": "TDY",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-23",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Tesla, Inc. - Common Stock",
+          "ticker": "TSLA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "The Cooper Companies, Inc.",
+          "ticker": "COO",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-17",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "The Descartes Systems Group Inc. - Common Stock",
+          "ticker": "DSGX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-01",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "The Descartes Systems Group Inc. - Common Stock",
+          "ticker": "DSGX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-12",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "UFP Industries, Inc. - Common Stock",
+          "ticker": "UFPI",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-01",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Utz Brands Inc Class A Common Stock",
+          "ticker": "UTZ",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-23",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Veralto Corp Common Stock",
+          "ticker": "VLTO",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-17",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Verizon Communications Inc. Common Stock",
+          "ticker": "VZ",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Vertiv Holdings, LLC Class A Common Stock",
+          "ticker": "VRT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-09",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Wells Fargo & Company Common Stock",
+          "ticker": "WFC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Western Digital Corporation - Common Stock",
+          "ticker": "WDC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Workday, Inc. - Class A Common Stock",
+          "ticker": "WDAY",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "WUXI APPTEC CO REG SHS H",
+          "ticker": "WUXIF",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-13",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "YETI Holdings, Inc. Common Stock",
+          "ticker": "YETI",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-12",
+          "action": "P",
+          "status": "New"
+        }
+      ]
+    },
+    {
+      "id": "20037978",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-15",
+      "name": "Josh Gottheimer",
+      "district": "NJ05",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "CBIZ, Inc. Common Stock",
+          "ticker": "CBZ",
+          "assetType": "ST",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-03",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Microsoft Corporation - Common Stock",
+          "ticker": "MSFT",
+          "assetType": "ST",
+          "owner": "JT",
+          "value": "$50,001 - $100,000",
+          "traded": "2026-11-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Microsoft Corporation - Common Stock",
+          "ticker": "MSFT",
+          "assetType": "OP",
+          "owner": "JT",
+          "value": "$250,001 - $500,000",
+          "traded": "2026-11-11",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Microsoft Corporation - Common Stock",
+          "ticker": "MSFT",
+          "assetType": "OP",
+          "owner": "JT",
+          "value": "$100,001 - $250,000",
+          "traded": "2026-11-11",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Microsoft Corporation - Common Stock",
+          "ticker": "MSFT",
+          "assetType": "OP",
+          "owner": "JT",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-11",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Microsoft Corporation - Common Stock",
+          "ticker": "MSFT",
+          "assetType": "OP",
+          "owner": "JT",
+          "value": "$500,001 - $1,000,000",
+          "traded": "2026-11-11",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Microsoft Corporation - Common Stock",
+          "ticker": "MSFT",
+          "assetType": "OP",
+          "owner": "JT",
+          "value": "$250,001 - $500,000",
+          "traded": "2026-11-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Microsoft Corporation - Common Stock",
+          "ticker": "MSFT",
+          "assetType": "OP",
+          "owner": "JT",
+          "value": "$100,001 - $250,000",
+          "traded": "2026-11-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Microsoft Corporation - Common Stock",
+          "ticker": "MSFT",
+          "assetType": "OP",
+          "owner": "JT",
+          "value": "$500,001 - $1,000,000",
+          "traded": "2026-11-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Microsoft Corporation - Common Stock",
+          "ticker": "MSFT",
+          "assetType": "ST",
+          "owner": "JT",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-11",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Utz Brands Inc Class A Common Stock",
+          "ticker": "UTZ",
+          "assetType": "ST",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-23",
+          "action": "S",
+          "status": "New"
+        }
+      ]
+    },
+    {
       "id": "20038041",
       "kind": "ptr",
       "year": 2026,

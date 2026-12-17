@@ -3205,12 +3205,6 @@
       "NYSE"
     ],
     [
-      1869699,
-      "Ark 21Shares Bitcoin ETF",
-      "ARKB",
-      "CBOE"
-    ],
-    [
       1823794,
       "ARKO Corp.",
       "ARKO",
@@ -4100,7 +4094,7 @@
     ],
     [
       1661059,
-      "NextCure, Inc.",
+      "Avere Therapeutics, Inc.",
       "AVRX",
       "Nasdaq"
     ],
@@ -4772,7 +4766,7 @@
     ],
     [
       1795815,
-      "California BanCorp CA",
+      "California BanCorp \\ CA",
       "BCAL",
       "Nasdaq"
     ],
@@ -8026,12 +8020,6 @@
       1965473,
       "Cheche Group Inc.",
       "CCGWW",
-      "Nasdaq"
-    ],
-    [
-      2074123,
-      "Foodverse Holding Ltd",
-      "CCHH",
       "Nasdaq"
     ],
     [
@@ -21961,18 +21949,6 @@
       "NYSE"
     ],
     [
-      2039058,
-      "Jackson Acquisition Co II",
-      "JACS-RI",
-      "NYSE"
-    ],
-    [
-      2039058,
-      "Jackson Acquisition Co II",
-      "JACS-UN",
-      "NYSE"
-    ],
-    [
       2039273,
       "Jaguar Uranium Corp.",
       "JAGU",
@@ -22529,6 +22505,12 @@
       "Jiuzi Holdings, Inc.",
       "JZXN",
       "Nasdaq"
+    ],
+    [
+      2160422,
+      "Kartoon Studios Acquisition Corp",
+      "KACQ-UN",
+      "NYSE"
     ],
     [
       886346,
@@ -24178,6 +24160,12 @@
       1307579,
       "LIQTECH INTERNATIONAL INC",
       "LIQT",
+      "Nasdaq"
+    ],
+    [
+      1973276,
+      "LIS Technologies Inc",
+      "LIS",
       "Nasdaq"
     ],
     [
@@ -29672,7 +29660,7 @@
     ],
     [
       1661059,
-      "NextCure, Inc.",
+      "Avere Therapeutics, Inc.",
       "NXTC",
       "Nasdaq"
     ],
@@ -30248,7 +30236,7 @@
     ],
     [
       1005284,
-      "UNIVERSAL DISPLAY CORP \\PA\\",
+      "UNIVERSAL DISPLAY CORP PA",
       "OLED",
       "Nasdaq"
     ],
@@ -37621,6 +37609,12 @@
       "NYSE"
     ],
     [
+      1680581,
+      "Fulcrum Therapeutics, Inc.",
+      "SLTE",
+      "Nasdaq"
+    ],
+    [
       1330568,
       "iShares Silver Trust",
       "SLV",
@@ -39707,6 +39701,12 @@
       "TrueBlue, Inc.",
       "TBI",
       "NYSE"
+    ],
+    [
+      1869699,
+      "21Shares Bitcoin ETF",
+      "TBIT",
+      "CBOE"
     ],
     [
       1840502,
@@ -42236,43 +42236,43 @@
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PA",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PH",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PP",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PQ",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PR",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP \\DE\\",
+      "US BANCORP DE",
       "USB-PS",
       "NYSE"
     ],
