@@ -1,9 +1,81 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-16",
-  "ptrFrom": "2026-09-18",
+  "asOf": "2026-12-17",
+  "ptrFrom": "2026-09-19",
   "annualYear": 2025,
   "filings": [
+    {
+      "id": "20038024",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-16",
+      "name": "Scott H. Peters",
+      "district": "CA50",
+      "parsed": true,
+      "rows": []
+    },
+    {
+      "id": "20037968",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-16",
+      "name": "Mark Messmer",
+      "district": "IN08",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "SVB&T CORP",
+          "ticker": "SVBT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S",
+          "status": "New"
+        }
+      ]
+    },
+    {
+      "id": "20021826",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-16",
+      "name": "Grace Meng",
+      "district": "NY06",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Alphabet Inc. - Class A Common Stock",
+          "ticker": "GOOGL",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Alphabet Inc. - Class A Common Stock",
+          "ticker": "GOOGL",
+          "assetType": "ST",
+          "owner": "JT",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "L3Harris Technologies, Inc. Common Stock",
+          "ticker": "LHX",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-16",
+          "action": "S",
+          "status": "New"
+        }
+      ]
+    },
     {
       "id": "20038054",
       "kind": "ptr",
@@ -11877,37 +11949,6 @@
       "district": "CA50",
       "parsed": true,
       "rows": []
-    },
-    {
-      "id": "20035480",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-18",
-      "name": "Pete Sessions",
-      "district": "TX17",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "AbbVie Inc. Common Stock",
-          "ticker": "ABBV",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-09-14",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Alphabet Inc. - Class A Common Stock",
-          "ticker": "GOOGL",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-09-14",
-          "action": "S",
-          "status": "New"
-        }
-      ]
     },
     {
       "id": "10075338",

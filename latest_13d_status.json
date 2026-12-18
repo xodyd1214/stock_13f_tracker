@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T01:41:34Z",
-  "checkedThrough": "2026-12-16",
+  "checkedAt": "2026-12-18T00:06:45Z",
+  "checkedThrough": "2026-12-17",
   "tracked": 12,
   "checked": 12,
   "trackedCiks": 17,
   "checkedCiks": 17,
   "index": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-16",
     "matched": 32
   },
   "13D": {
