@@ -6,7 +6,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:12.120335+00:00",
+    "fetchedAt": "2026-12-19T23:41:03.455521+00:00",
     "source": "Yahoo Finance"
   },
   "AMZN": {
@@ -16,7 +16,7 @@
     "marketTime": 1797627601,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:12.592326+00:00",
+    "fetchedAt": "2026-12-19T23:41:03.895962+00:00",
     "source": "Yahoo Finance"
   },
   "AXP": {
@@ -26,7 +26,7 @@
     "marketTime": 1797627833,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:12.913024+00:00",
+    "fetchedAt": "2026-12-19T23:41:04.157769+00:00",
     "source": "Yahoo Finance"
   },
   "BAC": {
@@ -36,7 +36,7 @@
     "marketTime": 1797627603,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:13.233631+00:00",
+    "fetchedAt": "2026-12-19T23:41:04.338477+00:00",
     "source": "Yahoo Finance"
   },
   "CVX": {
@@ -46,7 +46,7 @@
     "marketTime": 1797627638,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:15.812400+00:00",
+    "fetchedAt": "2026-12-19T23:41:06.392338+00:00",
     "source": "Yahoo Finance"
   },
   "GOOG": {
@@ -56,7 +56,7 @@
     "marketTime": 1797627601,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:17.481078+00:00",
+    "fetchedAt": "2026-12-19T23:41:07.800556+00:00",
     "source": "Yahoo Finance"
   },
   "GOOGL": {
@@ -66,7 +66,7 @@
     "marketTime": 1797627602,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:17.715513+00:00",
+    "fetchedAt": "2026-12-19T23:41:08.024595+00:00",
     "source": "Yahoo Finance"
   },
   "KO": {
@@ -76,7 +76,7 @@
     "marketTime": 1797627602,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:19.716074+00:00",
+    "fetchedAt": "2026-12-19T23:41:09.736894+00:00",
     "source": "Yahoo Finance"
   },
   "MSFT": {
@@ -86,7 +86,7 @@
     "marketTime": 1797627601,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:20.603714+00:00",
+    "fetchedAt": "2026-12-19T23:41:10.336417+00:00",
     "source": "Yahoo Finance"
   },
   "NVDA": {
@@ -96,7 +96,7 @@
     "marketTime": 1797627601,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:21.515265+00:00",
+    "fetchedAt": "2026-12-19T23:41:12.090679+00:00",
     "source": "Yahoo Finance"
   },
   "OXY": {
@@ -106,7 +106,7 @@
     "marketTime": 1797627603,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:21.776188+00:00",
+    "fetchedAt": "2026-12-19T23:41:12.344182+00:00",
     "source": "Yahoo Finance"
   },
   "CRM": {
@@ -158,7 +158,7 @@
     "marketTime": 1797627603,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:24.449153+00:00",
+    "fetchedAt": "2026-12-19T23:41:14.589934+00:00",
     "source": "Yahoo Finance"
   },
   "JNJ": {
@@ -177,7 +177,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:22.858977+00:00",
+    "fetchedAt": "2026-12-19T23:41:13.202001+00:00",
     "source": "Yahoo Finance"
   },
   "AVGO": {
@@ -205,7 +205,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:18.568664+00:00",
+    "fetchedAt": "2026-12-19T23:41:08.727254+00:00",
     "source": "Yahoo Finance"
   },
   "TSLA": {
@@ -215,7 +215,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:23.354123+00:00",
+    "fetchedAt": "2026-12-19T23:41:13.648569+00:00",
     "source": "Yahoo Finance"
   },
   "WMT": {
@@ -249,7 +249,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:24.731288+00:00",
+    "fetchedAt": "2026-12-19T23:41:14.817656+00:00",
     "source": "Yahoo Finance"
   },
   "MA": {
@@ -259,7 +259,7 @@
     "marketTime": 1797627602,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:20.038578+00:00",
+    "fetchedAt": "2026-12-19T23:41:09.963496+00:00",
     "source": "Yahoo Finance"
   },
   "DIS": {
@@ -278,7 +278,7 @@
     "marketTime": 1797627601,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:22.561068+00:00",
+    "fetchedAt": "2026-12-19T23:41:13.017574+00:00",
     "source": "Yahoo Finance"
   },
   "TXN": {
@@ -306,7 +306,7 @@
     "marketTime": 1797627602,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:12.402557+00:00",
+    "fetchedAt": "2026-12-19T23:41:03.674468+00:00",
     "source": "Yahoo Finance"
   },
   "PEP": {
@@ -334,7 +334,7 @@
     "marketTime": 1797627602,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:23.649158+00:00",
+    "fetchedAt": "2026-12-19T23:41:13.887587+00:00",
     "source": "Yahoo Finance"
   },
   "MU": {
@@ -389,7 +389,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:20.317774+00:00",
+    "fetchedAt": "2026-12-19T23:41:10.137354+00:00",
     "source": "Yahoo Finance"
   },
   "ORCL": {
@@ -408,7 +408,7 @@
     "marketTime": 1797627603,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:19.449863+00:00",
+    "fetchedAt": "2026-12-19T23:41:09.446223+00:00",
     "source": "Yahoo Finance"
   },
   "COST": {
@@ -601,7 +601,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:17.237904+00:00",
+    "fetchedAt": "2026-12-19T23:41:07.576540+00:00",
     "source": "Yahoo Finance"
   },
   "CHTR": {
@@ -671,7 +671,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:22.012557+00:00",
+    "fetchedAt": "2026-12-19T23:41:12.565432+00:00",
     "source": "Yahoo Finance"
   },
   "AMAT": {
@@ -816,7 +816,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:16.344626+00:00",
+    "fetchedAt": "2026-12-19T23:41:06.882656+00:00",
     "source": "Yahoo Finance"
   },
   "IJH": {
@@ -844,7 +844,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:25.526814+00:00",
+    "fetchedAt": "2026-12-19T23:41:16.509149+00:00",
     "source": "Yahoo Finance"
   },
   "XLY": {
@@ -854,7 +854,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:27.832566+00:00",
+    "fetchedAt": "2026-12-19T23:41:19.546272+00:00",
     "source": "Yahoo Finance"
   },
   "SLV": {
@@ -900,7 +900,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:18.824430+00:00",
+    "fetchedAt": "2026-12-19T23:41:08.968710+00:00",
     "source": "Yahoo Finance"
   },
   "AGG": {
@@ -937,7 +937,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:27.544947+00:00",
+    "fetchedAt": "2026-12-19T23:41:19.312911+00:00",
     "source": "Yahoo Finance"
   },
   "XLK": {
@@ -947,7 +947,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:26.365792+00:00",
+    "fetchedAt": "2026-12-19T23:41:17.222871+00:00",
     "source": "Yahoo Finance"
   },
   "XLF": {
@@ -957,7 +957,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:25.790092+00:00",
+    "fetchedAt": "2026-12-19T23:41:16.745916+00:00",
     "source": "Yahoo Finance"
   },
   "TCEHY": {
@@ -976,7 +976,7 @@
     "marketTime": 1797627814,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:28.141308+00:00",
+    "fetchedAt": "2026-12-19T23:41:19.760083+00:00",
     "source": "Yahoo Finance"
   },
   "ORLA": {
@@ -1058,7 +1058,7 @@
     "marketTime": 1797627714,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:14.574972+00:00",
+    "fetchedAt": "2026-12-19T23:41:05.441898+00:00",
     "source": "Yahoo Finance"
   },
   "BN": {
@@ -1344,7 +1344,7 @@
     "marketTime": 1797627602,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:14.078846+00:00",
+    "fetchedAt": "2026-12-19T23:41:05.013291+00:00",
     "source": "Yahoo Finance"
   },
   "LIN": {
@@ -1417,7 +1417,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:26.046345+00:00",
+    "fetchedAt": "2026-12-19T23:41:16.983690+00:00",
     "source": "Yahoo Finance"
   },
   "XLU": {
@@ -1427,7 +1427,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:27.264656+00:00",
+    "fetchedAt": "2026-12-19T23:41:19.005050+00:00",
     "source": "Yahoo Finance"
   },
   "XLC": {
@@ -1437,7 +1437,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:25.240531+00:00",
+    "fetchedAt": "2026-12-19T23:41:15.275928+00:00",
     "source": "Yahoo Finance"
   },
   "IAU": {
@@ -1456,7 +1456,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:24.992291+00:00",
+    "fetchedAt": "2026-12-19T23:41:15.054714+00:00",
     "source": "Yahoo Finance"
   },
   "XLRE": {
@@ -1466,7 +1466,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:26.974986+00:00",
+    "fetchedAt": "2026-12-19T23:41:17.728494+00:00",
     "source": "Yahoo Finance"
   },
   "TLT": {
@@ -1485,7 +1485,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:13.500898+00:00",
+    "fetchedAt": "2026-12-19T23:41:04.558672+00:00",
     "source": "Yahoo Finance"
   },
   "BGIN": {
@@ -1495,7 +1495,7 @@
     "marketTime": 1797627602,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:13.742374+00:00",
+    "fetchedAt": "2026-12-19T23:41:04.778991+00:00",
     "source": "Yahoo Finance"
   },
   "BRK.A": {
@@ -1505,7 +1505,7 @@
     "marketTime": 1797627699,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:14.321278+00:00",
+    "fetchedAt": "2026-12-19T23:41:05.243678+00:00",
     "source": "Yahoo Finance"
   },
   "CAC": {
@@ -1515,7 +1515,7 @@
     "marketTime": 1797627601,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:14.821585+00:00",
+    "fetchedAt": "2026-12-19T23:41:05.682841+00:00",
     "source": "Yahoo Finance"
   },
   "CMG": {
@@ -1525,7 +1525,7 @@
     "marketTime": 1797627850,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:15.116043+00:00",
+    "fetchedAt": "2026-12-19T23:41:05.899650+00:00",
     "source": "Yahoo Finance"
   },
   "CPT": {
@@ -1535,7 +1535,7 @@
     "marketTime": 1797627602,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:15.392051+00:00",
+    "fetchedAt": "2026-12-19T23:41:06.136154+00:00",
     "source": "Yahoo Finance"
   },
   "DOX": {
@@ -1545,7 +1545,7 @@
     "marketTime": 1797627601,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:16.053348+00:00",
+    "fetchedAt": "2026-12-19T23:41:06.623890+00:00",
     "source": "Yahoo Finance"
   },
   "EWY": {
@@ -1555,7 +1555,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:16.597536+00:00",
+    "fetchedAt": "2026-12-19T23:41:07.122457+00:00",
     "source": "Yahoo Finance"
   },
   "GBIL": {
@@ -1565,7 +1565,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:16.894452+00:00",
+    "fetchedAt": "2026-12-19T23:41:07.347809+00:00",
     "source": "Yahoo Finance"
   },
   "HLT": {
@@ -1575,7 +1575,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:18.005326+00:00",
+    "fetchedAt": "2026-12-19T23:41:08.248740+00:00",
     "source": "Yahoo Finance"
   },
   "HRB": {
@@ -1585,7 +1585,7 @@
     "marketTime": 1797627603,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:18.278968+00:00",
+    "fetchedAt": "2026-12-19T23:41:08.490634+00:00",
     "source": "Yahoo Finance"
   },
   "JOUT": {
@@ -1595,7 +1595,7 @@
     "marketTime": 1797627601,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:19.125094+00:00",
+    "fetchedAt": "2026-12-19T23:41:09.196294+00:00",
     "source": "Yahoo Finance"
   },
   "NBH": {
@@ -1605,7 +1605,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:20.903972+00:00",
+    "fetchedAt": "2026-12-19T23:41:10.568306+00:00",
     "source": "Yahoo Finance"
   },
   "NKE": {
@@ -1615,7 +1615,7 @@
     "marketTime": 1797627602,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:21.202139+00:00",
+    "fetchedAt": "2026-12-19T23:41:10.810001+00:00",
     "source": "Yahoo Finance"
   },
   "PSBD": {
@@ -1625,7 +1625,7 @@
     "marketTime": 1797627603,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:22.260192+00:00",
+    "fetchedAt": "2026-12-19T23:41:12.786545+00:00",
     "source": "Yahoo Finance"
   },
   "TCPC": {
@@ -1635,7 +1635,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:23.117078+00:00",
+    "fetchedAt": "2026-12-19T23:41:13.434470+00:00",
     "source": "Yahoo Finance"
   },
   "TSQ": {
@@ -1645,7 +1645,7 @@
     "marketTime": 1797627603,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:23.905394+00:00",
+    "fetchedAt": "2026-12-19T23:41:14.111335+00:00",
     "source": "Yahoo Finance"
   },
   "TV": {
@@ -1655,7 +1655,7 @@
     "marketTime": 1797627602,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:24.164394+00:00",
+    "fetchedAt": "2026-12-19T23:41:14.353088+00:00",
     "source": "Yahoo Finance"
   },
   "XLP": {
@@ -1665,7 +1665,7 @@
     "marketTime": 1797627600,
     "stale": false,
     "validUntil": 1797886800,
-    "fetchedAt": "2026-12-19T00:02:26.671743+00:00",
+    "fetchedAt": "2026-12-19T23:41:17.462941+00:00",
     "source": "Yahoo Finance"
   }
 }
