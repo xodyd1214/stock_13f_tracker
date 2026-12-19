@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-19T00:15:28Z",
+  "checkedAt": "2026-12-19T12:42:10Z",
   "datasets": {
     "form13f": {
       "asOf": "2026-09-30",
@@ -12,31 +12,31 @@
         "2026-09-30": 41
       },
       "name": "Form 13F",
-      "lastSuccessAt": "2026-12-19T00:15:28Z"
+      "lastSuccessAt": "2026-12-19T12:42:10Z"
     },
     "direct": {
-      "asOf": "2026-12-17",
-      "detail": "최근 30일 · 매수 1,340건",
+      "asOf": "2026-12-18",
+      "detail": "최근 30일 · 매수 1,304건",
       "issue": "",
       "status": "ok",
       "name": "Form 4 · 직접 매수",
-      "lastSuccessAt": "2026-12-19T00:15:28Z"
+      "lastSuccessAt": "2026-12-19T12:42:10Z"
     },
     "archive": {
-      "asOf": "2026-12-17",
-      "detail": "104개사 · 공시 1,139건 검증",
+      "asOf": "2026-12-18",
+      "detail": "104개사 · 공시 1,154건 검증",
       "issue": "",
       "status": "ok",
       "name": "Form 4 · 주요 기업 전체 거래",
-      "lastSuccessAt": "2026-12-19T00:15:28Z"
+      "lastSuccessAt": "2026-12-19T12:42:10Z"
     },
     "listings": {
-      "asOf": "2026-12-17",
+      "asOf": "2026-12-18",
       "detail": "6,031개 기업 · 7,622종목",
       "issue": "",
       "status": "ok",
       "name": "미국 상장 종목",
-      "lastSuccessAt": "2026-12-19T00:15:28Z"
+      "lastSuccessAt": "2026-12-19T12:42:10Z"
     },
     "13D": {
       "asOf": "2026-12-17",
