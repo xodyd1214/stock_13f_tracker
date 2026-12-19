@@ -1123,18 +1123,6 @@
       "Nasdaq"
     ],
     [
-      1979005,
-      "Aimei Health Technology Co., Ltd.",
-      "AFJKR",
-      "Nasdaq"
-    ],
-    [
-      1979005,
-      "Aimei Health Technology Co., Ltd.",
-      "AFJKU",
-      "Nasdaq"
-    ],
-    [
       4977,
       "AFLAC INC",
       "AFL",
@@ -1447,42 +1435,6 @@
       "NYSE"
     ],
     [
-      1232582,
-      "ASHFORD HOSPITALITY TRUST INC",
-      "AHT",
-      "NYSE"
-    ],
-    [
-      1232582,
-      "ASHFORD HOSPITALITY TRUST INC",
-      "AHT-PD",
-      "NYSE"
-    ],
-    [
-      1232582,
-      "ASHFORD HOSPITALITY TRUST INC",
-      "AHT-PF",
-      "NYSE"
-    ],
-    [
-      1232582,
-      "ASHFORD HOSPITALITY TRUST INC",
-      "AHT-PG",
-      "NYSE"
-    ],
-    [
-      1232582,
-      "ASHFORD HOSPITALITY TRUST INC",
-      "AHT-PH",
-      "NYSE"
-    ],
-    [
-      1232582,
-      "ASHFORD HOSPITALITY TRUST INC",
-      "AHT-PI",
-      "NYSE"
-    ],
-    [
       1577526,
       "C3.ai, Inc.",
       "AI",
@@ -1604,7 +1556,7 @@
     ],
     [
       819793,
-      "ALBANY INTERNATIONAL CORP /DE/",
+      "ALBANY INNOVATIVE MATERIALS, INC. /DE/",
       "AIN",
       "NYSE"
     ],
@@ -1922,19 +1874,19 @@
     ],
     [
       2026767,
-      "Calisa Acquisition Corp",
+      "Goodvision AI Holding Ltd",
       "ALIS",
       "Nasdaq"
     ],
     [
       2026767,
-      "Calisa Acquisition Corp",
+      "Goodvision AI Holding Ltd",
       "ALISR",
       "Nasdaq"
     ],
     [
       2026767,
-      "Calisa Acquisition Corp",
+      "Goodvision AI Holding Ltd",
       "ALISU",
       "Nasdaq"
     ],
@@ -15253,6 +15205,12 @@
       "Nasdaq"
     ],
     [
+      2160342,
+      "Fairmount Biotech Opportunities Corp.",
+      "FFM",
+      "Nasdaq"
+    ],
+    [
       1460702,
       "FF EAI Robotics Ecosystem Inc.",
       "FFR",
@@ -18776,7 +18734,7 @@
     ],
     [
       2026767,
-      "Calisa Acquisition Corp",
+      "Goodvision AI Holding Ltd",
       "GVAI",
       "Nasdaq"
     ],
@@ -19175,12 +19133,6 @@
       "SUPER HI INTERNATIONAL HOLDING LTD.",
       "HDL",
       "Nasdaq"
-    ],
-    [
-      1114446,
-      "UBS AG",
-      "HDLB",
-      "NYSE"
     ],
     [
       2023730,
@@ -23563,6 +23515,12 @@
       "Nasdaq"
     ],
     [
+      2140589,
+      "Laris Growth Acquisition Corp.",
+      "LARSU",
+      "Nasdaq"
+    ],
+    [
       1807887,
       "LASE Corp.",
       "LASE",
@@ -23888,7 +23846,7 @@
     ],
     [
       1005286,
-      "LIFECORE BIOMEDICAL, INC. DE",
+      "LIFECORE BIOMEDICAL, INC. \\DE\\",
       "LFCR",
       "Nasdaq"
     ],
@@ -29119,6 +29077,24 @@
       "Nasdaq"
     ],
     [
+      2082119,
+      "KRAKacquisition Corp",
+      "NTAQ",
+      "Nasdaq"
+    ],
+    [
+      2082119,
+      "KRAKacquisition Corp",
+      "NTAQU",
+      "Nasdaq"
+    ],
+    [
+      2082119,
+      "KRAKacquisition Corp",
+      "NTAQW",
+      "Nasdaq"
+    ],
+    [
       1653242,
       "Bank of N.T. Butterfield & Son Ltd",
       "NTB",
@@ -31960,12 +31936,6 @@
       78003,
       "PFIZER INC",
       "PFE",
-      "NYSE"
-    ],
-    [
-      1114446,
-      "UBS AG",
-      "PFFL",
       "NYSE"
     ],
     [
@@ -37477,12 +37447,6 @@
       "Nasdaq"
     ],
     [
-      1844862,
-      "Solid Power, Inc.",
-      "SLDPW",
-      "Nasdaq"
-    ],
-    [
       1097362,
       "SUN LIFE FINANCIAL INC",
       "SLF",
@@ -37708,12 +37672,6 @@
       825542,
       "SCOTTS MIRACLE-GRO CO",
       "SMG",
-      "NYSE"
-    ],
-    [
-      1114446,
-      "UBS AG",
-      "SMHB",
       "NYSE"
     ],
     [
@@ -39451,8 +39409,8 @@
       "Nasdaq"
     ],
     [
-      96021,
-      "SYSCO CORP",
+      2134688,
+      "Sysco Holdings Corp",
       "SYY",
       "NYSE"
     ],
@@ -40150,12 +40108,6 @@
       2024114,
       "GrowHub Ltd",
       "TGHL",
-      "Nasdaq"
-    ],
-    [
-      1905956,
-      "TREASURE GLOBAL INC",
-      "TGL",
       "Nasdaq"
     ],
     [
@@ -42236,43 +42188,43 @@
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PA",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PH",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PP",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PQ",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PR",
       "NYSE"
     ],
     [
       36104,
-      "US BANCORP DE",
+      "US BANCORP \\DE\\",
       "USB-PS",
       "NYSE"
     ],

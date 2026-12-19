@@ -1,9 +1,100 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-17",
-  "ptrFrom": "2026-09-19",
+  "asOf": "2026-12-18",
+  "ptrFrom": "2026-09-20",
   "annualYear": 2025,
   "filings": [
+    {
+      "id": "20038047",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-17",
+      "name": "Thomas H. Kean Jr",
+      "district": "NJ07",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Akamai Technologies, Inc. - Common Stock",
+          "ticker": "AKAM",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-25",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "ESAB Corporation Common Stock",
+          "ticker": "ESAB",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-12",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Fidelity National Information Services, Inc. Common Stock",
+          "ticker": "FIS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-10",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "MasTec, Inc. Common Stock",
+          "ticker": "MTZ",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-03",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "nVent Electric plc Ordinary Shares",
+          "ticker": "NVT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-03",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Stryker Corporation Common Stock",
+          "ticker": "SYK",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-30",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Talen Energy Corporation",
+          "ticker": "TLN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-10",
+          "action": "P",
+          "status": "New"
+        }
+      ]
+    },
+    {
+      "id": "20038013",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-17",
+      "name": "Steve Cohen",
+      "district": "TN09",
+      "parsed": true,
+      "rows": []
+    },
     {
       "id": "20038024",
       "kind": "ptr",

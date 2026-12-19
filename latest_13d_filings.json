@@ -1,5 +1,35 @@
 [
   {
+    "filingDate": "2026-12-17",
+    "formType": "SCHEDULE 13D/A",
+    "isActivist": true,
+    "investorName": "ICAHN CARL C",
+    "fundName": "Carl Icahn",
+    "cik": "0000921669",
+    "issuerCik": "0001981599",
+    "targetCompany": "Centuri Holdings, Inc.",
+    "percentOwned": 4.53,
+    "cusip": "155923105",
+    "accessionNumber": "0001539497-26-003365",
+    "docUrl": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003365/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "targetTicker": "CTRI"
+  },
+  {
+    "filingDate": "2026-12-17",
+    "formType": "SCHEDULE 13D/A",
+    "isActivist": true,
+    "investorName": "ICAHN CARL C",
+    "fundName": "Carl Icahn",
+    "cik": "0000921669",
+    "issuerCik": "0000876427",
+    "targetCompany": "MONRO, INC.",
+    "percentOwned": 0.0,
+    "cusip": "610236101",
+    "accessionNumber": "0001539497-26-003364",
+    "docUrl": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003364/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "targetTicker": "MNRO"
+  },
+  {
     "filingDate": "2026-12-15",
     "formType": "SCHEDULE 13D/A",
     "isActivist": true,
