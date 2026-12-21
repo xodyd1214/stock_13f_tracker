@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-19",
-  "ptrFrom": "2026-09-21",
+  "asOf": "2026-12-20",
+  "ptrFrom": "2026-09-22",
   "annualYear": 2025,
   "filings": [
     {
@@ -12028,16 +12028,6 @@
       "filed": "2026-09-22",
       "name": "Sheri Biggs",
       "district": "SC03",
-      "parsed": true,
-      "rows": []
-    },
-    {
-      "id": "20035434",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-21",
-      "name": "Scott H. Peters",
-      "district": "CA50",
       "parsed": true,
       "rows": []
     },
