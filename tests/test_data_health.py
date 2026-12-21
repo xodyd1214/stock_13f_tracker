@@ -60,6 +60,42 @@ class CalendarTests(unittest.TestCase):
 
 
 class HealthTests(unittest.TestCase):
+    def test_sec_only_run_after_close_checks_the_last_verified_market_session(self):
+        # The Dec 15 SEC-only job ran after Monday's close, before the daily refresh.
+        verified = health.moment('2026-12-14T09:18:56Z')
+        later = health.moment('2026-12-15T03:06:26Z')
+        prices = {'AAPL': {'price': 100, 'currency': 'USD', 'marketTime': epoch('2026-12-11T21:00')}}
+        metrics = {'AAPL': {'closeDate': '2026-12-11', 'epsStatus': 'success', 'rsi14': 50, 'perReason': None}}
+        files = {'realtime_prices.json': prices, 'latest_company_metrics.json': {'symbols': metrics}}
+        scope = {key: health.DATASETS[key] for key in ('prices', 'company')}
+        full = {'prices': 'success', 'company_metrics': 'success'}
+        short = {'prices': 'skipped', 'company_metrics': 'skipped'}
+        with patch.dict(health.DATASETS, scope, clear=True), \
+             patch.object(health, 'validate_output', side_effect=lambda path: files[path.name]), \
+             patch('price_fetcher.quote_targets', return_value=({'AAPL'}, [])), \
+             patch('company_metrics.COMPANIES', {'AAPL': '320193'}):
+            good = health.make_report(verified, {}, full)
+            self.assertTrue(all(row['status'] == 'ok' for row in good['datasets'].values()))
+            skipped = health.make_report(later, good, short)
+            self.assertEqual(skipped['datasets'], good['datasets'])
+            self.assertEqual(skipped['checkedAt'], health.stamp(later))
+
+            # Full refreshes and standalone audits still require Monday's data.
+            for outcomes in (full, {}):
+                updated = health.make_report(later, good, outcomes)
+                for row in updated['datasets'].values():
+                    self.assertEqual(row['status'], 'error')
+                    self.assertEqual(row['asOf'], '2026-12-14')
+            overdue = health.make_report(verified + timedelta(hours=41), good, short)
+            for row in overdue['datasets'].values():
+                self.assertEqual(row['status'], 'error')
+                self.assertEqual(row['lastSuccessAt'], health.stamp(verified))
+
+            prices.clear()
+            metrics.clear()
+            damaged = health.make_report(later, good, short)
+            self.assertTrue(all(row['status'] == 'error' for row in damaged['datasets'].values()))
+
     def test_failure_does_not_advance_last_success_and_short_run_does_not_hide_it(self):
         with patch.dict(health.DATASETS, {'x': ('data', 'daily')}, clear=True), \
              patch.object(health, 'inspect', return_value=health.result('2026-10-07', '12 groups')):

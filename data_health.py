@@ -239,7 +239,14 @@ def make_report(now, previous, outcomes, root=ROOT):
         state = outcomes.get(step, 'skipped')
         last = old.get('lastSuccessAt')
         try:
-            row = inspect(key, read, now, root)
+            # A delayed SEC-only run may cross a close before the daily job.
+            # Recheck saved market data at its verified time, but age it against now.
+            # Standalone audits have no explicit skip and still require today's data.
+            check_at = now
+            if (key in ('prices', 'company') and outcomes.get(step) == 'skipped'
+                    and last and old.get('status') in ('ok', 'partial')):
+                check_at = moment(last)
+            row = inspect(key, read, check_at, root)
         except (OSError, ValueError, KeyError, TypeError, IndexError, AttributeError) as exc:
             print(f'{key}: {exc}')
             row = result(old.get('asOf', '미확인'), '기존 자료 확인 필요', '파일 또는 검증 오류')
