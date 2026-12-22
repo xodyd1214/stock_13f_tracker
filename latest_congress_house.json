@@ -1,9 +1,311 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-20",
-  "ptrFrom": "2026-09-22",
+  "asOf": "2026-12-21",
+  "ptrFrom": "2026-09-23",
   "annualYear": 2025,
   "filings": [
+    {
+      "id": "20038037",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-18",
+      "name": "Dan Newhouse",
+      "district": "WA04",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Accenture plc Class A Ordinary Shares",
+          "ticker": "ACN",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Advanced Energy Industries, Inc. - Common Stock",
+          "ticker": "AEIS",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Advanced Micro Devices, Inc.",
+          "ticker": "AMD",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Albemarle Corporation Common Stock",
+          "ticker": "ALB",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Ameren Corporation Common Stock",
+          "ticker": "AEE",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "American Express Company Common Stock",
+          "ticker": "AXP",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Apple Inc. - Common Stock",
+          "ticker": "AAPL",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Applied Materials, Inc. - Common Stock",
+          "ticker": "AMAT",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Autodesk, Inc. - Common Stock",
+          "ticker": "ADSK",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Baker Hughes Company - Common Stock",
+          "ticker": "BKR",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Booking Holdings Inc. - Common Stock",
+          "ticker": "BKNG",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Broadcom Inc. - Common Stock",
+          "ticker": "AVGO",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Caterpillar, Inc. Common Stock",
+          "ticker": "CAT",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Constellation Energy Corporation - Common Stock When-Issued",
+          "ticker": "CEG",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Danaher Corporation Common Stock",
+          "ticker": "DHR",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Deckers Outdoor Corporation",
+          "ticker": "DECK",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Dell Technologies Inc. Class C Common Stock",
+          "ticker": "DELL",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Eaton Corporation, PLC Ordinary Shares",
+          "ticker": "ETN",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Evergy, Inc.",
+          "ticker": "EVRG",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "GE Vernova Inc. Common Stock",
+          "ticker": "GEV",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Marathon Petroleum Corporation Common Stock",
+          "ticker": "MPC",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Nike, Inc. Common Stock",
+          "ticker": "NKE",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "NVIDIA Corporation - Common Stock",
+          "ticker": "NVDA",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Palo Alto Networks, Inc.",
+          "ticker": "PANW",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "QUALCOMM Incorporated - Common Stock",
+          "ticker": "QCOM",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Vertiv Holdings, LLC Class A Common Stock",
+          "ticker": "VRT",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Vivmark Residential Common Shares of Beneficial Interest",
+          "ticker": "VMRK",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-11",
+          "action": "S",
+          "status": "New"
+        }
+      ]
+    },
+    {
+      "id": "20036884",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-18",
+      "name": "John James",
+      "district": "MI10",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Anthropic, PBC - Class A Common Stock",
+          "ticker": "ANT",
+          "assetType": "ST",
+          "owner": "SP",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-19",
+          "action": "P",
+          "status": "New"
+        }
+      ]
+    },
     {
       "id": "20038047",
       "kind": "ptr",
@@ -93,6 +395,19 @@
       "name": "Steve Cohen",
       "district": "TN09",
       "parsed": true,
+      "rows": []
+    },
+    {
+      "id": "9116452",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-16",
+      "name": "David Kustoff",
+      "district": "TN08",
+      "sourceSha256": "27d1f2b6429f54d308acc4d8949e10c3e6c8b14cc22643827b1d831a7792b1b7",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan",
+      "parsed": false,
       "rows": []
     },
     {
@@ -1099,6 +1414,58 @@
           "status": "New"
         }
       ]
+    },
+    {
+      "id": "9116449",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-14",
+      "name": "Nicole Malliotakis",
+      "district": "NY11",
+      "sourceSha256": "2930b58d31935799dcfc3c5ea81f2c585ba98db81acb21dd6196d13a9ad249aa",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan",
+      "parsed": false,
+      "rows": []
+    },
+    {
+      "id": "9116448",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-14",
+      "name": "Diana Harshbarger",
+      "district": "TN01",
+      "sourceSha256": "1806687d23e48775f77aeea2b533532f93240e772fac522d5def2d1d6c7f5207",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan",
+      "parsed": false,
+      "rows": []
+    },
+    {
+      "id": "9116447",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-14",
+      "name": "Diana Harshbarger",
+      "district": "TN01",
+      "sourceSha256": "bebb9f0fa6f9ce7b63ae051630e8a2dc402994f689c075de79cea54644395503",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan",
+      "parsed": false,
+      "rows": []
+    },
+    {
+      "id": "9116446",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-14",
+      "name": "Diana Harshbarger",
+      "district": "TN01",
+      "sourceSha256": "24b4ed462ffc5aea3666b8373826ded71ff9681bcc1da900d01f8e22a130ad70",
+      "scanVersion": 2,
+      "extraction": "unsupported_scan",
+      "parsed": false,
+      "rows": []
     },
     {
       "id": "20038041",
@@ -11958,78 +12325,6 @@
       "scanVersion": 2,
       "extraction": "ambiguous_security",
       "partial": false
-    },
-    {
-      "id": "20035499",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-22",
-      "name": "Pete Sessions",
-      "district": "TX17",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Apple Inc. - Common Stock",
-          "ticker": "AAPL",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$100,001 - $250,000",
-          "traded": "2026-09-22",
-          "action": "S",
-          "status": "New"
-        }
-      ]
-    },
-    {
-      "id": "20035492",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-22",
-      "name": "Richard W. Allen",
-      "district": "GA12",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Broadcom Inc. - Common Stock",
-          "ticker": "AVGO",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-12",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Rollins, Inc. Common Stock",
-          "ticker": "ROL",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$15,001 - $50,000",
-          "traded": "2026-08-12",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Taiwan Semiconductor Manufacturing Company Ltd.",
-          "ticker": "TSM",
-          "assetType": "ST",
-          "owner": "SP",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-08-12",
-          "action": "P",
-          "status": "New"
-        }
-      ]
-    },
-    {
-      "id": "20035489",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-22",
-      "name": "Sheri Biggs",
-      "district": "SC03",
-      "parsed": true,
-      "rows": []
     },
     {
       "id": "10075338",

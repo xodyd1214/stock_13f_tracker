@@ -1117,12 +1117,6 @@
       "NYSE"
     ],
     [
-      1979005,
-      "Aimei Health Technology Co., Ltd.",
-      "AFJK",
-      "Nasdaq"
-    ],
-    [
       4977,
       "AFLAC INC",
       "AFL",
@@ -1876,18 +1870,6 @@
       2026767,
       "Goodvision AI Holding Ltd",
       "ALIS",
-      "Nasdaq"
-    ],
-    [
-      2026767,
-      "Goodvision AI Holding Ltd",
-      "ALISR",
-      "Nasdaq"
-    ],
-    [
-      2026767,
-      "Goodvision AI Holding Ltd",
-      "ALISU",
       "Nasdaq"
     ],
     [
@@ -2672,7 +2654,7 @@
     ],
     [
       798528,
-      "ODYSSEY MARINE EXPLORATION INC",
+      "American Ocean Minerals Corp",
       "AOMC",
       "Nasdaq"
     ],
@@ -3448,24 +3430,6 @@
       1817358,
       "Academy Sports & Outdoors, Inc.",
       "ASO",
-      "Nasdaq"
-    ],
-    [
-      1890361,
-      "ASPAC III Acquisition Corp.",
-      "ASPC",
-      "Nasdaq"
-    ],
-    [
-      1890361,
-      "ASPAC III Acquisition Corp.",
-      "ASPCR",
-      "Nasdaq"
-    ],
-    [
-      1890361,
-      "ASPAC III Acquisition Corp.",
-      "ASPCU",
       "Nasdaq"
     ],
     [
@@ -4931,18 +4895,6 @@
       "BTC Development Corp.",
       "BDCIW",
       "Nasdaq"
-    ],
-    [
-      1114446,
-      "UBS AG",
-      "BDCX",
-      "NYSE"
-    ],
-    [
-      1114446,
-      "UBS AG",
-      "BDCZ",
-      "NYSE"
     ],
     [
       1332283,
@@ -8236,12 +8188,6 @@
       1726122,
       "Sprott Physical Gold & Silver Trust",
       "CEF",
-      "NYSE"
-    ],
-    [
-      1114446,
-      "UBS AG",
-      "CEFD",
       "NYSE"
     ],
     [
@@ -19393,12 +19339,6 @@
       "NYSE"
     ],
     [
-      719413,
-      "HECLA MINING CO/DE/",
-      "HL-PB",
-      "NYSE"
-    ],
-    [
       1180262,
       "HERBALIFE LTD.",
       "HLF",
@@ -20627,12 +20567,6 @@
       "Infobird Co., Ltd",
       "IFBD",
       "Nasdaq"
-    ],
-    [
-      1114446,
-      "UBS AG",
-      "IFED",
-      "NYSE"
     ],
     [
       51253,
@@ -21931,21 +21865,9 @@
       "Nasdaq"
     ],
     [
-      2112446,
-      "JATT II Acquisition Corp.",
-      "JATT",
-      "Nasdaq"
-    ],
-    [
       1232524,
       "Jazz Pharmaceuticals plc",
       "JAZZ",
-      "Nasdaq"
-    ],
-    [
-      1964314,
-      "JBDI Holdings Ltd",
-      "JBDI",
       "Nasdaq"
     ],
     [
@@ -23411,12 +23333,6 @@
       "LOEWS CORP",
       "L",
       "NYSE"
-    ],
-    [
-      1162194,
-      "TREELINE BIOSCIENCES, INC.",
-      "LAB",
-      "Nasdaq"
     ],
     [
       2079272,
@@ -26071,6 +25987,18 @@
       "NYSE"
     ],
     [
+      1514281,
+      "TPG Mortgage Investment Trust, Inc.",
+      "MITT-PD",
+      "NYSE"
+    ],
+    [
+      1514281,
+      "TPG Mortgage Investment Trust, Inc.",
+      "MITT-PE",
+      "NYSE"
+    ],
+    [
       890393,
       "BLACKROCK MUNIYIELD MICHIGAN QUALITY FUND, INC.",
       "MIY",
@@ -26224,12 +26152,6 @@
       1114446,
       "UBS AG",
       "MLPB",
-      "NYSE"
-    ],
-    [
-      1114446,
-      "UBS AG",
-      "MLPR",
       "NYSE"
     ],
     [
@@ -27299,12 +27221,6 @@
       "MICROVISION, INC.",
       "MVIS",
       "Nasdaq"
-    ],
-    [
-      1114446,
-      "UBS AG",
-      "MVRL",
-      "NYSE"
     ],
     [
       1760689,
@@ -29239,6 +29155,12 @@
       "Nasdaq"
     ],
     [
+      900391,
+      "NATUZZI S P A",
+      "NTZ",
+      "NYSE"
+    ],
+    [
       1691493,
       "Nu Holdings Ltd.",
       "NU",
@@ -30283,22 +30205,10 @@
       "Nasdaq"
     ],
     [
-      798528,
-      "ODYSSEY MARINE EXPLORATION INC",
-      "OMEX",
-      "Nasdaq"
-    ],
-    [
       1584207,
       "OneMain Holdings, Inc.",
       "OMF",
       "NYSE"
-    ],
-    [
-      1944902,
-      "Ohmyswift Ltd",
-      "OMH",
-      "Nasdaq"
     ],
     [
       2012219,
@@ -35413,12 +35323,6 @@
       "Nasdaq"
     ],
     [
-      1380106,
-      "RAPID MICRO BIOSYSTEMS, INC.",
-      "RPID",
-      "Nasdaq"
-    ],
-    [
       110621,
       "RPM INTERNATIONAL INC/DE/",
       "RPM",
@@ -38552,7 +38456,7 @@
     ],
     [
       1400897,
-      "NXG Cushing Midstream Energy Fund",
+      "NXG Cushing Energy Infrastructure Fund",
       "SRV",
       "NYSE"
     ],
@@ -38722,12 +38626,6 @@
       1757898,
       "STERIS plc",
       "STE",
-      "NYSE"
-    ],
-    [
-      1758766,
-      "STEM, INC.",
-      "STEM",
       "NYSE"
     ],
     [
@@ -40103,12 +40001,6 @@
       "TECOGEN INC.",
       "TGEN",
       "NYSE"
-    ],
-    [
-      2024114,
-      "GrowHub Ltd",
-      "TGHL",
-      "Nasdaq"
     ],
     [
       1534675,
@@ -41753,12 +41645,6 @@
       "CN Healthy Food Tech Group Corp.",
       "UCFIW",
       "Nasdaq"
-    ],
-    [
-      1114446,
-      "UBS AG",
-      "UCIB",
-      "NYSE"
     ],
     [
       1775898,
