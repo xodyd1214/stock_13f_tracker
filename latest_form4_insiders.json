@@ -1,8 +1,323 @@
 {
   "schemaVersion": 1,
-  "sourceFilings": 2326,
-  "verifiedFilings": 2326,
+  "sourceFilings": 2338,
+  "verifiedFilings": 2338,
   "transactions": [
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-21",
+      "issuerCik": "0000059478",
+      "ticker": "LLY",
+      "companyName": "ELI LILLY & Co",
+      "securityTitle": "Common Stock",
+      "insiderName": "Fyrwald J Erik",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "A",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 7.5442,
+      "price": 1314.47,
+      "totalValue": 9916.624574,
+      "postShares": 75823.4432,
+      "accessionNumber": "0000059478-26-000129",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000129/0000059478-26-000129-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-21",
+      "issuerCik": "0000059478",
+      "ticker": "LLY",
+      "companyName": "ELI LILLY & Co",
+      "securityTitle": "Common Stock",
+      "insiderName": "LUCIANO JUAN R",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "A",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 12.1088,
+      "price": 1314.47,
+      "totalValue": 15916.654336,
+      "postShares": 17182.8432,
+      "accessionNumber": "0000059478-26-000131",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000131/0000059478-26-000131-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-18",
+      "issuerCik": "0000731766",
+      "ticker": "UNH",
+      "companyName": "UNITEDHEALTH GROUP INC",
+      "securityTitle": "Common Stock",
+      "insiderName": "HEMSLEY STEPHEN J",
+      "officerTitle": "CEO, UHG / 이사",
+      "isOfficer": true,
+      "txTypeCode": "G",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 23000.0,
+      "price": 0.0,
+      "totalValue": 0.0,
+      "postShares": 142760.942,
+      "accessionNumber": "0000731766-26-000304",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000304/0000731766-26-000304-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-21",
+      "issuerCik": "0000059478",
+      "ticker": "LLY",
+      "companyName": "ELI LILLY & Co",
+      "securityTitle": "Common Stock",
+      "insiderName": "Sulzberger Gabrielle",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "A",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 3.7721,
+      "price": 1314.47,
+      "totalValue": 4958.312287,
+      "postShares": 3195.1327,
+      "accessionNumber": "0001262388-26-000025",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/59478/000126238826000025/0001262388-26-000025-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-21",
+      "issuerCik": "0000059478",
+      "ticker": "LLY",
+      "companyName": "ELI LILLY & Co",
+      "securityTitle": "Common Stock",
+      "insiderName": "Alvarez Ralph",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "A",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 9.4461,
+      "price": 1314.47,
+      "totalValue": 12416.615067,
+      "postShares": 56107.4883,
+      "accessionNumber": "0001310215-26-000023",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/59478/000131021526000023/0001310215-26-000023-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-19",
+      "issuerCik": "0000006951",
+      "ticker": "AMAT",
+      "companyName": "APPLIED MATERIALS INC /DE",
+      "securityTitle": "Common Stock",
+      "insiderName": "DICKERSON GARY E",
+      "officerTitle": "President and CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "F",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 126576.0,
+      "price": 328.26,
+      "totalValue": 41549837.76,
+      "postShares": 1691210.0,
+      "accessionNumber": "0001628280-26-080901",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026080901/0001628280-26-080901-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-19",
+      "issuerCik": "0000006951",
+      "ticker": "AMAT",
+      "companyName": "APPLIED MATERIALS INC /DE",
+      "securityTitle": "Common Stock",
+      "insiderName": "Raja Prabu G.",
+      "officerTitle": "President, Semi. Products Grp.",
+      "isOfficer": true,
+      "txTypeCode": "F",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 31357.0,
+      "price": 328.26,
+      "totalValue": 10293248.82,
+      "postShares": 124385.0,
+      "accessionNumber": "0001628280-26-080902",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026080902/0001628280-26-080902-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-19",
+      "issuerCik": "0000006951",
+      "ticker": "AMAT",
+      "companyName": "APPLIED MATERIALS INC /DE",
+      "securityTitle": "Common Stock",
+      "insiderName": "Hill Brice",
+      "officerTitle": "SVP, CFO",
+      "isOfficer": true,
+      "txTypeCode": "F",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 26451.0,
+      "price": 328.26,
+      "totalValue": 8682805.26,
+      "postShares": 147371.0,
+      "accessionNumber": "0001628280-26-080907",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026080907/0001628280-26-080907-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-19",
+      "issuerCik": "0000006951",
+      "ticker": "AMAT",
+      "companyName": "APPLIED MATERIALS INC /DE",
+      "securityTitle": "Common Stock",
+      "insiderName": "Deane Timothy M",
+      "officerTitle": "SVP, Applied Global Services",
+      "isOfficer": true,
+      "txTypeCode": "F",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 17483.0,
+      "price": 328.26,
+      "totalValue": 5738969.58,
+      "postShares": 146021.0,
+      "accessionNumber": "0001628280-26-080913",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026080913/0001628280-26-080913-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-19",
+      "issuerCik": "0000006951",
+      "ticker": "AMAT",
+      "companyName": "APPLIED MATERIALS INC /DE",
+      "securityTitle": "Common Stock",
+      "insiderName": "Little Teri A.",
+      "officerTitle": "SVP, CLO",
+      "isOfficer": true,
+      "txTypeCode": "F",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 15498.0,
+      "price": 328.26,
+      "totalValue": 5087373.48,
+      "postShares": 102649.0,
+      "accessionNumber": "0001628280-26-080914",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026080914/0001628280-26-080914-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-19",
+      "issuerCik": "0000006951",
+      "ticker": "AMAT",
+      "companyName": "APPLIED MATERIALS INC /DE",
+      "securityTitle": "Common Stock",
+      "insiderName": "Nalamasu Omkaram",
+      "officerTitle": "Senior Vice President, CTO",
+      "isOfficer": true,
+      "txTypeCode": "F",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 18986.0,
+      "price": 328.26,
+      "totalValue": 6232344.36,
+      "postShares": 159771.0,
+      "accessionNumber": "0001628280-26-080916",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/6951/000162828026080916/0001628280-26-080916-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-21",
+      "issuerCik": "0000315189",
+      "ticker": "DE",
+      "companyName": "DEERE & CO",
+      "securityTitle": "$1 Par Common Stock",
+      "insiderName": "Reed Cory J",
+      "officerTitle": "Pres, Life Sol Cust Sup & S.M.",
+      "isOfficer": true,
+      "txTypeCode": "M",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 7280.0,
+      "price": 169.7,
+      "totalValue": 1235416.0,
+      "postShares": 31105.0,
+      "accessionNumber": "0001687890-26-000010",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/315189/000168789026000010/0001687890-26-000010-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-21",
+      "issuerCik": "0000315189",
+      "ticker": "DE",
+      "companyName": "DEERE & CO",
+      "securityTitle": "$1 Par Common Stock",
+      "insiderName": "Reed Cory J",
+      "officerTitle": "Pres, Life Sol Cust Sup & S.M.",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 7280.0,
+      "price": 622.03,
+      "totalValue": 4528378.4,
+      "postShares": 23825.0,
+      "accessionNumber": "0001687890-26-000010",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/315189/000168789026000010/0001687890-26-000010-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-21",
+      "issuerCik": "0000315189",
+      "ticker": "DE",
+      "companyName": "DEERE & CO",
+      "securityTitle": "$1 Par Common Stock",
+      "insiderName": "Reed Cory J",
+      "officerTitle": "Pres, Life Sol Cust Sup & S.M.",
+      "isOfficer": true,
+      "txTypeCode": "M",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 11509.0,
+      "price": 254.83,
+      "totalValue": 2932838.47,
+      "postShares": 35334.0,
+      "accessionNumber": "0001687890-26-000010",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/315189/000168789026000010/0001687890-26-000010-index.htm"
+    },
+    {
+      "filingDate": "2026-12-22",
+      "transDate": "2026-12-21",
+      "issuerCik": "0000315189",
+      "ticker": "DE",
+      "companyName": "DEERE & CO",
+      "securityTitle": "$1 Par Common Stock",
+      "insiderName": "Reed Cory J",
+      "officerTitle": "Pres, Life Sol Cust Sup & S.M.",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 11509.0,
+      "price": 622.03,
+      "totalValue": 7158943.27,
+      "postShares": 23825.0,
+      "accessionNumber": "0001687890-26-000010",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/315189/000168789026000010/0001687890-26-000010-index.htm"
+    },
     {
       "filingDate": "2026-12-21",
       "transDate": "2026-12-21",
@@ -146502,7 +146817,7 @@
   ],
   "coverage": {
     "from": "2026-11-03",
-    "through": "2026-12-21",
+    "through": "2026-12-22",
     "trackedIssuers": 104,
     "issuerCiks": [
       "1001250",
@@ -146610,7 +146925,7 @@
       "97476",
       "97745"
     ],
-    "indexedFilings": 1199,
+    "indexedFilings": 1211,
     "indexDates": [
       "2026-11-03",
       "2026-11-04",
@@ -146644,7 +146959,8 @@
       "2026-12-16",
       "2026-12-17",
       "2026-12-18",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-22"
     ]
   },
   "filings": {
@@ -146963,6 +147279,22 @@
     "0000059478-26-000120": {
       "form": "4",
       "filed": "2026-11-17",
+      "ciks": [
+        "59478"
+      ],
+      "rows": 1
+    },
+    "0000059478-26-000129": {
+      "form": "4",
+      "filed": "2026-12-22",
+      "ciks": [
+        "59478"
+      ],
+      "rows": 1
+    },
+    "0000059478-26-000131": {
+      "form": "4",
+      "filed": "2026-12-22",
       "ciks": [
         "59478"
       ],
@@ -147923,6 +148255,14 @@
     "0000731766-26-000302": {
       "form": "4",
       "filed": "2026-12-17",
+      "ciks": [
+        "731766"
+      ],
+      "rows": 1
+    },
+    "0000731766-26-000304": {
+      "form": "4",
+      "filed": "2026-12-22",
       "ciks": [
         "731766"
       ],
@@ -151816,6 +152156,14 @@
       ],
       "rows": 2
     },
+    "0001262388-26-000025": {
+      "form": "4",
+      "filed": "2026-12-22",
+      "ciks": [
+        "59478"
+      ],
+      "rows": 1
+    },
     "0001267621-26-000016": {
       "form": "4",
       "filed": "2026-11-18",
@@ -151959,6 +152307,14 @@
         "59478"
       ],
       "rows": 2
+    },
+    "0001310215-26-000023": {
+      "form": "4",
+      "filed": "2026-12-22",
+      "ciks": [
+        "59478"
+      ],
+      "rows": 1
     },
     "0001316065-26-000014": {
       "form": "4",
@@ -153640,6 +153996,54 @@
       ],
       "rows": 2
     },
+    "0001628280-26-080901": {
+      "form": "4",
+      "filed": "2026-12-22",
+      "ciks": [
+        "6951"
+      ],
+      "rows": 1
+    },
+    "0001628280-26-080902": {
+      "form": "4",
+      "filed": "2026-12-22",
+      "ciks": [
+        "6951"
+      ],
+      "rows": 1
+    },
+    "0001628280-26-080907": {
+      "form": "4",
+      "filed": "2026-12-22",
+      "ciks": [
+        "6951"
+      ],
+      "rows": 1
+    },
+    "0001628280-26-080913": {
+      "form": "4",
+      "filed": "2026-12-22",
+      "ciks": [
+        "6951"
+      ],
+      "rows": 1
+    },
+    "0001628280-26-080914": {
+      "form": "4",
+      "filed": "2026-12-22",
+      "ciks": [
+        "6951"
+      ],
+      "rows": 1
+    },
+    "0001628280-26-080916": {
+      "form": "4",
+      "filed": "2026-12-22",
+      "ciks": [
+        "6951"
+      ],
+      "rows": 1
+    },
     "0001629885-26-000008": {
       "form": "4",
       "filed": "2026-11-16",
@@ -153847,6 +154251,14 @@
         "315189"
       ],
       "rows": 2
+    },
+    "0001687890-26-000010": {
+      "form": "4",
+      "filed": "2026-12-22",
+      "ciks": [
+        "315189"
+      ],
+      "rows": 4
     },
     "0001696737-26-000023": {
       "form": "4",
