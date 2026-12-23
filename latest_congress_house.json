@@ -1,9 +1,390 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-21",
-  "ptrFrom": "2026-09-23",
+  "asOf": "2026-12-22",
+  "ptrFrom": "2026-09-24",
   "annualYear": 2025,
   "filings": [
+    {
+      "id": "20037985",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-21",
+      "name": "Jared Moskowitz",
+      "district": "FL23",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Alphabet Inc. - Class C Capital Stock",
+          "ticker": "GOOG",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-06",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Amazon.com, Inc. - Common Stock",
+          "ticker": "AMZN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$100,001 - $250,000",
+          "traded": "2026-11-06",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Amazon.com, Inc. - Common Stock",
+          "ticker": "AMZN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-06",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "American Express Company Common Stock",
+          "ticker": "AXP",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-06",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Anthropic, PBC - Class A Common Stock",
+          "ticker": "ANT",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-27",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Anthropic, PBC - Class A Common Stock",
+          "ticker": "ANT",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-27",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Anthropic, PBC - Class A Common Stock",
+          "ticker": "ANT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-25",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Applied Materials, Inc. - Common Stock",
+          "ticker": "AMAT",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-06",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Applied Materials, Inc. - Common Stock",
+          "ticker": "AMAT",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Berkshire Hathaway Inc. New Common Stock",
+          "ticker": "BRK.B",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-06",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Broadcom Inc. - Common Stock",
+          "ticker": "AVGO",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$15,001 - $50,000",
+          "traded": "2026-11-06",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Caseys General Stores, Inc. - Common Stock",
+          "ticker": "CASY",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Caseys General Stores, Inc. - Common Stock",
+          "ticker": "CASY",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-25",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Caseys General Stores, Inc. - Common Stock",
+          "ticker": "CASY",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-27",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Cintas Corporation - Common Stock",
+          "ticker": "CTAS",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-25",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Coca-Cola Company",
+          "ticker": "KO",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Coca-Cola Company",
+          "ticker": "KO",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-27",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "HCA Healthcare, Inc. Common Stock",
+          "ticker": "HCA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-06",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Honeywell Aerospace Inc. - Common Stock",
+          "ticker": "HONA",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-06",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Honeywell Aerospace Inc. - Common Stock",
+          "ticker": "HONA",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Honeywell Aerospace Inc. - Common Stock",
+          "ticker": "HONA",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "S (partial)",
+          "status": "New"
+        },
+        {
+          "asset": "Lumen Technologies, Inc. - Common Stock",
+          "ticker": "LUMN",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-06",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "Monster Beverage Corporation - Common Stock",
+          "ticker": "MNST",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-06",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Palo Alto Networks, Inc.",
+          "ticker": "PANW",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-27",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Palo Alto Networks, Inc.",
+          "ticker": "PANW",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-27",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Salesforce, Inc. Common Stock",
+          "ticker": "CRM",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-06",
+          "action": "S",
+          "status": "New"
+        },
+        {
+          "asset": "SEI Investments Company - Common Stock",
+          "ticker": "SEIC",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-27",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "SEI Investments Company - Common Stock",
+          "ticker": "SEIC",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "SEI Investments Company - Common Stock",
+          "ticker": "SEIC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-25",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+          "ticker": "SPCX",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-25",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+          "ticker": "SPCX",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-25",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "Space Exploration Technologies Corp. - Class A Common Stock",
+          "ticker": "SPCX",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-27",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "The Travelers Companies, Inc. Common Stock",
+          "ticker": "TRV",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-27",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "The Travelers Companies, Inc. Common Stock",
+          "ticker": "TRV",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-25",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "The Travelers Companies, Inc. Common Stock",
+          "ticker": "TRV",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "The Travelers Companies, Inc. Common Stock",
+          "ticker": "TRV",
+          "assetType": "ST",
+          "owner": "DC",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-20",
+          "action": "P",
+          "status": "New"
+        },
+        {
+          "asset": "UnitedHealth Group Incorporated Common Stock",
+          "ticker": "UNH",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-11-06",
+          "action": "S",
+          "status": "New"
+        }
+      ]
+    },
     {
       "id": "20038037",
       "kind": "ptr",
@@ -12311,20 +12692,6 @@
       "parsed": true,
       "rows": [],
       "extraction": "nothing_reported"
-    },
-    {
-      "id": "9116342",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-23",
-      "name": "Harold Dallas Rogers",
-      "district": "KY05",
-      "parsed": false,
-      "rows": [],
-      "sourceSha256": "595f56ee7d8b5528b34939d9e7a85ec01981d89432f525289d7320cca4c4ea69",
-      "scanVersion": 2,
-      "extraction": "ambiguous_security",
-      "partial": false
     },
     {
       "id": "10075338",
