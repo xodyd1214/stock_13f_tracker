@@ -5,17 +5,14 @@ Yahoo Finance Batch Real-time Price Fetcher (With Standard Ticker Mapping)
 ==============================================================================
 """
 
-import os
 import sys
-import json
 import time
 import requests
-import math
-import re
 from pathlib import Path
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from data_io import atomic_write_json, load_json
-from market_calendar import quote_clock, close_valid_until
+from market_calendar import EASTERN, close_time, last_close, quote_clock, close_valid_until, trading_day
+from market_data import SOURCE_ERRORS, confirm_close, daily_range, retry_source, valid_price
 from market_symbols import canonical_symbol, quote_eligible, reviewed_symbol, resolve_security_symbol
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -35,53 +32,79 @@ def get_standard_ticker(name, ticker, ticker_map, cusip=None):
 def is_fresh_quote(info, now=None):
     if not isinstance(info, dict):
         return False
-    price = info.get('price')
     observed = info.get('marketTime')
-    valid = lambda value: isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value)
-    if not valid(price) or price <= 0 or not valid(observed) or observed <= 0:
+    if (not valid_price(info.get('price')) or not valid_price(observed) or info.get('stale') is True
+            or info.get('currency') != 'USD'):
         return False
-    return info.get('stale') is not True and info.get('currency') == 'USD' and quote_clock(observed, time.time() if now is None else now)
+    now = time.time() if now is None else now
+    if 'dailyClose' in info:
+        stamp = datetime.fromtimestamp(now, EASTERN)
+        day = last_close(stamp)
+        if info.get('closeDate') != day.isoformat():
+            return False
+        try:
+            confirm_close(day, info['dailyClose'], info['price'], observed, stamp)
+        except ValueError:
+            return False
+        return info.get('validUntil') == close_valid_until(close_time(day).timestamp())
+    return quote_clock(observed, now)
 
-def fetch_yahoo_price(ticker):
+
+def fetch_yahoo_price(ticker, *, dated=False):
     ticker = canonical_symbol(ticker)
     if not quote_eligible(ticker):
         return None
-    try:
-        clean_ticker = ticker.replace(".", "-")
-        url = f"https://query1.finance.yahoo.com/v8/finance/chart/{clean_ticker}?interval=1d&range=1d"
-        headers = {
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-        }
-        res = requests.get(url, headers=headers, timeout=5)
-        if res.status_code == 200:
-            data = res.json()
-            result = data.get("chart", {}).get("result", [])
-            if result:
-                meta = result[0].get("meta", {})
-                cur_price = meta.get("regularMarketPrice")
-                prev_close = meta.get("chartPreviousClose") or meta.get("previousClose")
-                if isinstance(cur_price, (int, float)) and not isinstance(cur_price, bool) and math.isfinite(cur_price) and cur_price > 0:
-                    change_pct = None
-                    if isinstance(prev_close, (int, float)) and not isinstance(prev_close, bool) and math.isfinite(prev_close) and prev_close > 0:
-                        change_pct = round(((cur_price - prev_close) / prev_close) * 100, 2)
-                    market_time = meta.get("regularMarketTime")
-                    if not isinstance(market_time, (int, float)) or isinstance(market_time, bool) or not math.isfinite(market_time) or market_time <= 0:
-                        market_time = None
-                    stale = not quote_clock(market_time, time.time())
-                    return {
-                        "price": round(cur_price, 2),
-                        "changePct": change_pct,
-                        "currency": meta.get("currency"),
-                        "marketTime": market_time,
-                        "stale": stale,
-                        "validUntil": close_valid_until(market_time),
-                        "fetchedAt": datetime.now(timezone.utc).isoformat(),
-                        "source": "Yahoo Finance"
-                    }
-        print(f"Quote unavailable for {ticker}: HTTP {res.status_code}; no valid observed price", file=sys.stderr)
-    except Exception as e:
-        print(f"Quote unavailable for {ticker}: {type(e).__name__}: {e}", file=sys.stderr)
-    return None
+    symbol = ticker.replace('.', '-')
+    url = f'https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?interval=1d'
+    if dated:
+        day = last_close(datetime.fromtimestamp(time.time(), EASTERN))
+        params = daily_range(day, 7)
+        url += f"&period1={params['period1']}&period2={params['period2']}"
+    else:
+        url += '&range=1d'
+    res = requests.get(url, headers={'User-Agent': 'Mozilla/5.0'}, timeout=8)
+    if res.status_code != 200:
+        print(f'Quote unavailable for {ticker}: HTTP {res.status_code}', file=sys.stderr)
+        if res.status_code != 404:
+            res.raise_for_status()
+        return None
+    result, = res.json()['chart']['result']
+    meta = result['meta']
+    price = meta.get('regularMarketPrice')
+    if not valid_price(price):
+        return None
+    observed = meta.get('regularMarketTime')
+    now = datetime.fromtimestamp(time.time(), EASTERN)
+    previous = None if dated else meta.get('chartPreviousClose') or meta.get('previousClose')
+    info = {'price': round(price, 2), 'currency': meta.get('currency'), 'marketTime': observed,
+            'stale': not quote_clock(observed, now.timestamp()), 'validUntil': None,
+            'fetchedAt': now.astimezone(timezone.utc).isoformat(), 'source': 'Yahoo Finance'}
+    if valid_price(observed):
+        if (meta.get('symbol') != symbol or meta.get('currency') != 'USD'
+                or meta.get('exchangeTimezoneName') != 'America/New_York'):
+            raise ValueError('Unexpected quote identity, currency or exchange timezone')
+        trade = datetime.fromtimestamp(observed, EASTERN)
+        # Intraday observations keep their original short lifetime.
+        if trade.date() <= last_close(now):
+            times = result['timestamp']
+            closes = result['indicators']['quote'][0]['close']
+            if not times or len(times) != len(closes) or not valid_price(times[-1]):
+                raise ValueError('Missing daily price bar')
+            day = datetime.fromtimestamp(times[-1], EASTERN).date()
+            confirm_close(day, closes[-1], price, observed, now)
+            info.update(stale=False, dailyClose=closes[-1], closeDate=day.isoformat(),
+                        validUntil=close_valid_until(close_time(day).timestamp()))
+            if dated:
+                # chartPreviousClose refers to the beginning of the requested window.
+                prior = last_close(close_time(day) - timedelta(seconds=1))
+                previous = (closes[-2] if len(times) >= 2 and valid_price(times[-2])
+                            and datetime.fromtimestamp(times[-2], EASTERN).date() == prior else None)
+        elif (trade.date() != now.date() or not trading_day(trade.date())
+              or (trade.hour, trade.minute) < (9, 30) or trade >= close_time(trade.date())):
+            raise ValueError('Quote outside regular trading hours')
+    info['changePct'] = round((price - previous) / previous * 100, 2) if valid_price(previous) else None
+    return info
+
 
 def quote_targets():
     ticker_map = load_json(BASE_DIR / "ticker_map.json", {})
@@ -108,36 +131,43 @@ def main():
     if not isinstance(prices, dict):
         raise ValueError("Existing price cache must be an object")
     updated = 0
+    added_history = False
     failed = []
     for ticker in sorted(target_tickers):
-        info = fetch_yahoo_price(ticker)
-        previous = prices.get(ticker, {})
+        previous = prices.get(ticker)
         previous_time = previous.get('marketTime') if isinstance(previous, dict) else None
-        if info and isinstance(previous_time, (int, float)) and not isinstance(previous_time, bool) and math.isfinite(previous_time) and 0 < previous_time <= time.time() + 300:
+        historical = None
+
+        def read(attempt):
+            nonlocal historical
+            info = fetch_yahoo_price(ticker, dated=True) if attempt else fetch_yahoo_price(ticker)
+            if not info:
+                raise ValueError('No quote returned')
             observed = info.get('marketTime')
-            if (not isinstance(observed, (int, float)) or isinstance(observed, bool) or not math.isfinite(observed)
-                    or observed < previous_time or observed > time.time() + 300
-                    or (observed == previous_time and (info.get('price') != previous.get('price') or info.get('currency') != previous.get('currency')))):
-                print(f"Quote rejected for {ticker}: observed marketTime={observed!r}, preserved marketTime={previous_time!r}", file=sys.stderr)
-                info = None
-        if info:
-            price = info.get('price')
-            if not isinstance(price, (int, float)) or isinstance(price, bool) or not math.isfinite(price) or price <= 0:
-                info = None
-        if info:
-            observed = info.get('marketTime')
-            if isinstance(observed, (int, float)) and not isinstance(observed, bool) and (not math.isfinite(observed) or observed <= 0 or observed > time.time() + 300):
-                info = None
-        if info:
-            prices[ticker] = info
+            now = time.time()
+            if valid_price(previous_time) and previous_time <= now + 300:
+                if (not valid_price(observed) or observed < previous_time
+                        or (observed == previous_time and (info.get('price') != previous.get('price')
+                                                          or info.get('currency') != previous.get('currency')))):
+                    raise ValueError(f'Regressing or conflicting quote: {observed} vs {previous_time}')
+            if not is_fresh_quote(info, now):
+                if (previous is None and info.get('stale') is True and valid_price(info.get('price'))
+                        and valid_price(observed) and observed <= now and info.get('currency') == 'USD'):
+                    historical = info
+                raise ValueError('Historical or unverified quote')
+            return info
+
+        try:
+            prices[ticker] = retry_source(ticker, read)
             updated += 1
-            if not is_fresh_quote(info):
-                failed.append(ticker)
-                print(f"Quote is historical or unverified for {ticker}; not a successful current-price refresh", file=sys.stderr)
-        else:
+        except SOURCE_ERRORS as exc:
+            print(f'{ticker}: quote unavailable: {exc}', file=sys.stderr)
             failed.append(ticker)
+            if historical:
+                prices[ticker] = historical
+                added_history = True
         time.sleep(.15)
-    if updated:
+    if updated or added_history:
         atomic_write_json(path, prices)
     print(f"Updated {updated}/{len(target_tickers)} prices; failed quotes retain original timestamps.")
     if failed:

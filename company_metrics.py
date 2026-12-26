@@ -6,17 +6,17 @@ from pathlib import Path
 import re
 import sys
 import time
-from zoneinfo import ZoneInfo
 
 import requests
 
 from data_io import atomic_write_json, load_json
+from market_calendar import EASTERN, close_time, last_close, trading_day
+from market_data import RETRY_DELAYS, SOURCE_ERRORS, confirm_close, daily_range, retry_source, same_price
 from market_symbols import quote_eligible
 
 BASE = Path(__file__).resolve().parent
 OUTPUT = 'latest_company_metrics.json'
 REQUESTS_URL = 'https://firestore.googleapis.com/v1/projects/alpha13f-e9be4/databases/(default)/documents:runQuery'
-EASTERN = ZoneInfo('America/New_York')
 COMPANIES = {
     'AAPL': '0000320193', 'AMZN': '0001018724', 'AVGO': '0001730168', 'GOOGL': '0001652044',
     'JPM': '0000019617', 'META': '0001326801', 'MSFT': '0000789019', 'NVDA': '0001045810',
@@ -61,7 +61,7 @@ def rsi14(closes):
     return 50.0 if gain + loss == 0 else round(100 * gain / (gain + loss), 2)
 
 
-def quote_metrics(payload, symbol, now):
+def quote_metrics(payload, symbol, now, *, verify=False, prior_close=None):
     result, = payload['chart']['result']
     meta = result['meta']
     if (meta.get('symbol'), meta.get('instrumentType'), meta.get('currency'), meta.get('exchangeTimezoneName')) != (
@@ -76,20 +76,28 @@ def quote_metrics(payload, symbol, now):
     if not timestamps or not all(finite(ts) for ts in timestamps) or any(a >= b for a, b in zip(timestamps, timestamps[1:])):
         raise ValueError('Unordered daily price series')
     today = now.astimezone(EASTERN).date()
-    regular_end = meta.get('currentTradingPeriod', {}).get('regular', {}).get('end')
+    end = close_time(today).timestamp()
     last_trade = meta.get('regularMarketTime')
-    today_complete = finite(regular_end) and eastern_date(regular_end) == today and (
-        finite(last_trade) and eastern_date(last_trade) == today and
-        regular_end - 60 <= last_trade <= now.timestamp() + 60 and regular_end <= now.timestamp()
-    )
+    today_complete = (trading_day(today) and end <= now.timestamp() and finite(last_trade)
+                      and end - 60 <= last_trade <= now.timestamp())
     dates = [eastern_date(ts) for ts in timestamps]
     if len(set(dates)) != len(dates):
         raise ValueError('Duplicate daily observation')
     rows = [(day, close, adj) for day, close, adj in zip(dates, closes, adjusted)
-            if day.weekday() < 5 and (day < today or (day == today and today_complete))]
+            if trading_day(day) and (day < today or (day == today and today_complete))]
     if not rows or not finite(rows[-1][1]) or rows[-1][1] <= 0:
         raise ValueError('No verified completed session close')
     day, close, _ = rows[-1]
+    if verify:
+        if day != last_close(now):
+            raise ValueError(f'Expected close for {last_close(now)}, got {day}')
+        # During regular trading the last print belongs to the unfinished bar.
+        # Only compare a completed bar to a print from that same session.
+        if eastern_date(last_trade) == day:
+            confirm_close(day, close, meta.get('regularMarketPrice'), last_trade, now)
+        elif not (trading_day(today) and eastern_date(last_trade) == today
+                  and last_trade <= now.timestamp() < end and same_price(prior_close, close)):
+            raise ValueError(f'No matching trade for {day}')
     series = []
     for _, _, adj in reversed(rows):
         if not finite(adj) or adj <= 0:
@@ -245,12 +253,50 @@ def requested_companies(session):
     return requested
 
 
+def read_market(session, symbol, now, previous, quote, attempt):
+    ticker = symbol.replace('.', '-')
+    expected = last_close(now)
+    params = daily_range(expected, 731) if attempt else {'range': '2y'}
+    payload = fetch_json(session, CHART + ticker, {'User-Agent': 'Mozilla/5.0'},
+                         dict(params, interval='1d', events='splits'))
+    cached = quote and quote.get('closeDate') == expected.isoformat() and not quote.get('stale')
+    prior_close = quote['price'] if cached else None
+    if prior_close is None and previous and previous['closeDate'] == expected.isoformat():
+        prior_close = previous['close']
+    market = quote_metrics(payload, ticker, now, verify=True, prior_close=prior_close)
+    day, close, rsi, _ = market
+    if previous and day < iso_date(previous['closeDate']):
+        raise ValueError('Daily close regressed')
+    if rsi is None and (attempt < len(RETRY_DELAYS) or (previous and previous['rsi14'] is not None)):
+        raise ValueError('Incomplete adjusted price history for RSI')
+    # Some metrics symbols are outside the current batch of quote targets.
+    # Never compare their new daily bar to an older or intraday cached price.
+    if cached and not same_price(quote['price'], close):
+        raise ValueError(f'Cached quote conflicts with daily close for {day}')
+    return market
+
+
+def read_earnings(session, cik, day, previous):
+    source = f'{CONCEPT}CIK{cik}/us-gaap/EarningsPerShareDiluted.json'
+    try:
+        payload = fetch_json(session, source, {'User-Agent': SEC_AGENT})
+    except requests.HTTPError as error:
+        if error.response is None or error.response.status_code != 404:
+            raise
+        payload = None
+    facts = eps_facts(payload, cik, day) if payload else {}
+    earnings = trailing_eps(facts)
+    if previous and previous['earnings'] and (not earnings or earnings['end'] < previous['earnings']['end']):
+        raise ValueError('EPS period regressed')
+    return earnings
+
+
 def collect(previous, now, session, prices):
     symbols = dict(previous['symbols'])
     failed = []
     try:
-        requested = requested_companies(session)
-    except (ValueError, OSError, KeyError, TypeError, requests.RequestException) as error:
+        requested = retry_source('Company metric requests', lambda _: requested_companies(session))
+    except SOURCE_ERRORS as error:
         requested = set()
         failed.append('requests')
         print(f'Company metric requests: {error}', file=sys.stderr)
@@ -258,40 +304,23 @@ def collect(previous, now, session, prices):
         if symbol not in prices or not quote_eligible(symbol):
             continue
         cik = ELIGIBLE_COMPANIES[symbol]
-        symbols.setdefault(symbol, None)
-        old = symbols.get(symbol)
-        quote_symbol = symbol.replace('.', '-')
+        old = symbols.setdefault(symbol, None)
         try:
-            market = quote_metrics(fetch_json(
-                session, CHART + quote_symbol, {'User-Agent': 'Mozilla/5.0'},
-                {'interval': '1d', 'range': '2y', 'events': 'splits'}
-            ), quote_symbol, now)
-            day = market[0]
-            if old and day < iso_date(old['closeDate']):
-                raise ValueError('Daily close regressed')
-        except (ValueError, OSError, KeyError, TypeError, IndexError, requests.RequestException) as error:
+            market = retry_source(f'{symbol}: daily close', lambda attempt:
+                                  read_market(session, symbol, now, old, prices[symbol], attempt))
+        except SOURCE_ERRORS as error:
             failed.append(symbol)
             print(f'{symbol}: daily close: {error}', file=sys.stderr)
             continue
-        status = 'success'
         try:
-            source = f'{CONCEPT}CIK{cik}/us-gaap/EarningsPerShareDiluted.json'
-            try:
-                payload = fetch_json(session, source, {'User-Agent': SEC_AGENT})
-            except requests.HTTPError as error:
-                if error.response is None or error.response.status_code != 404:
-                    raise
-                payload = None
-            facts = eps_facts(payload, cik, day) if payload else {}
-            earnings = trailing_eps(facts)
-            if old and old['earnings'] and (not earnings or earnings['end'] < old['earnings']['end']):
-                raise ValueError('EPS period regressed')
-        except (ValueError, OSError, KeyError, TypeError, IndexError, requests.RequestException) as error:
-            earnings = old['earnings'] if old else None
-            status = 'preserved' if earnings else 'error'
+            earnings = retry_source(f'{symbol}: EPS', lambda _: read_earnings(session, cik, market[0], old))
+        except SOURCE_ERRORS as error:
             failed.append(symbol)
             print(f'{symbol}: EPS: {error}', file=sys.stderr)
-        symbols[symbol] = assemble(cik, market, earnings, status)
+            if old is None:
+                symbols[symbol] = assemble(cik, market, None, 'error')
+            continue
+        symbols[symbol] = assemble(cik, market, earnings, 'success')
         time.sleep(.16)
     return validate_snapshot({'schemaVersion': 1, 'symbols': symbols}), failed
 

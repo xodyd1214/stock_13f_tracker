@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T13:36:30Z",
+  "checkedAt": "2026-12-26T15:41:16Z",
   "datasets": {
     "form13f": {
       "asOf": "2026-09-30",
@@ -76,7 +76,7 @@
       "issue": "",
       "status": "ok",
       "name": "미국 주식 시세",
-      "lastSuccessAt": "2026-12-26T00:48:31Z"
+      "lastSuccessAt": "2026-12-26T15:41:16Z"
     },
     "company": {
       "asOf": "2026-12-24",
@@ -84,7 +84,7 @@
       "issue": "",
       "status": "ok",
       "name": "관심 기업 · PER / RSI",
-      "lastSuccessAt": "2026-12-26T00:48:31Z"
+      "lastSuccessAt": "2026-12-26T15:41:16Z"
     },
     "macro": {
       "asOf": "2026-12-26",

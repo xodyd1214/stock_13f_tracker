@@ -60,7 +60,7 @@ class ReviewRegressionTests(unittest.TestCase):
             old = {'price': 10, 'marketTime': 100}
             cache.write_text(json.dumps({'MSFT': old}))
             fresh = {'price': 200, 'marketTime': 200, 'currency': 'USD'}
-            with patch.object(p, 'fetch_yahoo_price', side_effect=lambda ticker: fresh if ticker == 'AAPL' else None):
+            with patch.object(p, 'fetch_yahoo_price', side_effect=lambda ticker, **kw: fresh if ticker == 'AAPL' else None):
                 self.assertFalse(p.main())
             self.assertEqual(json.loads(cache.read_text()), {'MSFT': old, 'AAPL': fresh})
 
