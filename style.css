@@ -2015,6 +2015,10 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+.watch-per-loss { color: var(--negative-red); font-weight: 600; }
+.watch-per-etf { color: var(--announcement-blue); font-weight: 600; }
+.watch-per-unknown { color: var(--text-subdued); font-size: .9em; }
+
 .watch-company-meta {
   display: inline-block;
   margin-inline-start: 5px;

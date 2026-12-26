@@ -101,18 +101,34 @@ class RecoveryTests(unittest.TestCase):
     def test_retry_stale_or_missing_bar_and_retry_eps_independently(self, sleep):
         eps = {'cik': 320193, 'taxonomy': 'us-gaap', 'tag': 'EarningsPerShareDiluted',
                'units': {'USD/shares': [{'form': '10-K', 'start': '2025-10-01', 'end': '2026-09-30',
-                                         'filed': '2026-11-01', 'val': 3, 'accn': 'example'}]}}
+                                         'filed': '2026-11-01', 'val': 3, 'accn': '0000320193-26-000001'}]}}
+        filings = {'cik': '0000320193', 'filings': {'recent': {
+            'reportDate': ['2026-09-30'], 'filingDate': ['2026-11-01'], 'form': ['10-K'],
+            'accessionNumber': ['0000320193-26-000001']}}}
         row, failed, fetch = self.collect([chart('AAPL', close=None), chart('AAPL', DAY - timedelta(days=1)),
-                                           chart('AAPL'), requests.Timeout(), eps])
+                                           chart('AAPL'), requests.Timeout(), eps, filings])
         self.assertEqual(failed, [])
-        self.assertEqual(fetch.call_count, 5)
+        self.assertEqual(fetch.call_count, 6)
         params = fetch.call_args_list[1].args[3]
         self.assertNotIn('range', params)
         self.assertEqual(params['period2'], daily_range(DAY, 731)['period2'])
         self.assertEqual(params['events'], 'splits')
         self.assertEqual((row['closeDate'], row['perTtm'], row['rsi14']), ('2026-12-23', 2.91, 0))
 
-    def test_metrics_preserve_last_good_row_on_conflict_incomplete_history_or_eps_failure(self, sleep):
+        filings['filings']['recent']['accessionNumber'][0] = '0000320193-26-000002'
+        revised, failed, _ = self.collect([chart('AAPL'), eps, filings])
+        self.assertFalse(failed)
+        self.assertEqual((revised['perTtm'], revised['perReason'], revised['rsi14']), (None, 'unverified', 0))
+
+    def test_eps_outage_keeps_current_rsi_but_never_publishes_old_per(self, sleep):
+        old = metrics.assemble('0000320193', (DAY - timedelta(days=1), 8.76, 44, []),
+                               {'eps': 3, 'start': '2025-10-01', 'end': '2026-09-30'}, 'success')
+        row, failed, _ = self.collect([chart('AAPL')] + [requests.Timeout()] * 4, old)
+        self.assertEqual(failed, ['AAPL'])
+        self.assertEqual((row['closeDate'], row['rsi14'], row['perTtm'], row['epsStatus']),
+                         (DAY.isoformat(), 0, None, 'error'))
+
+    def test_metrics_preserve_last_good_quote_on_conflict_or_incomplete_history(self, sleep):
         old = metrics.assemble('0000320193', (DAY - timedelta(days=1), 8.76, 44, []), None, 'success')
         partial = chart('AAPL')
         partial['chart']['result'][0]['indicators']['adjclose'][0]['adjclose'][-2] = None
@@ -120,9 +136,33 @@ class RecoveryTests(unittest.TestCase):
             ([chart('AAPL', price=9)] * 4, {}),
             ([chart('AAPL')] * 4, {'closeDate': DAY.isoformat(), 'price': 9}),
             ([partial] * 4, {}),
-            ([chart('AAPL')] + [requests.Timeout()] * 4, {}),
         ]:
             row, failed, fetch = self.collect(replies, old, quote)
             self.assertEqual(fetch.call_count, len(replies))
             self.assertEqual(failed, ['AAPL'])
             self.assertEqual(row, old)
+
+    def test_automatic_scope_covers_quotes_and_extra_symbols_and_skips_etf_eps(self, sleep):
+        self.assertEqual(set(metrics.COMPANIES), prices.quote_targets()[0] | {'AVGO', 'WMT'})
+        self.assertEqual(len(metrics.COMPANIES), 60)
+        self.assertEqual(len(metrics.ETFS), 21)
+        fund = chart('XLK')
+        fund['chart']['result'][0]['meta']['instrumentType'] = 'ETF'
+        with patch.object(metrics, 'requested_companies', return_value=set()), \
+             patch.object(metrics, 'fetch_json', return_value=fund) as fetch:
+            data, failures = metrics.collect({'symbols': {}}, NOW, Mock(), {'XLK': {}})
+        fetch.assert_called_once()
+        self.assertFalse(failures)
+        row = data['symbols']['XLK']
+        self.assertEqual((row['rsi14'], row['perTtm'], row['perReason']), (0, None, 'etf'))
+
+    def test_latest_amendment_wins_and_old_period_is_not_current(self, sleep):
+        payload = {'cik': 320193, 'filings': {'recent': {
+            'reportDate': ['2026-09-30', '2026-09-30', '2025-09-30'],
+            'filingDate': ['2026-10-23', '2026-11-01', '2026-11-03'],
+            'accessionNumber': ['0000320193-26-00000' + str(i) for i in (1, 2, 3)],
+            'form': ['10-K', '10-K/A', '10-K/A']}}}
+        report = metrics.latest_report(payload, '0000320193', DAY)
+        self.assertEqual(report['form'], '10-K/A')
+        self.assertFalse(metrics.matches_report({'end':'2026-06-30','filed':'2026-08-01'}, report, DAY))
+        self.assertFalse(metrics.matches_report(report, report, date(2027, 6, 1)))

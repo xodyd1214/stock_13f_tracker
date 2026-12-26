@@ -1,0 +1,107 @@
+{
+  "BAI": {
+    "cik": "0001761055",
+    "name": "iShares A.I. Innovation and Tech Active ETF",
+    "exchange": "NYSE Arca"
+  },
+  "EEM": {
+    "cik": "0000930667",
+    "name": "iShares MSCI Emerging Markets ETF",
+    "exchange": "NYSE Arca"
+  },
+  "EWY": {
+    "cik": "0000930667",
+    "name": "iShares MSCI South Korea ETF",
+    "exchange": "NYSE Arca"
+  },
+  "GBIL": {
+    "cik": "0001479026",
+    "name": "Goldman Sachs Access Treasury 0-1 Year ETF",
+    "exchange": "NYSE Arca"
+  },
+  "GLD": {
+    "cik": "0001222333",
+    "name": "SPDR Gold Shares",
+    "exchange": "NYSE Arca"
+  },
+  "IVV": {
+    "cik": "0001100663",
+    "name": "iShares Core S&P 500 ETF",
+    "exchange": "NYSE Arca"
+  },
+  "IWM": {
+    "cik": "0001100663",
+    "name": "iShares Russell 2000 ETF",
+    "exchange": "NYSE Arca"
+  },
+  "QQQ": {
+    "cik": "0001067839",
+    "name": "Invesco QQQ Trust",
+    "exchange": "Nasdaq"
+  },
+  "SPY": {
+    "cik": "0000884394",
+    "name": "State Street SPDR S&P 500 ETF Trust",
+    "exchange": "NYSE Arca"
+  },
+  "VOO": {
+    "cik": "0000036405",
+    "name": "Vanguard S&P 500 ETF",
+    "exchange": "NYSE Arca"
+  },
+  "XLB": {
+    "cik": "0001064641",
+    "name": "State Street Materials Select Sector SPDR ETF",
+    "exchange": "NYSE Arca"
+  },
+  "XLC": {
+    "cik": "0001064641",
+    "name": "State Street Communication Services Select Sector SPDR ETF",
+    "exchange": "NYSE Arca"
+  },
+  "XLE": {
+    "cik": "0001064641",
+    "name": "State Street Energy Select Sector SPDR ETF",
+    "exchange": "NYSE Arca"
+  },
+  "XLF": {
+    "cik": "0001064641",
+    "name": "State Street Financial Select Sector SPDR ETF",
+    "exchange": "NYSE Arca"
+  },
+  "XLI": {
+    "cik": "0001064641",
+    "name": "State Street Industrial Select Sector SPDR ETF",
+    "exchange": "NYSE Arca"
+  },
+  "XLK": {
+    "cik": "0001064641",
+    "name": "State Street Technology Select Sector SPDR ETF",
+    "exchange": "NYSE Arca"
+  },
+  "XLP": {
+    "cik": "0001064641",
+    "name": "State Street Consumer Staples Select Sector SPDR ETF",
+    "exchange": "NYSE Arca"
+  },
+  "XLRE": {
+    "cik": "0001064641",
+    "name": "State Street Real Estate Select Sector SPDR ETF",
+    "exchange": "NYSE Arca"
+  },
+  "XLU": {
+    "cik": "0001064641",
+    "name": "State Street Utilities Select Sector SPDR ETF",
+    "exchange": "NYSE Arca"
+  },
+  "XLV": {
+    "cik": "0001064641",
+    "name": "State Street Health Care Select Sector SPDR ETF",
+    "exchange": "NYSE Arca"
+  },
+  "XLY": {
+    "cik": "0001064641",
+    "name": "State Street Consumer Discretionary Select Sector SPDR ETF",
+    "exchange": "NYSE Arca"
+  }
+}

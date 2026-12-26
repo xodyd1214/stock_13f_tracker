@@ -1,5 +1,6 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
+  "checkedAt": 1798300339,
   "symbols": {
     "AAPL": {
       "cik": "0000320193",
@@ -15,7 +16,35 @@
         "filed": "2026-11-03",
         "method": "annual"
       },
-      "epsStatus": "success"
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-26",
+        "filed": "2026-11-03",
+        "accession": "0000320193-26-000026",
+        "form": "10-K"
+      }
+    },
+    "AMD": {
+      "cik": "0000002488",
+      "closeDate": "2026-12-24",
+      "close": 481.1,
+      "rsi14": 51.97,
+      "perTtm": 104.36,
+      "perReason": null,
+      "earnings": {
+        "eps": 4.61,
+        "start": "2025-09-28",
+        "end": "2026-09-26",
+        "filed": "2026-11-04",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-26",
+        "filed": "2026-11-04",
+        "accession": "0000002488-26-000191",
+        "form": "10-Q"
+      }
     },
     "AMZN": {
       "cik": "0001018724",
@@ -31,7 +60,13 @@
         "filed": "2026-10-30",
         "method": "annual_ytd"
       },
-      "epsStatus": "success"
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-10-30",
+        "accession": "0001018724-26-000040",
+        "form": "10-Q"
+      }
     },
     "AVGO": {
       "cik": "0001730168",
@@ -47,7 +82,279 @@
         "filed": "2026-12-16",
         "method": "annual"
       },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-11-01",
+        "filed": "2026-12-16",
+        "accession": "0001730168-26-000094",
+        "form": "10-K"
+      }
+    },
+    "AXP": {
+      "cik": "0000004962",
+      "closeDate": "2026-12-24",
+      "close": 306.66,
+      "rsi14": 50.55,
+      "perTtm": 17.28,
+      "perReason": null,
+      "earnings": {
+        "eps": 17.75,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-10-23",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-10-23",
+        "accession": "0000004962-26-000409",
+        "form": "10-Q"
+      }
+    },
+    "BAC": {
+      "cik": "0000070858",
+      "closeDate": "2026-12-24",
+      "close": 47.45,
+      "rsi14": 51.88,
+      "perTtm": 11.3,
+      "perReason": null,
+      "earnings": {
+        "eps": 4.2,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-10-30",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-10-30",
+        "accession": "0000070858-26-000548",
+        "form": "10-Q"
+      }
+    },
+    "BAI": {
+      "cik": "0001761055",
+      "closeDate": "2026-12-24",
+      "close": 37.91,
+      "rsi14": 54.83,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
       "epsStatus": "success"
+    },
+    "BGIN": {
+      "cik": "0001945565",
+      "closeDate": "2026-12-24",
+      "close": 6.64,
+      "rsi14": 62.0,
+      "perTtm": null,
+      "perReason": "eps_unavailable",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "BLK": {
+      "cik": "0002012383",
+      "closeDate": "2026-12-24",
+      "close": 1142.03,
+      "rsi14": 55.11,
+      "perTtm": 26.0,
+      "perReason": null,
+      "earnings": {
+        "eps": 43.92,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-11-04",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-11-04",
+        "accession": "0001193125-26-447043",
+        "form": "10-Q"
+      }
+    },
+    "BRK.A": {
+      "cik": "0001067983",
+      "closeDate": "2026-12-24",
+      "close": 882000.0,
+      "rsi14": 63.46,
+      "perTtm": null,
+      "perReason": "eps_unavailable",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "BRK.B": {
+      "cik": "0001067983",
+      "closeDate": "2026-12-24",
+      "close": 587.84,
+      "rsi14": 64.18,
+      "perTtm": null,
+      "perReason": "eps_unavailable",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "CAC": {
+      "cik": "0000750686",
+      "closeDate": "2026-12-24",
+      "close": 53.88,
+      "rsi14": 40.85,
+      "perTtm": 10.15,
+      "perReason": null,
+      "earnings": {
+        "eps": 5.31,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-11-05",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-11-05",
+        "accession": "0000750686-26-000076",
+        "form": "10-Q"
+      }
+    },
+    "CMG": {
+      "cik": "0001058090",
+      "closeDate": "2026-12-24",
+      "close": 37.17,
+      "rsi14": 52.39,
+      "perTtm": 34.74,
+      "perReason": null,
+      "earnings": {
+        "eps": 1.07,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-10-29",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-10-29",
+        "accession": "0001058090-26-000104",
+        "form": "10-Q"
+      }
+    },
+    "CPT": {
+      "cik": "0000906345",
+      "closeDate": "2026-12-24",
+      "close": 101.76,
+      "rsi14": 67.18,
+      "perTtm": 9.51,
+      "perReason": null,
+      "earnings": {
+        "eps": 10.7,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-11-06",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-11-06",
+        "accession": "0001628280-26-071470",
+        "form": "10-Q"
+      }
+    },
+    "CVX": {
+      "cik": "0000093410",
+      "closeDate": "2026-12-24",
+      "close": 209.73,
+      "rsi14": 53.77,
+      "perTtm": 15.4,
+      "perReason": null,
+      "earnings": {
+        "eps": 13.62,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-11-05",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-11-05",
+        "accession": "0000093410-26-000200",
+        "form": "10-Q"
+      }
+    },
+    "DOX": {
+      "cik": "0001062579",
+      "closeDate": "2026-12-24",
+      "close": 47.25,
+      "rsi14": 58.74,
+      "perTtm": null,
+      "perReason": "eps_unavailable",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "EEM": {
+      "cik": "0000930667",
+      "closeDate": "2026-12-24",
+      "close": 57.11,
+      "rsi14": 47.89,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "EWY": {
+      "cik": "0000930667",
+      "closeDate": "2026-12-24",
+      "close": 126.69,
+      "rsi14": 49.56,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "GBIL": {
+      "cik": "0001479026",
+      "closeDate": "2026-12-24",
+      "close": 100.12,
+      "rsi14": 94.08,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "GLD": {
+      "cik": "0001222333",
+      "closeDate": "2026-12-24",
+      "close": 332.44,
+      "rsi14": 42.54,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "GOOG": {
+      "cik": "0001652044",
+      "closeDate": "2026-12-24",
+      "close": 289.2,
+      "rsi14": 56.09,
+      "perTtm": 15.1,
+      "perReason": null,
+      "earnings": {
+        "eps": 19.15,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-10-29",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-10-29",
+        "accession": "0001652044-26-000084",
+        "form": "10-Q"
+      }
     },
     "GOOGL": {
       "cik": "0001652044",
@@ -63,6 +370,80 @@
         "filed": "2026-10-29",
         "method": "annual_ytd"
       },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-10-29",
+        "accession": "0001652044-26-000084",
+        "form": "10-Q"
+      }
+    },
+    "HLT": {
+      "cik": "0001585689",
+      "closeDate": "2026-12-24",
+      "close": 357.28,
+      "rsi14": 47.14,
+      "perTtm": 48.22,
+      "perReason": null,
+      "earnings": {
+        "eps": 7.41,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-10-27",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-10-27",
+        "accession": "0001585689-26-000054",
+        "form": "10-Q"
+      }
+    },
+    "HRB": {
+      "cik": "0000012659",
+      "closeDate": "2026-12-24",
+      "close": 48.21,
+      "rsi14": 50.62,
+      "perTtm": null,
+      "perReason": "unverified",
+      "earnings": null,
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-11-09",
+        "accession": "0000012659-26-000036",
+        "form": "10-Q"
+      }
+    },
+    "IVV": {
+      "cik": "0001100663",
+      "closeDate": "2026-12-24",
+      "close": 742.88,
+      "rsi14": 57.48,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "IWM": {
+      "cik": "0001100663",
+      "closeDate": "2026-12-24",
+      "close": 268.07,
+      "rsi14": 50.15,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "JOUT": {
+      "cik": "0000788329",
+      "closeDate": "2026-12-24",
+      "close": 25.94,
+      "rsi14": 22.03,
+      "perTtm": null,
+      "perReason": "eps_unavailable",
+      "earnings": null,
       "epsStatus": "success"
     },
     "JPM": {
@@ -79,7 +460,57 @@
         "filed": "2026-11-03",
         "method": "annual_ytd"
       },
-      "epsStatus": "success"
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-11-03",
+        "accession": "0001628280-26-069523",
+        "form": "10-Q"
+      }
+    },
+    "KO": {
+      "cik": "0000021344",
+      "closeDate": "2026-12-24",
+      "close": 94.07,
+      "rsi14": 48.5,
+      "perTtm": 27.75,
+      "perReason": null,
+      "earnings": {
+        "eps": 3.39,
+        "start": "2025-09-27",
+        "end": "2026-10-02",
+        "filed": "2026-10-28",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-10-02",
+        "filed": "2026-10-28",
+        "accession": "0001628280-26-067844",
+        "form": "10-Q"
+      }
+    },
+    "MA": {
+      "cik": "0001141391",
+      "closeDate": "2026-12-24",
+      "close": 685.49,
+      "rsi14": 65.23,
+      "perTtm": 35.87,
+      "perReason": null,
+      "earnings": {
+        "eps": 19.11,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-10-29",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-10-29",
+        "accession": "0001141391-26-000124",
+        "form": "10-Q"
+      }
     },
     "META": {
       "cik": "0001326801",
@@ -95,7 +526,13 @@
         "filed": "2026-10-22",
         "method": "annual_ytd"
       },
-      "epsStatus": "success"
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-10-22",
+        "accession": "0001628280-26-066773",
+        "form": "10-Q"
+      }
     },
     "MSFT": {
       "cik": "0000789019",
@@ -111,7 +548,45 @@
         "filed": "2026-10-28",
         "method": "annual_ytd"
       },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-10-28",
+        "accession": "0001193125-26-436133",
+        "form": "10-Q"
+      }
+    },
+    "NBH": {
+      "cik": "0001178839",
+      "closeDate": "2026-12-24",
+      "close": 8.79,
+      "rsi14": 38.36,
+      "perTtm": null,
+      "perReason": "eps_unavailable",
+      "earnings": null,
       "epsStatus": "success"
+    },
+    "NKE": {
+      "cik": "0000320187",
+      "closeDate": "2026-12-24",
+      "close": 33.29,
+      "rsi14": 43.79,
+      "perTtm": 15.93,
+      "perReason": null,
+      "earnings": {
+        "eps": 2.09,
+        "start": "2025-09-01",
+        "end": "2026-08-31",
+        "filed": "2026-10-02",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-08-31",
+        "filed": "2026-10-02",
+        "accession": "0000320187-26-000193",
+        "form": "10-Q"
+      }
     },
     "NVDA": {
       "cik": "0001045810",
@@ -127,7 +602,115 @@
         "filed": "2026-12-09",
         "method": "annual_ytd"
       },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-10-25",
+        "filed": "2026-12-09",
+        "accession": "0001045810-26-000101",
+        "form": "10-Q"
+      }
+    },
+    "OXY": {
+      "cik": "0000797468",
+      "closeDate": "2026-12-24",
+      "close": 52.54,
+      "rsi14": 48.3,
+      "perTtm": 7.08,
+      "perReason": null,
+      "earnings": {
+        "eps": 7.42,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-11-09",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-11-09",
+        "accession": "0001628280-26-072198",
+        "form": "10-Q"
+      }
+    },
+    "PLTR": {
+      "cik": "0001321655",
+      "closeDate": "2026-12-24",
+      "close": 208.16,
+      "rsi14": 68.74,
+      "perTtm": 146.59,
+      "perReason": null,
+      "earnings": {
+        "eps": 1.42,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-11-03",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-11-03",
+        "accession": "0001321655-26-000048",
+        "form": "10-Q"
+      }
+    },
+    "PSBD": {
+      "cik": "0001794776",
+      "closeDate": "2026-12-24",
+      "close": 9.76,
+      "rsi14": 64.25,
+      "perTtm": null,
+      "perReason": "unverified",
+      "earnings": null,
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-11-04",
+        "accession": "0001193125-26-446165",
+        "form": "10-Q"
+      }
+    },
+    "QQQ": {
+      "cik": "0001067839",
+      "closeDate": "2026-12-24",
+      "close": 680.84,
+      "rsi14": 56.88,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
       "epsStatus": "success"
+    },
+    "SPY": {
+      "cik": "0000884394",
+      "closeDate": "2026-12-24",
+      "close": 740.23,
+      "rsi14": 57.49,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "TCPC": {
+      "cik": "0001370755",
+      "closeDate": "2026-12-24",
+      "close": 4.16,
+      "rsi14": 65.53,
+      "perTtm": null,
+      "perReason": "non_positive_eps",
+      "earnings": {
+        "eps": -2.37,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-11-05",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-11-05",
+        "accession": "0001193125-26-448640",
+        "form": "10-Q"
+      }
     },
     "TSLA": {
       "cik": "0001318605",
@@ -143,6 +726,62 @@
         "filed": "2026-10-22",
         "method": "annual_ytd"
       },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-10-22",
+        "accession": "0001628280-26-066775",
+        "form": "10-Q"
+      }
+    },
+    "TSM": {
+      "cik": "0001046179",
+      "closeDate": "2026-12-24",
+      "close": 348.11,
+      "rsi14": 47.42,
+      "perTtm": null,
+      "perReason": "eps_unavailable",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "TSQ": {
+      "cik": "0001499832",
+      "closeDate": "2026-12-24",
+      "close": 1.24,
+      "rsi14": 44.28,
+      "perTtm": null,
+      "perReason": "eps_unavailable",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "TV": {
+      "cik": "0000912892",
+      "closeDate": "2026-12-24",
+      "close": 2.03,
+      "rsi14": 52.33,
+      "perTtm": null,
+      "perReason": "eps_unavailable",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "V": {
+      "cik": "0001403161",
+      "closeDate": "2026-12-24",
+      "close": 447.41,
+      "rsi14": 66.64,
+      "perTtm": null,
+      "perReason": "eps_unavailable",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "VOO": {
+      "cik": "0000036405",
+      "closeDate": "2026-12-24",
+      "close": 680.68,
+      "rsi14": 57.59,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
       "epsStatus": "success"
     },
     "WMT": {
@@ -159,7 +798,145 @@
         "filed": "2026-11-30",
         "method": "annual_ytd"
       },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-10-31",
+        "filed": "2026-11-30",
+        "accession": "0000104169-26-000174",
+        "form": "10-Q"
+      }
+    },
+    "XLB": {
+      "cik": "0001064641",
+      "closeDate": "2026-12-24",
+      "close": 49.73,
+      "rsi14": 49.6,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
       "epsStatus": "success"
+    },
+    "XLC": {
+      "cik": "0001064641",
+      "closeDate": "2026-12-24",
+      "close": 118.03,
+      "rsi14": 70.05,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "XLE": {
+      "cik": "0001064641",
+      "closeDate": "2026-12-24",
+      "close": 62.08,
+      "rsi14": 54.92,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "XLF": {
+      "cik": "0001064641",
+      "closeDate": "2026-12-24",
+      "close": 56.1,
+      "rsi14": 55.37,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "XLI": {
+      "cik": "0001064641",
+      "closeDate": "2026-12-24",
+      "close": 169.66,
+      "rsi14": 57.99,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "XLK": {
+      "cik": "0001064641",
+      "closeDate": "2026-12-24",
+      "close": 167.56,
+      "rsi14": 54.14,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "XLP": {
+      "cik": "0001064641",
+      "closeDate": "2026-12-24",
+      "close": 89.01,
+      "rsi14": 51.07,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "XLRE": {
+      "cik": "0001064641",
+      "closeDate": "2026-12-24",
+      "close": 45.17,
+      "rsi14": 70.08,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "XLU": {
+      "cik": "0001064641",
+      "closeDate": "2026-12-24",
+      "close": 43.69,
+      "rsi14": 59.46,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "XLV": {
+      "cik": "0001064641",
+      "closeDate": "2026-12-24",
+      "close": 181.48,
+      "rsi14": 54.07,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "XLY": {
+      "cik": "0001064641",
+      "closeDate": "2026-12-24",
+      "close": 119.01,
+      "rsi14": 57.01,
+      "perTtm": null,
+      "perReason": "etf",
+      "earnings": null,
+      "epsStatus": "success"
+    },
+    "XYZ": {
+      "cik": "0001512673",
+      "closeDate": "2026-12-24",
+      "close": 74.35,
+      "rsi14": 45.72,
+      "perTtm": 97.83,
+      "perReason": null,
+      "earnings": {
+        "eps": 0.76,
+        "start": "2025-10-01",
+        "end": "2026-09-30",
+        "filed": "2026-11-03",
+        "method": "annual_ytd"
+      },
+      "epsStatus": "success",
+      "report": {
+        "end": "2026-09-30",
+        "filed": "2026-11-03",
+        "accession": "0001628280-26-069524",
+        "form": "10-Q"
+      }
     }
   }
 }

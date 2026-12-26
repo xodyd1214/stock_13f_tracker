@@ -13,23 +13,25 @@ from data_io import atomic_write_json, load_json
 from market_calendar import EASTERN, close_time, last_close, trading_day
 from market_data import RETRY_DELAYS, SOURCE_ERRORS, confirm_close, daily_range, retry_source, same_price
 from market_symbols import quote_eligible
+from price_fetcher import quote_targets
 
 BASE = Path(__file__).resolve().parent
 OUTPUT = 'latest_company_metrics.json'
 REQUESTS_URL = 'https://firestore.googleapis.com/v1/projects/alpha13f-e9be4/databases/(default)/documents:runQuery'
-COMPANIES = {
-    'AAPL': '0000320193', 'AMZN': '0001018724', 'AVGO': '0001730168', 'GOOGL': '0001652044',
-    'JPM': '0000019617', 'META': '0001326801', 'MSFT': '0000789019', 'NVDA': '0001045810',
-    'TSLA': '0001318605', 'WMT': '0000104169',
-}
+ETFS = load_json(BASE / 'metric_etfs.json')
+SUBMISSIONS = 'https://data.sec.gov/submissions/'
+REPORT_FORMS = {'10-K', '10-K/A', '10-Q', '10-Q/A'}
+MAX_PERIOD_AGE = timedelta(days=155)
 CHART = 'https://query1.finance.yahoo.com/v8/finance/chart/'
 CONCEPT = 'https://data.sec.gov/api/xbrl/companyconcept/'
 SEC_AGENT = 'AlphaInsiderTracker xodyd1214@gmail.com'
 DAY = timedelta(days=1)
 EPS_METHODS = {'annual', 'quarter_sum', 'annual_ytd'}
-PER_REASONS = {'eps_unavailable', 'non_positive_eps', 'split'}
 ELIGIBLE_KEYS = load_json(BASE / 'company_metrics_eligible.json')['companies']
 ELIGIBLE_COMPANIES = {symbol: key.split(':', 1)[0] for key, symbol in ELIGIBLE_KEYS.items()}
+# SEC fund listings supplement the exchange list, independently of Firestore request rights.
+ELIGIBLE_COMPANIES.update({ticker: fund['cik'] for ticker, fund in ETFS.items()})
+COMPANIES = {s: ELIGIBLE_COMPANIES[s] for s in sorted(quote_targets()[0] | {'AVGO', 'WMT'})}
 
 
 def finite(value):
@@ -65,7 +67,7 @@ def quote_metrics(payload, symbol, now, *, verify=False, prior_close=None):
     result, = payload['chart']['result']
     meta = result['meta']
     if (meta.get('symbol'), meta.get('instrumentType'), meta.get('currency'), meta.get('exchangeTimezoneName')) != (
-        symbol, 'EQUITY', 'USD', 'America/New_York'
+        symbol, 'ETF' if symbol in ETFS else 'EQUITY', 'USD', 'America/New_York'
     ):
         raise ValueError('Unexpected quote identity or currency')
     timestamps = result['timestamp']
@@ -191,10 +193,40 @@ def assemble(cik, market, earnings, eps_status):
             'perTtm': per, 'perReason': reason, 'earnings': earnings, 'epsStatus': eps_status}
 
 
+def latest_report(payload, cik, today):
+    if str(payload['cik']).zfill(10) != cik:
+        raise ValueError('Mismatched submissions CIK')
+    recent = payload['filings']['recent']
+    columns = [recent[key] for key in ('reportDate', 'filingDate', 'accessionNumber', 'form')]
+    if len({len(col) for col in columns}) != 1:
+        raise ValueError('Inconsistent SEC submissions columns')
+    reports = []
+    for end, filed, accession, form in zip(*columns):
+        if form not in REPORT_FORMS or iso_date(filed) > today:
+            continue
+        if iso_date(end) > iso_date(filed) or not re.fullmatch(r'[0-9]{10}-[0-9]{2}-[0-9]{6}', accession):
+            raise ValueError('Invalid SEC report')
+        reports.append((end, filed, accession, form))
+    if not reports:
+        return None
+    end, filed, accession, form = max(reports)
+    return dict(end=end, filed=filed, accession=accession, form=form)
+
+
+def matches_report(earnings, report, day):
+    return bool(report and earnings and report['end'] == earnings['end']
+                and report['filed'] == earnings['filed'] and iso_date(report['filed']) <= day
+                and day - iso_date(report['end']) <= MAX_PERIOD_AGE
+                and report['form'] in REPORT_FORMS
+                and re.fullmatch(r'[0-9]{10}-[0-9]{2}-[0-9]{6}', report['accession']))
+
+
 def validate_snapshot(snapshot):
     symbols = snapshot.get('symbols', {})
-    if snapshot.get('schemaVersion') != 1 or not set(COMPANIES) <= symbols.keys() <= ELIGIBLE_COMPANIES.keys():
+    if snapshot.get('schemaVersion') != 2 or not set(COMPANIES) <= symbols.keys() <= ELIGIBLE_COMPANIES.keys():
         raise ValueError('Invalid company metrics scope')
+    if not finite(snapshot.get('checkedAt')) or snapshot['checkedAt'] <= 0:
+        raise ValueError('Missing metric verification timestamp')
     for symbol, row in snapshot['symbols'].items():
         if row is None:
             continue
@@ -207,7 +239,12 @@ def validate_snapshot(snapshot):
         if row['epsStatus'] not in {'success', 'preserved', 'error'}:
             raise ValueError('Invalid EPS source status')
         earnings = row['earnings']
+        if (symbol in ETFS) != (row['perReason'] == 'etf'):
+            raise ValueError('ETF classification mismatch')
         if earnings is not None:
+            if (symbol in ETFS or row['epsStatus'] != 'success'
+                    or not matches_report(earnings, row.get('report'), close_date)):
+                raise ValueError('Unverified reporting period')
             start, end, filed = (iso_date(earnings[field]) for field in ('start', 'end', 'filed'))
             if (not 349 <= (end - start).days <= 377 or end > close_date or end > filed
                     or not finite(earnings['eps']) or earnings['method'] not in EPS_METHODS):
@@ -215,8 +252,9 @@ def validate_snapshot(snapshot):
         per = row['perTtm']
         reason = row['perReason']
         if per is None:
-            expected = 'eps_unavailable' if earnings is None else 'non_positive_eps' if earnings['eps'] <= 0 else 'split'
-            if reason not in PER_REASONS or reason != expected:
+            expected = ({'etf', 'unverified', 'eps_unavailable'} if earnings is None else
+                        {'non_positive_eps'} if earnings['eps'] <= 0 else {'split'})
+            if reason not in expected:
                 raise ValueError('Missing PER needs a matching reason')
         elif reason is not None or not earnings or earnings['eps'] <= 0 or not finite(per) or per <= 0 or per != round(row['close'] / earnings['eps'], 2):
             raise ValueError('Invalid PER')
@@ -276,7 +314,7 @@ def read_market(session, symbol, now, previous, quote, attempt):
     return market
 
 
-def read_earnings(session, cik, day, previous):
+def read_earnings(session, cik, day, today, previous):
     source = f'{CONCEPT}CIK{cik}/us-gaap/EarningsPerShareDiluted.json'
     try:
         payload = fetch_json(session, source, {'User-Agent': SEC_AGENT})
@@ -288,12 +326,23 @@ def read_earnings(session, cik, day, previous):
     earnings = trailing_eps(facts)
     if previous and previous['earnings'] and (not earnings or earnings['end'] < previous['earnings']['end']):
         raise ValueError('EPS period regressed')
-    return earnings
+    if not earnings:
+        return None, None
+    time.sleep(.16)
+    submissions = fetch_json(session, f'{SUBMISSIONS}CIK{cik}.json', {'User-Agent': SEC_AGENT})
+    report = latest_report(submissions, cik, today)
+    # A newer filing or amendment can arrive before SEC updates the XBRL facts.
+    if (not matches_report(earnings, report, day)
+            or not any(end.isoformat() == report['end'] and acc == report['accession']
+                       for (_, end), (_, acc, _) in facts.items())):
+        return None, report
+    return earnings, report
 
 
 def collect(previous, now, session, prices):
-    symbols = dict(previous['symbols'])
+    symbols = {**dict.fromkeys(COMPANIES), **previous['symbols']}
     failed = []
+    today = now.astimezone(EASTERN).date()
     try:
         requested = retry_source('Company metric requests', lambda _: requested_companies(session))
     except SOURCE_ERRORS as error:
@@ -310,19 +359,30 @@ def collect(previous, now, session, prices):
                                   read_market(session, symbol, now, old, prices[symbol], attempt))
         except SOURCE_ERRORS as error:
             failed.append(symbol)
+            if old and old['earnings']:
+                symbols[symbol] = dict(old, earnings=None, perTtm=None, perReason='unverified',
+                                       report=None, epsStatus='error')
             print(f'{symbol}: daily close: {error}', file=sys.stderr)
             continue
-        try:
-            earnings = retry_source(f'{symbol}: EPS', lambda _: read_earnings(session, cik, market[0], old))
-        except SOURCE_ERRORS as error:
-            failed.append(symbol)
-            print(f'{symbol}: EPS: {error}', file=sys.stderr)
-            if old is None:
-                symbols[symbol] = assemble(cik, market, None, 'error')
-            continue
-        symbols[symbol] = assemble(cik, market, earnings, 'success')
+        if symbol in ETFS:
+            symbols[symbol] = dict(assemble(cik, market, None, 'success'), perReason='etf')
+        else:
+            try:
+                earnings, report = retry_source(f'{symbol}: EPS', lambda _:
+                                               read_earnings(session, cik, market[0], today, old))
+                row = assemble(cik, market, earnings, 'success')
+                if report:
+                    row['report'] = report
+                    if not earnings:
+                        row['perReason'] = 'unverified'
+                symbols[symbol] = row
+            except SOURCE_ERRORS as error:
+                failed.append(symbol)
+                print(f'{symbol}: EPS: {error}', file=sys.stderr)
+                # An earnings outage must not hide a newly verified RSI or expose an old PER.
+                symbols[symbol] = dict(assemble(cik, market, None, 'error'), perReason='unverified')
         time.sleep(.16)
-    return validate_snapshot({'schemaVersion': 1, 'symbols': symbols}), failed
+    return validate_snapshot({'schemaVersion': 2, 'checkedAt': int(now.timestamp()), 'symbols': symbols}), failed
 
 
 def main():
@@ -330,7 +390,7 @@ def main():
     cache = load_json(BASE / 'realtime_prices.json', {})
     if not set(COMPANIES) <= cache.keys():
         raise ValueError('Metrics scope must have existing price coverage')
-    previous = validate_snapshot(load_json(path, {'schemaVersion': 1, 'symbols': dict.fromkeys(COMPANIES)}))
+    previous = validate_snapshot(load_json(path)) if path.exists() else {'symbols': {}}
     with requests.Session() as session:
         snapshot, failed = collect(previous, datetime.now(timezone.utc), session, cache)
     if snapshot != previous:

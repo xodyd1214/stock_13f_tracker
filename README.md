@@ -130,7 +130,9 @@ This project is open-sourced under the MIT License.
 - 공시 평가단가는 SEC 공시 평가액을 주식 수로 나눈 값이며 실제 매입단가가 아닙니다. 현재 수집 경로에 검증된 자본변동 이력이 없으므로, 주식분할·역분할·합병 등을 조정한 가격 비교는 지원하지 않습니다. 해당 비율, 하락 종목 필터 결과와 추천은 보류합니다.
 - 미국 거래일의 종가 관측값은 다음 정규장 마감까지 기준 시각과 함께 표시합니다. 장중 시세에는 휴장일 연장을 적용하지 않습니다.
 - 시세와 PER·RSI는 일시적인 조회 오류나 검증 실패 시 해당 단계만 1초, 2초, 4초 간격으로 최대 세 번 재시도합니다. 일봉 재조회 시 미국 동부 시간으로 마지막 마감일을 지정합니다. 장 마감 전 60초 이내의 마지막 체결도 해당 거래일의 미조정 일봉 종가와 센트 단위로 일치할 때만 종가로 인정합니다. 실제 체결 시각은 유지합니다. RSI 계산에는 조정 종가를 사용합니다.
-- 같은 거래일의 시세와 지표용 일봉이 다르거나 재시도를 모두 소진하면 기존에 확인한 해당 종목 자료를 유지하고 자동 점검에 실패를 보고합니다.
+- 관심 기업 지표는 정기 시세 대상 58종목과 AVGO, WMT를 포함해 60종목을 자동 갱신합니다. 사용자가 요청한 추가 종목도 함께 처리합니다. ETF 검색용 `metric_etfs.json`은 [SEC 펀드 목록](https://www.sec.gov/files/company_tickers_mf.json), [거래소 목록](https://www.sec.gov/files/company_tickers_exchange.json), [BAI 등록 자료](https://www.sec.gov/Archives/edgar/data/1419828/000119312526497053/gs-20261214.htm)의 식별자를 사용합니다. 같은 등록 법인에 속하는 ETF는 티커별로 저장합니다.
+- PER은 최신 10-K·10-Q 및 수정 공시의 보고 기간과 제출일, 접수 번호를 희석 EPS 자료와 대조합니다. 종가일 기준 보고 기간 말일부터 155일이 지났거나 지표 점검 후 40시간이 넘으면 PER을 숨깁니다. 음수 EPS는 적자, 0은 EPS 0, ETF는 ETF로 구분합니다. ETF와 실적 미확인 종목도 RSI를 계산합니다.
+- 종가 대조에 실패하면 이전에 확인한 종가와 RSI를 유지합니다. SEC 조회에 실패하면 검증한 새 종가와 RSI까지 반영합니다. 두 경우 모두 PER을 숨기고 자동 점검에 실패를 보고합니다.
 - 새 응답의 수집 시각이 최근이어도 시장 관측시각이 더 오래되면 기존 시세를 덮어쓰지 않습니다. 동일 관측시각의 상충 가격 및 미래 시각은 거부합니다. 기존 캐시에 잘못된 미래 시각이 있으면 정상 시세로 복구할 수 있습니다.
 - 기관 공동 보유와 평가액 순위는 매수 합의 또는 이번 분기 매수 증가를 뜻하지 않습니다. 미분류 섹터는 Other로 남깁니다.
 - 13F 일정은 분기말 이후 45일, 주말 및 해당 기간에 겹치는 Presidents Day를 보정하고 일반 EDGAR 마감인 미 동부시간 오후 5:30을 사용합니다. 특별 SEC 휴무, 기밀 취급 또는 지연 제출을 예측하지 않습니다. [SEC Form 13F FAQ](https://www.sec.gov/rules-regulations/staff-guidance/frequently-asked-questions-about-form-13f), [SEC filing-date guidance](https://www.sec.gov/submit-filings/filer-support-resources/how-do-i-guides/determine-status-my-filing).

@@ -2977,8 +2977,8 @@ const watchlist = { catalog: null, catalogLoad: null, keys: [], selected: "", re
 const WATCH_KEY = /^\d{10}:(?:[A-Z0-9]{1,10}(?:[.-][A-Z0-9]{1,10})?)?$/;
 const WATCH_LIMIT = 100;
 
-function applyWatchPreference(keys, { issuer, key, add }) {
-  const isIssuer = value => typeof value === "string" && value.startsWith(`${issuer}:`);
+function applyWatchPreference(keys, { issuer, key, add, etf }) {
+  const isIssuer = value => etf ? value === key : typeof value === "string" && value.startsWith(`${issuer}:`);
   if (!add) return keys.filter(value => !isIssuer(value));
   return keys.some(isIssuer) ? keys : [...keys, key];
 }
@@ -2988,7 +2988,8 @@ function effectiveWatchKeys() {
 }
 
 function form4FavoriteIssuers() {
-  return new Set(CURRENT_USER ? effectiveWatchKeys().map(key => key.split(":", 1)[0]) : state.f4FavCompanies);
+  return new Set(CURRENT_USER ? effectiveWatchKeys().filter(key => !watchlist.catalog?.get(key)?.etf)
+    .map(key => key.split(":", 1)[0]) : state.f4FavCompanies);
 }
 
 function renderCompanyPreferences() {
@@ -3048,6 +3049,22 @@ function validateWatchCatalog(payload) {
     new Set(payload.data.map(row => watchSymbol(row[2]))).size === payload.data.length;
 }
 
+function watchCatalog(data, etfs) {
+  const funds = Object.entries(etfs || {});
+  const catalog = new Map(data.data.map(([cik, name, ticker, exchange]) => {
+    const issuer = String(cik).padStart(10, "0");
+    const key = `${issuer}:${ticker}`;
+    return [key, {key, issuer, name, ticker, exchange}];
+  }));
+  const listed = new Set(data.data.map(row => watchSymbol(row[2])));
+  for (const [ticker, {cik: issuer, name, exchange}] of funds) {
+    const key = `${issuer}:${ticker}`;
+    if (listed.has(ticker) && !catalog.has(key)) continue;
+    catalog.set(key, {key, issuer, name, ticker, exchange, etf: true});
+  }
+  return catalog;
+}
+
 async function loadWatchCompanies() {
   if (watchlist.catalog) {
     const keys = effectiveWatchKeys();
@@ -3055,14 +3072,13 @@ async function loadWatchCompanies() {
     return watchlist.catalog;
   }
   if (!watchlist.catalogLoad) {
-    watchlist.catalogLoad = loadDashboardSnapshot("listed_companies.json", 8000, validateWatchCatalog).then(data => {
-      if (data) {
-        watchlist.catalog = new Map(data.data.map(([cik, name, ticker, exchange]) => {
-          const issuer = String(cik).padStart(10, "0");
-          const key = `${issuer}:${ticker}`;
-          return [key, { key, issuer, name, ticker, exchange }];
-        }));
-      }
+    watchlist.catalogLoad = Promise.all([
+      loadDashboardSnapshot("listed_companies.json", 8000, validateWatchCatalog),
+      loadDashboardSnapshot("metric_etfs.json", 5000, funds => funds && Object.entries(funds).every(([ticker, fund]) =>
+        /^[A-Z]{1,5}$/.test(ticker) && /^\d{10}$/.test(fund?.cik) && typeof fund.name === 'string' &&
+        typeof fund.exchange === 'string'))
+    ]).then(([data, etfs]) => {
+      if (data) watchlist.catalog = watchCatalog(data, etfs);
       return watchlist.catalog;
     }).finally(() => {
       watchlist.catalogLoad = null;
@@ -3080,6 +3096,7 @@ function resolveForm4Favorites(favorites, companies, filings) {
   const listings = new Map();
   const byIssuer = new Map();
   for (const company of companies.values()) {
+    if (company.etf) continue;
     listings.set(watchSymbol(company.ticker), company);
     if (!byIssuer.has(company.issuer)) byIssuer.set(company.issuer, []);
     byIssuer.get(company.issuer).push(company);
@@ -3212,7 +3229,7 @@ function renderWatchSearch() {
     status.textContent = watchlist.catalogLoad ? "SEC 상장 목록을 불러오는 중입니다." : "SEC 상장 목록을 불러오지 못했습니다.";
     return;
   }
-  status.textContent = "SEC 목록에 있는 미국 거래소 상장 종목을 검색합니다.";
+  status.textContent = "미국 상장 기업과 지표를 제공하는 ETF를 검색합니다.";
   if (!query) return;
   const searchSymbol = watchSymbol(query);
   const matches = [...watchlist.catalog.values()].filter(company =>
@@ -3238,7 +3255,8 @@ function renderWatchlist() {
     : keys.length ? "" : "기업을 검색해 관심 목록에 추가할 수 있습니다.");
   const toggle = document.getElementById("btnWatchToggle");
   const issuer = watchlist.selected.split(":", 1)[0];
-  const saved = keys.filter(key => key.startsWith(`${issuer}:`)).length;
+  const etf = watchlist.catalog?.get(watchlist.selected)?.etf;
+  const saved = keys.filter(key => etf ? key === watchlist.selected : key.startsWith(`${issuer}:`)).length;
   toggle.textContent = watchlist.pending ? "저장 중" : saved > 1 ? `기업 관심 해제 (${saved}종목)` : saved ? "관심 해제" : "관심 기업 추가";
   toggle.disabled = !watchlist.ready || !!watchlist.pending || (!saved && !watchlist.catalog?.has(watchlist.selected));
   renderWatchSearch();
@@ -3252,7 +3270,7 @@ function renderWatchlist() {
 function toggleWatchCompany() {
   const key = watchlist.selected;
   const issuer = key.split(":", 1)[0];
-  const add = !form4FavoriteIssuers().has(issuer);
+  const add = watchlist.catalog?.get(key)?.etf ? !effectiveWatchKeys().includes(key) : !form4FavoriteIssuers().has(issuer);
   if (!add || watchlist.catalog?.has(key)) changeWatchPreference(issuer, add, key);
 }
 
@@ -3266,7 +3284,7 @@ async function changeWatchPreference(issuer, add, key = "") {
     return;
   }
 
-  const operation = { issuer, add, key: key || `${issuer}:` };
+  const operation = { issuer, add, key: key || `${issuer}:`, etf: watchlist.catalog?.get(key)?.etf };
   watchlist.pending = operation;
   watchlist.status = "";
   renderCompanyPreferences();
@@ -3295,7 +3313,7 @@ async function changeWatchPreference(issuer, add, key = "") {
       const next = applyWatchPreference(keys, operation);
       if (add && next.length > WATCH_LIMIT) return null;
       const update = { watchCompanies: next, updatedAt: fields.serverTimestamp() };
-      if (!add) update.form4ImportedIssuers = fields.arrayUnion(issuer);
+      if (!add && !operation.etf) update.form4ImportedIssuers = fields.arrayUnion(issuer);
       transaction.set(docRef, update, { merge: true });
       return next;
     });
@@ -3425,18 +3443,25 @@ const watchComparison = {
 function validateCompanyMetrics(snapshot) {
   const isDate = value => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) &&
     Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
-  if (snapshot?.schemaVersion !== 1 || !snapshot.symbols || Array.isArray(snapshot.symbols)) return false;
+  if (snapshot?.schemaVersion !== 2 || !Number.isSafeInteger(snapshot.checkedAt) ||
+      snapshot.checkedAt <= 0 || !snapshot.symbols || Array.isArray(snapshot.symbols)) return false;
   const entries = Object.entries(snapshot.symbols);
   return entries.length > 0 && entries.length <= 200 && entries.every(([symbol, row]) => (
     /^[A-Z0-9]+(?:\.[A-Z0-9]+)?$/.test(symbol) && (row === null || (
       /^\d{10}$/.test(row.cik) && isDate(row.closeDate) && Number.isFinite(row.close) && row.close > 0 &&
       (row.rsi14 === null || Number.isFinite(row.rsi14) && row.rsi14 >= 0 && row.rsi14 <= 100) &&
       ['success', 'preserved', 'error'].includes(row.epsStatus) &&
-      (row.earnings === null || (row.earnings && isDate(row.earnings.start) && isDate(row.earnings.end) &&
+      (row.earnings === null || (row.earnings && row.epsStatus === 'success' &&
+        row.report?.end === row.earnings.end && row.report.filed === row.earnings.filed &&
+        ['10-K','10-K/A','10-Q','10-Q/A'].includes(row.report.form) &&
+        /^\d{10}-\d{2}-\d{6}$/.test(row.report.accession) &&
+        isDate(row.earnings.start) && isDate(row.earnings.end) && row.report.filed <= row.closeDate &&
+        Date.parse(row.closeDate) - Date.parse(row.report.end) <= 155 * 86400000 &&
         isDate(row.earnings.filed) && row.earnings.start <= row.earnings.end &&
         row.earnings.end <= row.closeDate && row.earnings.end <= row.earnings.filed &&
         Number.isFinite(row.earnings.eps) && ['annual', 'quarter_sum', 'annual_ytd'].includes(row.earnings.method))) &&
-      (row.perTtm === null ? ['eps_unavailable', 'non_positive_eps', 'split'].includes(row.perReason) :
+      (row.perTtm === null ? (row.earnings === null ? ['eps_unavailable', 'unverified', 'etf'].includes(row.perReason) :
+        row.perReason === (row.earnings.eps <= 0 ? 'non_positive_eps' : 'split')) :
         row.perReason === null && Number.isFinite(row.perTtm) && row.perTtm > 0 && row.earnings?.eps > 0)
     ))
   ));
@@ -3449,9 +3474,9 @@ async function loadCompanyMetrics() {
       loadRefreshedSnapshot(file, validateCompanyMetrics),
       loadDashboardSnapshot(file, 5000, validateCompanyMetrics)
     ]).then(snapshots => {
-      const available = snapshots.filter(Boolean);
+      const available = snapshots.filter(Boolean).sort((a, b) => b.checkedAt - a.checkedAt);
       if (!available.length) companyMetricsLoad = null;
-      return available;
+      return available.slice(0, 1);
     });
   }
   return companyMetricsLoad;
@@ -3462,10 +3487,20 @@ function companyMetricRow(company, snapshots) {
   const rows = snapshots.map(snapshot => snapshot.symbols[symbol]).filter(row => row?.cik === company.issuer);
   rows.sort((a, b) => b.closeDate.localeCompare(a.closeDate) ||
     (b.earnings?.filed || '').localeCompare(a.earnings?.filed || ''));
-  return rows[0];
+  const row = rows[0];
+  if (row?.earnings && snapshots[0]?.checkedAt &&
+      Math.abs(Date.now() / 1000 - snapshots[0].checkedAt) > 40 * 3600) {
+    return {...row, perTtm: null, earnings: null, perReason: 'unverified'};
+  }
+  return row;
 }
 
 function companyMetricPerLabel(row, number) {
+  if (!row) return '—';
+  if (row.perReason === 'etf') return '<span class="watch-per-etf">ETF</span>';
+  if (row.perReason === 'non_positive_eps') return row.earnings?.eps < 0
+    ? '<span class="watch-per-loss">적자</span>' : 'EPS 0';
+  if (row.perTtm == null) return '<span class="watch-per-unknown">실적 미확인</span>';
   return `${row.earnings.method === 'annual_ytd' ? '약 ' : ''}${number.format(row.perTtm)}배`;
 }
 
@@ -3474,9 +3509,11 @@ function renderCompanyMetrics(company, snapshots) {
   const row = companyMetricRow(company, snapshots);
   if (!row) return false;
   const number = new Intl.NumberFormat('ko-KR', {maximumFractionDigits: 2});
-  const { earnings, perTtm, rsi14 } = row;
-  const per = perTtm === null ? '산출 불가' : companyMetricPerLabel(row, number);
-  const reason = {eps_unavailable: '최근 12개월 희석 EPS 확인 대기', non_positive_eps: '최근 12개월 희석 EPS가 0 이하',
+  const { earnings, rsi14 } = row;
+  const per = companyMetricPerLabel(row, number);
+  const reason = {eps_unavailable: '최근 12개월 희석 EPS 자료 부족',
+    non_positive_eps: '최근 12개월 희석 EPS가 0 이하', etf: 'ETF에는 개별 기업 PER을 적용하지 않습니다.',
+    unverified: '최신 공시와 일치하는 실적을 확인하지 못했습니다.',
     split: '기간 중 주식분할로 EPS 기준 확인 필요'}[row.perReason];
   const method = earnings && {annual: '10-K 희석 EPS', quarter_sum: '10-K·10-Q 분기 희석 EPS 합산',
     annual_ytd: '10-K·10-Q 누적 희석 EPS로 추정'}[earnings.method];
@@ -3671,7 +3708,7 @@ function renderWatchComparison() {
       ${pending ? '<small class="watch-comparison-pending">갱신 대기</small>' : ''}</td>
     <td>${close == null ? '—' : `$${amount.format(close)}`}</td>
     <td>${closeDate ? `<time datetime="${escapeHtml(closeDate)}">${escapeHtml(closeDate)}</time>` : '—'}</td>
-    <td>${per == null ? '—' : companyMetricPerLabel(metric, number)}</td>
+    <td>${companyMetricPerLabel(metric, number)}</td>
     <td>${rsi == null ? '—' : number.format(rsi)}</td>
     <td>${filings == null ? '—' : `<button type="button" class="holdings-sort-button watch-comparison-link"
       data-watch-recent-filter="${escapeHtml(company.key)}" aria-controls="watchRecent"
@@ -3687,7 +3724,7 @@ function renderWatchComparison() {
 
 function watchRecentFilings(companies, {form4, house, holdings}, from, through) {
   const filings = new Map();
-  const issuers = new Map(companies.map(company => [company.issuer, company]));
+  const issuers = new Map(companies.filter(company => !company.etf).map(company => [company.issuer, company]));
   const symbols = new Map(companies.filter(company => company.exchange)
     .map(company => [watchSymbol(company.ticker), company]));
   const inRange = date => date >= from && date <= through;
@@ -3982,6 +4019,10 @@ function selectWatchCompany(key) {
     for (const id of ["watch13F", "watchHouse"]) message(id, "현재 SEC 상장 목록에서 종목을 확인할 수 없습니다.");
   }
 
+  if (company.etf) {
+    message("watchForm4", "ETF는 임원·이사 직접 매수 집계 대상에서 제외됩니다.");
+    return;
+  }
   loadVerifiedForm4().then(() => {
     if (!current()) return;
     if (!company.exchange) title.textContent = watchCompany(key).name || title.textContent;

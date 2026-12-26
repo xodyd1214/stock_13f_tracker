@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-26T15:41:16Z",
+  "checkedAt": "2026-12-26T15:54:46Z",
   "datasets": {
     "form13f": {
       "asOf": "2026-09-30",
@@ -80,11 +80,11 @@
     },
     "company": {
       "asOf": "2026-12-24",
-      "detail": "10/10종목 기준일 확인",
+      "detail": "60/60종목 기준일 확인 · RSI 60 · PER 26 · ETF 21 · 적자 1 · 실적 미확인 12",
       "issue": "",
       "status": "ok",
       "name": "관심 기업 · PER / RSI",
-      "lastSuccessAt": "2026-12-26T15:41:16Z"
+      "lastSuccessAt": "2026-12-26T15:54:46Z"
     },
     "macro": {
       "asOf": "2026-12-26",

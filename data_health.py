@@ -236,11 +236,15 @@ def inspect(key, read, now, root, closures=None):
         wanted = set(companies) | set(COMPANIES)
         missing = [s for s in sorted(wanted) if not companies.get(s) or companies[s]['closeDate'] != session.isoformat()
                    or companies[s]['epsStatus'] != 'success']
-        partial = [s for s in sorted(wanted) if companies.get(s) and
-                   (companies[s]['rsi14'] is None or companies[s]['perReason'] == 'eps_unavailable')]
+        partial = [s for s in sorted(wanted) if companies.get(s) and companies[s]['rsi14'] is None]
+        current = [companies[s] for s in wanted if s not in missing]
         detail = f'{len(wanted) - len(missing)}/{len(wanted)}종목 기준일 확인'
+        detail += f" · RSI {sum(r['rsi14'] is not None for r in current)} · PER {sum(r.get('perTtm') is not None for r in current)}"
+        detail += f" · ETF {sum(r['perReason'] == 'etf' for r in current)}"
+        detail += f" · 적자 {sum(r['perReason'] == 'non_positive_eps' and r['earnings']['eps'] < 0 for r in current)}"
+        detail += f" · 실적 미확인 {sum(r['perReason'] in ('eps_unavailable','unverified') for r in current)}"
         if partial:
-            detail += ' · 지표 일부 없음 ' + ', '.join(partial[:4])
+            detail += ' · RSI 미확인 ' + ', '.join(partial[:4])
         return result(session.isoformat(), detail, '갱신 미확인 ' + ', '.join(missing[:4]) if missing else None, bool(partial))
     data = read('latest_macro_indicators.json')
     if key == 'calendar':

@@ -1040,3 +1040,39 @@ test('health panel distinguishes a filing date from a check date and detects a s
   assert.match(elements.healthSummary.textContent, /자동 점검 지연/);
   assert.equal(elements.healthSummary.dataset.level, 'error');
 });
+
+test('watch metrics distinguish verified PER, losses, ETFs and unconfirmed reports', () => {
+  const c = context(['validateCompanyMetrics','companyMetricPerLabel','watchSymbol','companyMetricRow']);
+  const data = JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'../latest_company_metrics.json')));
+  assert.equal(c.validateCompanyMetrics(data), true);
+  const number = new Intl.NumberFormat('ko-KR');
+  const base = {cik: '0000320193', closeDate: '2026-11-04', close: 120, rsi14: 50, epsStatus:'success',
+    perReason:null, perTtm:20, earnings:{start:'2025-10-01',end:'2026-09-30',filed:'2026-11-01',eps:6,method:'annual'},
+    report:{end:'2026-09-30',filed:'2026-11-01',form:'10-K',accession:'0000320193-26-000001'}};
+  const snapshot = {schemaVersion:2,checkedAt:NOW / 1000,symbols:{AAPL:base}};
+  assert.equal(c.validateCompanyMetrics(snapshot),true);
+  assert.match(c.companyMetricPerLabel(base,number),/20배/);
+  assert.match(c.companyMetricPerLabel({perReason:'etf'},number),/ETF/);
+  assert.match(c.companyMetricPerLabel({perReason:'non_positive_eps',earnings:{eps:-1}},number),/적자/);
+  assert.doesNotMatch(c.companyMetricPerLabel({perReason:'non_positive_eps',earnings:{eps:0}},number),/적자/);
+  const outdated = c.companyMetricRow({ticker:'AAPL',issuer:base.cik},[{...snapshot,checkedAt:NOW/1000-41*3600}]);
+  assert.equal(outdated.perTtm,null);
+  assert.equal(outdated.rsi14,50);
+  assert.match(c.companyMetricPerLabel(outdated,number),/실적 미확인/);
+  base.report.end='2026-10-31';
+  assert.equal(c.validateCompanyMetrics(snapshot),false);
+});
+
+test('ETFs sharing an SEC issuer can be saved and removed separately', () => {
+  const c=context(['watchCatalog','watchSymbol','applyWatchPreference','watchRecentFilings']);
+  const funds=JSON.parse(fs.readFileSync(require('node:path').join(__dirname,'../metric_etfs.json')));
+  const catalog=c.watchCatalog({data:[]}, funds);
+  const keys=['XLK','XLF'].map(ticker => funds[ticker].cik+':'+ticker);
+  const issuer=funds.XLK.cik;
+  assert.ok(keys.every(key=>catalog.get(key).etf));
+  const added=c.applyWatchPreference([keys[0]], {issuer,key:keys[1],etf:true,add:true});
+  assert.deepEqual(Array.from(added),keys);
+  assert.deepEqual(Array.from(c.applyWatchPreference(added,{issuer,key:keys[0],etf:true,add:false})),[keys[1]]);
+  assert.equal(c.watchRecentFilings(keys.map(key=>catalog.get(key)),{form4:{transactions:[
+    {issuerCik:issuer,filingDate:'2026-12-21'}]}},'2026-12-18','2026-12-24').length,0);
+});
