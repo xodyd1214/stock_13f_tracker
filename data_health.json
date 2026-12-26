@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-25T14:11:09Z",
+  "checkedAt": "2026-12-26T00:48:31Z",
   "datasets": {
     "form13f": {
       "asOf": "2026-09-30",
@@ -12,7 +12,7 @@
         "2026-09-30": 41
       },
       "name": "Form 13F",
-      "lastSuccessAt": "2026-12-25T14:11:09Z"
+      "lastSuccessAt": "2026-12-26T00:48:31Z"
     },
     "direct": {
       "asOf": "2026-12-23",
@@ -36,7 +36,7 @@
       "issue": "",
       "status": "ok",
       "name": "미국 상장 종목",
-      "lastSuccessAt": "2026-12-25T14:11:09Z"
+      "lastSuccessAt": "2026-12-26T00:48:31Z"
     },
     "13D": {
       "asOf": "2026-12-21",
@@ -44,7 +44,7 @@
       "issue": "",
       "status": "ok",
       "name": "Schedule 13D",
-      "lastSuccessAt": "2026-12-25T01:01:08Z"
+      "lastSuccessAt": "2026-12-26T00:48:31Z"
     },
     "13G": {
       "asOf": "2026-11-16",
@@ -52,15 +52,15 @@
       "issue": "",
       "status": "ok",
       "name": "Schedule 13G",
-      "lastSuccessAt": "2026-12-25T01:01:08Z"
+      "lastSuccessAt": "2026-12-26T00:48:31Z"
     },
     "ptr": {
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "detail": "원문 130건 · 일부 판독 4건 · 미확정 5건",
       "issue": "",
       "status": "partial",
       "name": "미국 하원 · 매매",
-      "lastSuccessAt": "2026-12-25T01:01:08Z"
+      "lastSuccessAt": "2026-12-26T00:48:31Z"
     },
     "annual": {
       "asOf": "2025년분",
@@ -68,7 +68,7 @@
       "issue": "",
       "status": "partial",
       "name": "미국 하원 · 연례 보유",
-      "lastSuccessAt": "2026-12-25T01:01:08Z"
+      "lastSuccessAt": "2026-12-26T00:48:31Z"
     },
     "prices": {
       "asOf": "2026-12-24",
@@ -76,23 +76,23 @@
       "issue": "",
       "status": "ok",
       "name": "미국 주식 시세",
-      "lastSuccessAt": "2026-12-25T01:01:08Z"
+      "lastSuccessAt": "2026-12-26T00:48:31Z"
     },
     "company": {
       "asOf": "2026-12-24",
-      "detail": "0/10종목 기준일 확인",
-      "issue": "갱신 미확인 AAPL, AMZN, AVGO, GOOGL",
-      "status": "error",
+      "detail": "10/10종목 기준일 확인",
+      "issue": "",
+      "status": "ok",
       "name": "관심 기업 · PER / RSI",
-      "lastSuccessAt": "2026-12-23T00:57:46Z"
+      "lastSuccessAt": "2026-12-26T00:48:31Z"
     },
     "macro": {
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-26",
       "detail": "11/11개 지표·시계열 수집",
       "issue": "",
       "status": "ok",
       "name": "거시경제 지표",
-      "lastSuccessAt": "2026-12-25T01:01:08Z"
+      "lastSuccessAt": "2026-12-26T00:48:31Z"
     },
     "calendar": {
       "asOf": "2027-01-08",
@@ -101,7 +101,7 @@
       "status": "saved",
       "sourceVerifiedAt": "2026-12-12T20:57:53Z",
       "name": "경제 발표 일정",
-      "lastSuccessAt": "2026-12-25T01:01:08Z"
+      "lastSuccessAt": "2026-12-26T00:48:31Z"
     }
   }
 }
