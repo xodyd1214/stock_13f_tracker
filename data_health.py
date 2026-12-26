@@ -5,9 +5,11 @@ from source dates and never advances on a failed, overdue or skipped refresh.
 """
 import argparse
 from datetime import date, datetime, timedelta, timezone
+import functools
 import json
 import os
 from pathlib import Path
+import re
 
 from data_io import atomic_write_json, load_json
 from market_calendar import DAY, EASTERN, last_close, holidays, _good_friday, _weekday
@@ -31,6 +33,11 @@ DATASETS = {
     'calendar': ('경제 발표 일정', 'macro'),
 }
 UTC = timezone.utc
+EDGAR_NEWS = '/submit-filings/edgar-news-announcements'
+# Full-day exceptions confirmed by SEC announcements. Keep these available
+# offline and separate from NYSE sessions, including early closes.
+# https://www.sec.gov/submit-filings/edgar-news-announcements
+EDGAR_CLOSURES = frozenset({date(2025, 12, 24), date(2025, 12, 26), date(2026, 12, 24)})
 
 
 def stamp(now):
@@ -49,9 +56,47 @@ def sec_day(day):
     y = day.year
     veterans = date(y, 11, 11)
     observed = veterans + timedelta(days={5: -1, 6: 1}.get(veterans.weekday(), 0))
-    return (day.weekday() < 5 and day not in (_weekday(y, 10, 0, 2), observed)
+    return (day.weekday() < 5 and day not in EDGAR_CLOSURES
+            and day not in (_weekday(y, 10, 0, 2), observed)
             and (day not in holidays(y) or day == _good_friday(y))
             and not (day.month == 12 and day.day == 31 and day.weekday() == 4))
+
+
+def edgar_closure_dates(html):
+    """Only explicit full-day EDGAR closures, never partial or support outages."""
+    def parse_day(text):
+        fmt = '%b' if text.index(' ') == 3 else '%B'
+        return datetime.strptime(text, fmt + ' %d, %Y').date()
+
+    dates = set()
+    day = r'([a-z]+ [0-9]{1,2}, [0-9]{4})'
+    for title in re.findall(r'<a\b[^>]*>([^<]+)</a>', html, re.I):
+        title = ' '.join(title.split()).replace('. ', ' ')
+        match = re.fullmatch(rf'EDGAR will be closed (?:on )?{day}(?: (and|through) {day})?', title, re.I)
+        if not match:
+            continue
+        try:
+            start = parse_day(match[1])
+            end = parse_day(match[3]) if match[3] else start
+        except ValueError:
+            continue
+        if (match[2] or '').lower() == 'through':
+            if 0 <= (end - start).days <= 6:
+                dates.update(start + i * DAY for i in range((end - start).days + 1))
+        else:
+            dates.update((start, end))
+    return {d.isoformat() for d in dates}
+
+
+def fetch_edgar_closures():
+    import requests
+    from sec_form4_recent import edgar_getter
+    try:
+        with requests.Session() as session:
+            return edgar_closure_dates(edgar_getter(session)(EDGAR_NEWS).decode())
+    except (OSError, ValueError) as exc:
+        print(f'EDGAR closure lookup unavailable; retaining gap checks: {exc}')
+        return set()
 
 
 def missing_indexes(start, through, dates, today):
@@ -134,7 +179,7 @@ def check_13f(root, today):
                 archived={p: len(info[0]) for p, info in archives.items()})
 
 
-def inspect(key, read, now, root):
+def inspect(key, read, now, root, closures=None):
     today = now.astimezone(EASTERN).date()
     session = last_close(now)
     if key == 'form13f':
@@ -150,6 +195,11 @@ def inspect(key, read, now, root):
                           '발행사 수 불일치' if n != c['listedIssuers'] else None)
         dates = set(c['indexDates']) if key == 'archive' else {d['date'] for d in data['days']}
         missing = missing_indexes(c['from'], c['through'], dates, today)
+        if missing and closures:
+            confirmed = closures().intersection(missing)
+            if confirmed:
+                print(f'{key}: SEC announced EDGAR closure on {sorted(confirmed)}')
+                missing = [d for d in missing if d not in confirmed]
         issue = f'색인 미확인 {len(missing)}일 · {missing[0]}부터' if missing else None
         if data['verifiedFilings'] != data['sourceFilings']:
             issue = '원문 수 불일치'
@@ -227,7 +277,8 @@ def inspect(key, read, now, root):
     return result(data['collectedAt'][:10], detail, '지연 또는 누락 ' + ', '.join(stale) if stale else None, bool(empty))
 
 
-def make_report(now, previous, outcomes, root=ROOT):
+def make_report(now, previous, outcomes, root=ROOT, *, check_notices=False):
+    closures = functools.cache(fetch_edgar_closures) if check_notices else None
     cache = {}
     def read(name):
         if name not in cache:
@@ -246,7 +297,7 @@ def make_report(now, previous, outcomes, root=ROOT):
             if (key in ('prices', 'company') and outcomes.get(step) == 'skipped'
                     and last and old.get('status') in ('ok', 'partial')):
                 check_at = moment(last)
-            row = inspect(key, read, check_at, root)
+            row = inspect(key, read, check_at, root, closures)
         except (OSError, ValueError, KeyError, TypeError, IndexError, AttributeError) as exc:
             print(f'{key}: {exc}')
             row = result(old.get('asOf', '미확인'), '기존 자료 확인 필요', '파일 또는 검증 오류')
@@ -286,7 +337,7 @@ def main():
     if args.publish and not outcomes:
         parser.error('Provide collector outcomes before advancing the verification clocks')
     previous = load_json(REPORT, {})
-    report = validate_report(make_report(datetime.now(UTC), previous, outcomes))
+    report = validate_report(make_report(datetime.now(UTC), previous, outcomes, check_notices=args.publish))
     errors = []
     for key, row in report['datasets'].items():
         message = f"{row['name']} · {row['asOf']} · {row['detail']} {row['issue']}"

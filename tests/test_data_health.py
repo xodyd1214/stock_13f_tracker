@@ -37,6 +37,29 @@ class CalendarTests(unittest.TestCase):
         self.assertTrue(health.sec_day(date(2026, 4, 3)))  # Good Friday
         self.assertFalse(health.sec_day(date(2026, 11, 11)))
 
+    def test_edgar_closure_is_not_a_market_holiday_or_an_annual_rule(self):
+        self.assertFalse(health.sec_day(date(2026, 12, 24)))
+        self.assertEqual(last_close(health.moment('2026-12-24T18:01:00Z')), date(2026, 12, 24))
+        self.assertTrue(health.sec_day(date(2029, 12, 24)))
+        self.assertEqual(health.missing_indexes('2026-12-23', '2026-12-23',
+                         {'2026-12-23'}, date(2026, 12, 28)), [])
+        self.assertEqual(health.missing_indexes('2026-12-22', '2026-12-28',
+                         {'2026-12-22'}, date(2026, 12, 29)), ['2026-12-23', '2026-12-28'])
+
+    def test_only_explicit_full_day_edgar_announcements_exclude_dates(self):
+        html = """
+        <a href="/notice">EDGAR Will Be Closed Dec. 24, 2026 and Dec. 25, 2026</a>
+        <a>EDGAR Will Be Closed December 24, 2025 Through December 26, 2025</a>
+        <a>EDGAR Will Be Closed on June 2, 2027 and June 4, 2027</a>
+        <a>EDGAR Will Be Closed June 3, 2027 at 4 PM</a>
+        <a>EDGAR Filer Support Will Be Closed June 3, 2027</a>
+        <a>EDGAR Will Be Closed February 30, 2027</a>
+        <a>EDGAR Will Be Closed May 1, 2027 Through June 30, 2027</a>
+        """
+        self.assertEqual(health.edgar_closure_dates(html), {
+            '2025-12-24', '2025-12-25', '2025-12-26', '2026-12-24', '2026-12-25',
+            '2027-06-02', '2027-06-04'})
+
     def test_bls_year_timezone_and_provenance(self):
         html = ('<tr><td>Wednesday, January 13, 2027</td><td>08:30 AM</td>'
                 '<td><a>Consumer Price Index</a> for December 2026</td></tr>'
@@ -60,6 +83,31 @@ class CalendarTests(unittest.TestCase):
 
 
 class HealthTests(unittest.TestCase):
+    def test_form4_feeds_share_notice_lookup_and_keep_unconfirmed_gaps(self):
+        coverage = {'from': '2027-06-01', 'through': '2027-06-01', 'indexDates': ['2027-06-01'],
+                    'trackedIssuers': 1, 'indexedFilings': 2}
+        data = {'coverage': coverage, 'days': [{'date': '2027-06-01'}], 'transactions': [],
+                'sourceFilings': 2, 'verifiedFilings': 2}
+        scope = {key: health.DATASETS[key] for key in ('direct', 'archive')}
+        outcomes = {'form4_recent': 'success', 'form4_archive': 'success'}
+        now = health.moment('2027-06-03T12:00:00Z')
+        with patch.dict(health.DATASETS, scope, clear=True), \
+             patch.object(health, 'validate_output', return_value=data), \
+             patch('sec_form4_recent.edgar_getter') as getter:
+            getter.return_value.return_value = b'<a>EDGAR Will Be Closed June 2, 2027</a>'
+            good = health.make_report(now, {}, outcomes, check_notices=True)
+            getter.return_value.assert_called_once_with(health.EDGAR_NEWS)
+            self.assertTrue(all(row['status'] == 'ok' for row in good['datasets'].values()))
+            gap = health.make_report(now + timedelta(days=1), good, outcomes, check_notices=True)
+            for row in gap['datasets'].values():
+                self.assertEqual(row['status'], 'error')
+                self.assertIn('2027-06-03', row['issue'])
+            getter.return_value.side_effect = TimeoutError()
+            unknown = health.make_report(now, {}, outcomes, check_notices=True)
+            for row in unknown['datasets'].values():
+                self.assertEqual(row['status'], 'error')
+                self.assertIn('2027-06-02', row['issue'])
+
     def test_sec_only_run_after_close_checks_the_last_verified_market_session(self):
         # The Dec 15 SEC-only job ran after Monday's close, before the daily refresh.
         verified = health.moment('2026-12-14T09:18:56Z')
