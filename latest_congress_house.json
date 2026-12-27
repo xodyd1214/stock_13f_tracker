@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-25",
-  "ptrFrom": "2026-09-27",
+  "asOf": "2026-12-26",
+  "ptrFrom": "2026-09-28",
   "annualYear": 2025,
   "filings": [
     {
@@ -42452,16 +42452,6 @@
       "filed": "2026-09-30",
       "name": "Suzan K. DelBene",
       "district": "WA01",
-      "parsed": true,
-      "rows": []
-    },
-    {
-      "id": "20035528",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-27",
-      "name": "Max Miller",
-      "district": "OH07",
       "parsed": true,
       "rows": []
     },
