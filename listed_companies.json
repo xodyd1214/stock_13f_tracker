@@ -181,6 +181,12 @@
       "NYSE"
     ],
     [
+      1782303,
+      "Serapha Bio, Inc.",
+      "AATD",
+      "Nasdaq"
+    ],
+    [
       1993344,
       "Allied Gold Corp",
       "AAUC",
@@ -1864,12 +1870,6 @@
       1832466,
       "Alignment Healthcare, Inc.",
       "ALHC",
-      "Nasdaq"
-    ],
-    [
-      2026767,
-      "Goodvision AI Holding Ltd",
-      "ALIS",
       "Nasdaq"
     ],
     [
@@ -4207,12 +4207,6 @@
       "NYSE"
     ],
     [
-      1385818,
-      "AYTU BIOPHARMA, INC",
-      "AYTU",
-      "Nasdaq"
-    ],
-    [
       1866030,
       "A2Z CUST2MATE SOLUTIONS CORP.",
       "AZ",
@@ -4712,19 +4706,19 @@
     ],
     [
       2128045,
-      "Bleichroeder Acquisition Corp. III",
+      "Inflection Point Mach X Bleichroeder Corp.",
       "BCCQ",
       "Nasdaq"
     ],
     [
       2128045,
-      "Bleichroeder Acquisition Corp. III",
+      "Inflection Point Mach X Bleichroeder Corp.",
       "BCCQU",
       "Nasdaq"
     ],
     [
       2128045,
-      "Bleichroeder Acquisition Corp. III",
+      "Inflection Point Mach X Bleichroeder Corp.",
       "BCCQW",
       "Nasdaq"
     ],
@@ -5059,8 +5053,8 @@
       "Nasdaq"
     ],
     [
-      1533232,
-      "Brookfield Renewable Partners L.P.",
+      2154631,
+      "Brookfield Renewable Partners Inc.",
       "BEP",
       "NYSE"
     ],
@@ -5074,6 +5068,12 @@
       1791863,
       "Brookfield Renewable Corp",
       "BEPC",
+      "NYSE"
+    ],
+    [
+      1533232,
+      "Brookfield Renewable Partners L.P.",
+      "BEPF-PA",
       "NYSE"
     ],
     [
@@ -6314,7 +6314,7 @@
     ],
     [
       1782303,
-      "Boundless Bio, Inc.",
+      "Serapha Bio, Inc.",
       "BOLD",
       "Nasdaq"
     ],
@@ -12247,12 +12247,6 @@
       "Nasdaq"
     ],
     [
-      1853816,
-      "Dermata Therapeutics, Inc.",
-      "DRMA",
-      "Nasdaq"
-    ],
-    [
       1833756,
       "Leonardo DRS, Inc.",
       "DRS",
@@ -13468,6 +13462,12 @@
       1971828,
       "Energys Group Ltd",
       "ENGS",
+      "Nasdaq"
+    ],
+    [
+      1894954,
+      "Expion Energy, Inc.",
+      "ENGY",
       "Nasdaq"
     ],
     [
@@ -16409,12 +16409,6 @@
       "FULLER H B CO",
       "FUL",
       "NYSE"
-    ],
-    [
-      1680581,
-      "Fulcrum Therapeutics, Inc.",
-      "FULC",
-      "Nasdaq"
     ],
     [
       700564,
@@ -21235,12 +21229,6 @@
       "NYSE"
     ],
     [
-      2001557,
-      "Innventure, Inc.",
-      "INV",
-      "Nasdaq"
-    ],
-    [
       1080014,
       "Innoviva, Inc.",
       "INVA",
@@ -21439,6 +21427,24 @@
       "Nasdaq"
     ],
     [
+      1970622,
+      "USA Rare Earth, Inc.",
+      "IPXX",
+      "Nasdaq"
+    ],
+    [
+      2128045,
+      "Inflection Point Mach X Bleichroeder Corp.",
+      "IPXXU",
+      "Nasdaq"
+    ],
+    [
+      2128045,
+      "Inflection Point Mach X Bleichroeder Corp.",
+      "IPXXW",
+      "Nasdaq"
+    ],
+    [
       1722608,
       "iQIYI, Inc.",
       "IQ",
@@ -21502,12 +21508,6 @@
       1228627,
       "Opus Genetics, Inc.",
       "IRD",
-      "Nasdaq"
-    ],
-    [
-      1418819,
-      "Iridium Communications Inc.",
-      "IRDM",
       "Nasdaq"
     ],
     [
@@ -21827,12 +21827,6 @@
       "JACK IN THE BOX INC",
       "JACK",
       "Nasdaq"
-    ],
-    [
-      2039058,
-      "Jackson Acquisition Co II",
-      "JACS",
-      "NYSE"
     ],
     [
       2039273,
@@ -22575,12 +22569,6 @@
     [
       91576,
       "KEYCORP /NEW/",
-      "KEY-PI",
-      "NYSE"
-    ],
-    [
-      91576,
-      "KEYCORP /NEW/",
       "KEY-PJ",
       "NYSE"
     ],
@@ -23023,24 +23011,6 @@
       "NYSE"
     ],
     [
-      2082119,
-      "KRAKacquisition Corp",
-      "KRAQ",
-      "Nasdaq"
-    ],
-    [
-      2082119,
-      "KRAKacquisition Corp",
-      "KRAQU",
-      "Nasdaq"
-    ],
-    [
-      2082119,
-      "KRAKacquisition Corp",
-      "KRAQW",
-      "Nasdaq"
-    ],
-    [
       1025996,
       "KILROY REALTY CORP",
       "KRC",
@@ -23479,12 +23449,6 @@
       "NYSE"
     ],
     [
-      2007599,
-      "Robot Consulting Co., Ltd.",
-      "LAWR",
-      "Nasdaq"
-    ],
-    [
       1311370,
       "Lazard, Inc.",
       "LAZ",
@@ -23762,7 +23726,7 @@
     ],
     [
       1005286,
-      "LIFECORE BIOMEDICAL, INC. \\DE\\",
+      "LIFECORE BIOMEDICAL, INC. DE",
       "LFCR",
       "Nasdaq"
     ],
@@ -27139,6 +27103,12 @@
       "NYSE"
     ],
     [
+      1574235,
+      "Pulmatrix, Inc.",
+      "MTXL",
+      "Nasdaq"
+    ],
+    [
       15615,
       "MASTEC INC",
       "MTZ",
@@ -29557,12 +29527,6 @@
       "Nasdaq"
     ],
     [
-      1661059,
-      "Avere Therapeutics, Inc.",
-      "NXTC",
-      "Nasdaq"
-    ],
-    [
       1789192,
       "Nexentis Technologies Inc.",
       "NXTS",
@@ -29651,6 +29615,12 @@
       "Brookfield Oaktree Holdings, LLC",
       "OAK-PB",
       "NYSE"
+    ],
+    [
+      2118032,
+      "Oak Hill Bio Inc.",
+      "OAKH",
+      "Nasdaq"
     ],
     [
       2034313,
@@ -29983,12 +29953,6 @@
       "Nasdaq"
     ],
     [
-      1821825,
-      "Organon & Co.",
-      "OGN",
-      "NYSE"
-    ],
-    [
       1587732,
       "ONE Gas, Inc.",
       "OGS",
@@ -30134,7 +30098,7 @@
     ],
     [
       1005284,
-      "UNIVERSAL DISPLAY CORP PA",
+      "UNIVERSAL DISPLAY CORP \\PA\\",
       "OLED",
       "Nasdaq"
     ],
@@ -33980,7 +33944,7 @@
     ],
     [
       2118032,
-      "Research Alliance Corp III",
+      "Oak Hill Bio Inc.",
       "RACC",
       "Nasdaq"
     ],
@@ -35551,12 +35515,6 @@
       "Nasdaq"
     ],
     [
-      1628171,
-      "Revolution Medicines, Inc.",
-      "RVMDW",
-      "Nasdaq"
-    ],
-    [
       946563,
       "RETRACTABLE TECHNOLOGIES INC",
       "RVP",
@@ -35626,6 +35584,12 @@
       930236,
       "REDWOOD TRUST INC",
       "RWT-PA",
+      "NYSE"
+    ],
+    [
+      930236,
+      "REDWOOD TRUST INC",
+      "RWT-PB",
       "NYSE"
     ],
     [
@@ -35711,12 +35675,6 @@
       "Ryde Group Ltd",
       "RYDE",
       "NYSE"
-    ],
-    [
-      1873454,
-      "Ruanyun Edai Technology Inc.",
-      "RYET",
-      "Nasdaq"
     ],
     [
       1800637,
@@ -37376,7 +37334,7 @@
     ],
     [
       1684693,
-      "Sol-Gel Technologies Ltd.",
+      "Sol-Gel Therapeutics Ltd",
       "SLGL",
       "Nasdaq"
     ],
@@ -37478,7 +37436,7 @@
     ],
     [
       1680581,
-      "Fulcrum Therapeutics, Inc.",
+      "Fulcrum Slate Medicines, Inc.",
       "SLTE",
       "Nasdaq"
     ],
@@ -37817,12 +37775,6 @@
       "Senti Biosciences Holdings, Inc.",
       "SNTI",
       "Nasdaq"
-    ],
-    [
-      811830,
-      "Santander Holdings USA, Inc.",
-      "SNUS-PH",
-      "NYSE"
     ],
     [
       1417663,
@@ -39008,19 +38960,19 @@
     ],
     [
       2085659,
-      "Silicon Valley Acquisition Corp.",
+      "EigenQ Holdings, Inc",
       "SVAQ",
       "Nasdaq"
     ],
     [
       2085659,
-      "Silicon Valley Acquisition Corp.",
+      "EigenQ Holdings, Inc",
       "SVAQU",
       "Nasdaq"
     ],
     [
       2085659,
-      "Silicon Valley Acquisition Corp.",
+      "EigenQ Holdings, Inc",
       "SVAQW",
       "Nasdaq"
     ],
@@ -40414,12 +40366,6 @@
       2048951,
       "Teamshares Inc",
       "TMS",
-      "Nasdaq"
-    ],
-    [
-      2048951,
-      "Teamshares Inc",
-      "TMSWW",
       "Nasdaq"
     ],
     [
@@ -43840,12 +43786,6 @@
       1552198,
       "WhiteHorse Finance, Inc.",
       "WHF",
-      "Nasdaq"
-    ],
-    [
-      1552198,
-      "WhiteHorse Finance, Inc.",
-      "WHFCL",
       "Nasdaq"
     ],
     [

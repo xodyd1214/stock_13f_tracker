@@ -1,135 +1,135 @@
 {
   "AAPL": {
-    "price": 345.67,
+    "price": 343.76,
     "currency": "USD",
-    "marketTime": 1798135201,
+    "marketTime": 1798491601,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:35.988431+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:28.844410+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 345.6700134277344,
-    "closeDate": "2026-12-24",
-    "changePct": 0.95
+    "dailyClose": 343.760009765625,
+    "closeDate": "2026-12-28",
+    "changePct": -0.55
   },
   "AMZN": {
-    "price": 274.21,
+    "price": 274.04,
     "currency": "USD",
-    "marketTime": 1798135201,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:36.501400+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:29.269725+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 274.2099914550781,
-    "closeDate": "2026-12-24",
-    "changePct": 0.35
+    "dailyClose": 274.0400085449219,
+    "closeDate": "2026-12-28",
+    "changePct": -0.06
   },
   "AXP": {
-    "price": 306.66,
+    "price": 306.86,
     "currency": "USD",
-    "marketTime": 1798135300,
+    "marketTime": 1798491638,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:36.813223+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:29.564744+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 306.6600036621094,
-    "closeDate": "2026-12-24",
-    "changePct": 1.36
+    "dailyClose": 306.8599853515625,
+    "closeDate": "2026-12-28",
+    "changePct": 0.07
   },
   "BAC": {
-    "price": 47.45,
+    "price": 47.23,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:37.087928+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:29.804633+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 47.45000076293945,
-    "closeDate": "2026-12-24",
-    "changePct": 1.19
+    "dailyClose": 47.22999954223633,
+    "closeDate": "2026-12-28",
+    "changePct": -0.46
   },
   "CVX": {
-    "price": 209.73,
+    "price": 213.21,
     "currency": "USD",
-    "marketTime": 1798135357,
+    "marketTime": 1798491704,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:39.543104+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:31.833654+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 209.72999572753906,
-    "closeDate": "2026-12-24",
-    "changePct": 0.59
+    "dailyClose": 213.2100067138672,
+    "closeDate": "2026-12-28",
+    "changePct": 1.66
   },
   "GOOG": {
-    "price": 289.2,
+    "price": 285.76,
     "currency": "USD",
-    "marketTime": 1798135201,
+    "marketTime": 1798491601,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:41.192824+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:33.162048+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 289.20001220703125,
-    "closeDate": "2026-12-24",
-    "changePct": 1.3
+    "dailyClose": 285.760009765625,
+    "closeDate": "2026-12-28",
+    "changePct": -1.19
   },
   "GOOGL": {
-    "price": 292.91,
+    "price": 290.16,
     "currency": "USD",
-    "marketTime": 1798135201,
+    "marketTime": 1798491601,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:41.478852+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:33.374808+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 292.9100036621094,
-    "closeDate": "2026-12-24",
-    "changePct": 1.21
+    "dailyClose": 290.1600036621094,
+    "closeDate": "2026-12-28",
+    "changePct": -0.94
   },
   "KO": {
-    "price": 94.07,
+    "price": 94.86,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:43.413272+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:35.069108+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 94.06999969482422,
-    "closeDate": "2026-12-24",
-    "changePct": 0.51
+    "dailyClose": 94.86000061035156,
+    "closeDate": "2026-12-28",
+    "changePct": 0.84
   },
   "MSFT": {
-    "price": 466.63,
+    "price": 463.73,
     "currency": "USD",
-    "marketTime": 1798135201,
+    "marketTime": 1798491601,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:44.277633+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:36.748403+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 466.6300048828125,
-    "closeDate": "2026-12-24",
-    "changePct": 1.4
+    "dailyClose": 463.7300109863281,
+    "closeDate": "2026-12-28",
+    "changePct": -0.62
   },
   "NVDA": {
-    "price": 141.83,
+    "price": 141.85,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:45.057247+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:38.600937+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 141.8300018310547,
-    "closeDate": "2026-12-24",
-    "changePct": 0.72
+    "dailyClose": 141.85000610351562,
+    "closeDate": "2026-12-28",
+    "changePct": 0.01
   },
   "OXY": {
-    "price": 52.54,
+    "price": 53.06,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:45.320519+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:38.840571+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 52.540000915527344,
-    "closeDate": "2026-12-24",
-    "changePct": 1.17
+    "dailyClose": 53.060001373291016,
+    "closeDate": "2026-12-28",
+    "changePct": 0.99
   },
   "CRM": {
     "price": 256.0,
@@ -174,16 +174,16 @@
     "marketTime": 1787947202
   },
   "V": {
-    "price": 447.41,
+    "price": 447.08,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:48.077830+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:42.136226+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 447.4100036621094,
-    "closeDate": "2026-12-24",
-    "changePct": 1.51
+    "dailyClose": 447.0799865722656,
+    "closeDate": "2026-12-28",
+    "changePct": -0.07
   },
   "JNJ": {
     "price": 276.32,
@@ -195,16 +195,16 @@
     "source": "Yahoo Finance"
   },
   "SPY": {
-    "price": 740.23,
+    "price": 738.58,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:46.398562+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:39.729024+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 740.22998046875,
-    "closeDate": "2026-12-24",
-    "changePct": 0.79
+    "dailyClose": 738.5800170898438,
+    "closeDate": "2026-12-28",
+    "changePct": -0.22
   },
   "AVGO": {
     "price": 325.48,
@@ -225,28 +225,28 @@
     "source": "Yahoo Finance"
   },
   "IVV": {
-    "price": 742.88,
+    "price": 741.35,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:42.272284+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:34.059724+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 742.8800048828125,
-    "closeDate": "2026-12-24",
-    "changePct": 0.78
+    "dailyClose": 741.3499755859375,
+    "closeDate": "2026-12-28",
+    "changePct": -0.21
   },
   "TSLA": {
-    "price": 393.52,
+    "price": 385.83,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:46.958531+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:41.185344+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 393.5199890136719,
-    "closeDate": "2026-12-24",
-    "changePct": -0.13
+    "dailyClose": 385.8299865722656,
+    "closeDate": "2026-12-28",
+    "changePct": -1.95
   },
   "WMT": {
     "price": 129.17,
@@ -273,28 +273,28 @@
     "source": "Yahoo Finance"
   },
   "VOO": {
-    "price": 680.68,
+    "price": 679.22,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:48.401927+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:42.359002+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 680.6799926757812,
-    "closeDate": "2026-12-24",
-    "changePct": 0.78
+    "dailyClose": 679.219970703125,
+    "closeDate": "2026-12-28",
+    "changePct": -0.21
   },
   "MA": {
-    "price": 685.49,
+    "price": 682.01,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:43.700449+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:36.301662+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 685.489990234375,
-    "closeDate": "2026-12-24",
-    "changePct": 1.8
+    "dailyClose": 682.010009765625,
+    "closeDate": "2026-12-28",
+    "changePct": -0.51
   },
   "DIS": {
     "price": 118.95,
@@ -306,16 +306,16 @@
     "source": "Yahoo Finance"
   },
   "QQQ": {
-    "price": 680.84,
+    "price": 678.67,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:46.125680+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:39.491307+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 680.8400268554688,
-    "closeDate": "2026-12-24",
-    "changePct": 0.53
+    "dailyClose": 678.6699829101562,
+    "closeDate": "2026-12-28",
+    "changePct": -0.32
   },
   "TXN": {
     "price": 311.49,
@@ -336,16 +336,16 @@
     "source": "Yahoo Finance"
   },
   "AMD": {
-    "price": 481.1,
+    "price": 484.13,
     "currency": "USD",
-    "marketTime": 1798135201,
+    "marketTime": 1798491601,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:36.269793+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:29.059428+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 481.1000061035156,
-    "closeDate": "2026-12-24",
-    "changePct": -1.34
+    "dailyClose": 484.1300048828125,
+    "closeDate": "2026-12-28",
+    "changePct": 0.63
   },
   "PEP": {
     "price": 142.42,
@@ -366,16 +366,16 @@
     "source": "Yahoo Finance"
   },
   "TSM": {
-    "price": 348.11,
+    "price": 348.03,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:47.229291+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:41.415716+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 348.1099853515625,
-    "closeDate": "2026-12-24",
-    "changePct": -0.5
+    "dailyClose": 348.0299987792969,
+    "closeDate": "2026-12-28",
+    "changePct": -0.02
   },
   "MU": {
     "price": 795.23,
@@ -423,16 +423,16 @@
     "source": "Yahoo Finance"
   },
   "META": {
-    "price": 736.89,
+    "price": 729.11,
     "currency": "USD",
-    "marketTime": 1798135201,
+    "marketTime": 1798491601,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:44.004701+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:36.518450+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 736.8900146484375,
-    "closeDate": "2026-12-24",
-    "changePct": 0.91
+    "dailyClose": 729.1099853515625,
+    "closeDate": "2026-12-28",
+    "changePct": -1.06
   },
   "ORCL": {
     "price": 123.73,
@@ -444,16 +444,16 @@
     "source": "Yahoo Finance"
   },
   "JPM": {
-    "price": 311.5,
+    "price": 311.42,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:43.097897+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:34.785154+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 311.5,
-    "closeDate": "2026-12-24",
-    "changePct": 0.81
+    "dailyClose": 311.4200134277344,
+    "closeDate": "2026-12-28",
+    "changePct": -0.03
   },
   "COST": {
     "price": 1046.47,
@@ -639,16 +639,16 @@
     "source": "Yahoo Finance"
   },
   "GLD": {
-    "price": 332.44,
+    "price": 329.02,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:40.941378+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:32.949743+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 332.44000244140625,
-    "closeDate": "2026-12-24",
-    "changePct": 0.34
+    "dailyClose": 329.0199890136719,
+    "closeDate": "2026-12-28",
+    "changePct": -1.03
   },
   "CHTR": {
     "price": 153.62,
@@ -711,16 +711,16 @@
     "source": "Yahoo Finance"
   },
   "PLTR": {
-    "price": 208.16,
+    "price": 206.82,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:45.595552+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:39.050751+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 208.16000366210938,
-    "closeDate": "2026-12-24",
-    "changePct": 0.16
+    "dailyClose": 206.82000732421875,
+    "closeDate": "2026-12-28",
+    "changePct": -0.64
   },
   "AMAT": {
     "price": 369.4,
@@ -858,16 +858,16 @@
     "marketTime": 1787947200
   },
   "EEM": {
-    "price": 57.11,
+    "price": 56.77,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:40.102759+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:32.286799+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 57.11000061035156,
-    "closeDate": "2026-12-24",
-    "changePct": 0.3
+    "dailyClose": 56.77000045776367,
+    "closeDate": "2026-12-28",
+    "changePct": -0.6
   },
   "IJH": {
     "price": 74.59,
@@ -888,28 +888,28 @@
     "source": "Yahoo Finance"
   },
   "XLE": {
-    "price": 62.08,
+    "price": 62.3,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:49.291679+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:43.994604+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 62.08000183105469,
-    "closeDate": "2026-12-24",
-    "changePct": 0.88
+    "dailyClose": 62.29999923706055,
+    "closeDate": "2026-12-28",
+    "changePct": 0.35
   },
   "XLY": {
-    "price": 119.01,
+    "price": 118.51,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:51.563842+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:47.901661+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 119.01000213623047,
-    "closeDate": "2026-12-24",
-    "changePct": 0.52
+    "dailyClose": 118.51000213623047,
+    "closeDate": "2026-12-28",
+    "changePct": -0.42
   },
   "SLV": {
     "price": 47.16,
@@ -948,16 +948,16 @@
     "source": "Yahoo Finance"
   },
   "IWM": {
-    "price": 268.07,
+    "price": 267.21,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:42.558615+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:34.316167+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 268.07000732421875,
-    "closeDate": "2026-12-24",
-    "changePct": 0.49
+    "dailyClose": 267.2099914550781,
+    "closeDate": "2026-12-28",
+    "changePct": -0.32
   },
   "AGG": {
     "price": 96.38,
@@ -987,40 +987,40 @@
     "source": "Yahoo Finance"
   },
   "XLV": {
-    "price": 181.48,
+    "price": 181.35,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:51.237465+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:46.613223+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 181.47999572753906,
-    "closeDate": "2026-12-24",
-    "changePct": 0.96
+    "dailyClose": 181.35000610351562,
+    "closeDate": "2026-12-28",
+    "changePct": -0.07
   },
   "XLK": {
-    "price": 167.56,
+    "price": 167.34,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:50.149670+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:45.695786+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 167.55999755859375,
-    "closeDate": "2026-12-24",
-    "changePct": 0.45
+    "dailyClose": 167.33999633789062,
+    "closeDate": "2026-12-28",
+    "changePct": -0.13
   },
   "XLF": {
-    "price": 56.1,
+    "price": 55.98,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:49.573219+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:44.227896+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 56.099998474121094,
-    "closeDate": "2026-12-24",
-    "changePct": 1.04
+    "dailyClose": 55.97999954223633,
+    "closeDate": "2026-12-28",
+    "changePct": -0.21
   },
   "TCEHY": {
     "price": 52.36,
@@ -1032,16 +1032,16 @@
     "source": "Yahoo Finance"
   },
   "XYZ": {
-    "price": 74.35,
+    "price": 74.79,
     "currency": "USD",
-    "marketTime": 1798135294,
+    "marketTime": 1798491796,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:51.853281+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:48.114167+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 74.3499984741211,
-    "closeDate": "2026-12-24",
-    "changePct": 0.64
+    "dailyClose": 74.79000091552734,
+    "closeDate": "2026-12-28",
+    "changePct": 0.59
   },
   "ORLA": {
     "price": 9.44,
@@ -1116,16 +1116,16 @@
     "source": "Yahoo Finance"
   },
   "BRK.B": {
-    "price": 587.84,
+    "price": 589.19,
     "currency": "USD",
-    "marketTime": 1798135288,
+    "marketTime": 1798491830,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:38.322809+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:30.904107+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 587.8400268554688,
-    "closeDate": "2026-12-24",
-    "changePct": 0.41
+    "dailyClose": 589.1900024414062,
+    "closeDate": "2026-12-28",
+    "changePct": 0.23
   },
   "BN": {
     "price": 43.1,
@@ -1404,16 +1404,16 @@
     "source": "Yahoo Finance"
   },
   "BLK": {
-    "price": 1142.03,
+    "price": 1141.53,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:37.846480+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:30.472393+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 1142.030029296875,
-    "closeDate": "2026-12-24",
-    "changePct": 1.09
+    "dailyClose": 1141.530029296875,
+    "closeDate": "2026-12-28",
+    "changePct": -0.04
   },
   "LIN": {
     "price": 524.74,
@@ -1481,38 +1481,38 @@
   "XLI": {
     "price": 169.66,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:49.883405+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:45.457572+00:00",
     "source": "Yahoo Finance",
     "dailyClose": 169.66000366210938,
-    "closeDate": "2026-12-24",
-    "changePct": 0.65
+    "closeDate": "2026-12-28",
+    "changePct": 0.0
   },
   "XLU": {
-    "price": 43.69,
+    "price": 43.63,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:50.948520+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:46.382919+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 43.689998626708984,
-    "closeDate": "2026-12-24",
-    "changePct": 0.78
+    "dailyClose": 43.630001068115234,
+    "closeDate": "2026-12-28",
+    "changePct": -0.14
   },
   "XLC": {
-    "price": 118.03,
+    "price": 117.0,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:49.004242+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:43.768449+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 118.02999877929688,
-    "closeDate": "2026-12-24",
-    "changePct": 1.21
+    "dailyClose": 117.0,
+    "closeDate": "2026-12-28",
+    "changePct": -0.87
   },
   "IAU": {
     "price": 76.37,
@@ -1524,28 +1524,28 @@
     "source": "Yahoo Finance"
   },
   "XLB": {
-    "price": 49.73,
+    "price": 49.87,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:48.694636+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:43.600736+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 49.72999954223633,
-    "closeDate": "2026-12-24",
-    "changePct": 0.85
+    "dailyClose": 49.869998931884766,
+    "closeDate": "2026-12-28",
+    "changePct": 0.28
   },
   "XLRE": {
-    "price": 45.17,
+    "price": 45.18,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:50.682168+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:46.144480+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 45.16999816894531,
-    "closeDate": "2026-12-24",
-    "changePct": 1.19
+    "dailyClose": 45.18000030517578,
+    "closeDate": "2026-12-28",
+    "changePct": 0.02
   },
   "TLT": {
     "price": 81.76,
@@ -1557,231 +1557,231 @@
     "source": "Yahoo Finance"
   },
   "BAI": {
-    "price": 37.91,
+    "price": 37.88,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:37.335413+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:30.023755+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 37.90999984741211,
-    "closeDate": "2026-12-24",
-    "changePct": 0.48
+    "dailyClose": 37.880001068115234,
+    "closeDate": "2026-12-28",
+    "changePct": -0.08
   },
   "BGIN": {
-    "price": 6.64,
+    "price": 6.62,
     "currency": "USD",
-    "marketTime": 1798135201,
+    "marketTime": 1798491601,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:37.588517+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:30.244625+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 6.639999866485596,
-    "closeDate": "2026-12-24",
-    "changePct": -1.78
+    "dailyClose": 6.619999885559082,
+    "closeDate": "2026-12-28",
+    "changePct": -0.3
   },
   "BRK.A": {
-    "price": 882000.0,
+    "price": 884805.0,
     "currency": "USD",
-    "marketTime": 1798135209,
+    "marketTime": 1798491757,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:38.128899+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:30.686924+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 882000.0,
-    "closeDate": "2026-12-24",
-    "changePct": 0.33
+    "dailyClose": 884805.0,
+    "closeDate": "2026-12-28",
+    "changePct": 0.32
   },
   "CAC": {
-    "price": 53.88,
+    "price": 53.82,
     "currency": "USD",
-    "marketTime": 1798135201,
+    "marketTime": 1798491601,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:38.642491+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:31.134619+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 53.880001068115234,
-    "closeDate": "2026-12-24",
-    "changePct": 1.3
+    "dailyClose": 53.81999969482422,
+    "closeDate": "2026-12-28",
+    "changePct": -0.11
   },
   "CMG": {
-    "price": 37.17,
+    "price": 36.84,
     "currency": "USD",
-    "marketTime": 1798135270,
+    "marketTime": 1798491829,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:38.888758+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:31.349833+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 37.16999816894531,
-    "closeDate": "2026-12-24",
-    "changePct": 0.35
+    "dailyClose": 36.84000015258789,
+    "closeDate": "2026-12-28",
+    "changePct": -0.89
   },
   "CPT": {
-    "price": 101.76,
+    "price": 101.97,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:39.219465+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:31.583954+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 101.76000213623047,
-    "closeDate": "2026-12-24",
-    "changePct": 1.58
+    "dailyClose": 101.97000122070312,
+    "closeDate": "2026-12-28",
+    "changePct": 0.21
   },
   "DOX": {
     "price": 47.25,
     "currency": "USD",
-    "marketTime": 1798135201,
+    "marketTime": 1798491601,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:39.850852+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:32.054155+00:00",
     "source": "Yahoo Finance",
     "dailyClose": 47.25,
-    "closeDate": "2026-12-24",
-    "changePct": 1.35
+    "closeDate": "2026-12-28",
+    "changePct": 0.0
   },
   "EWY": {
-    "price": 126.69,
+    "price": 124.96,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:40.402435+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:32.517888+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 126.69000244140625,
-    "closeDate": "2026-12-24",
-    "changePct": -0.51
+    "dailyClose": 124.95999908447266,
+    "closeDate": "2026-12-28",
+    "changePct": -1.37
   },
   "GBIL": {
-    "price": 100.12,
+    "price": 100.13,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:40.695924+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:32.738839+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 100.12000274658203,
-    "closeDate": "2026-12-24",
-    "changePct": 0.04
+    "dailyClose": 100.12999725341797,
+    "closeDate": "2026-12-28",
+    "changePct": 0.01
   },
   "HLT": {
-    "price": 357.28,
+    "price": 358.35,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491601,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:41.726798+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:33.593688+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 357.2799987792969,
-    "closeDate": "2026-12-24",
-    "changePct": 1.52
+    "dailyClose": 358.3500061035156,
+    "closeDate": "2026-12-28",
+    "changePct": 0.3
   },
   "HRB": {
-    "price": 48.21,
+    "price": 47.46,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:42.020888+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:33.830903+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 48.209999084472656,
-    "closeDate": "2026-12-24",
-    "changePct": -0.56
+    "dailyClose": 47.459999084472656,
+    "closeDate": "2026-12-28",
+    "changePct": -1.56
   },
   "JOUT": {
-    "price": 25.94,
+    "price": 25.36,
     "currency": "USD",
-    "marketTime": 1798135201,
+    "marketTime": 1798491601,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:42.794479+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:34.543776+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 25.940000534057617,
-    "closeDate": "2026-12-24",
-    "changePct": 1.93
+    "dailyClose": 25.360000610351562,
+    "closeDate": "2026-12-28",
+    "changePct": -2.24
   },
   "NBH": {
-    "price": 8.79,
+    "price": 8.94,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:44.569558+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:38.032150+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 8.789999961853027,
-    "closeDate": "2026-12-24",
-    "changePct": 0.69
+    "dailyClose": 8.9399995803833,
+    "closeDate": "2026-12-28",
+    "changePct": 1.71
   },
   "NKE": {
-    "price": 33.29,
+    "price": 33.69,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:44.844517+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:38.271758+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 33.290000915527344,
-    "closeDate": "2026-12-24",
-    "changePct": 0.85
+    "dailyClose": 33.689998626708984,
+    "closeDate": "2026-12-28",
+    "changePct": 1.2
   },
   "PSBD": {
-    "price": 9.76,
+    "price": 9.31,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:45.871727+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:39.262104+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 9.760000228881836,
-    "closeDate": "2026-12-24",
-    "changePct": 1.67
+    "dailyClose": 9.3100004196167,
+    "closeDate": "2026-12-28",
+    "changePct": -0.75
   },
   "TCPC": {
-    "price": 4.16,
+    "price": 4.06,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:46.696468+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:40.970342+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 4.159999847412109,
-    "closeDate": "2026-12-24",
-    "changePct": 2.72
+    "dailyClose": 4.059999942779541,
+    "closeDate": "2026-12-28",
+    "changePct": -2.4
   },
   "TSQ": {
-    "price": 1.24,
+    "price": 1.19,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491603,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:47.507701+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:41.667765+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 1.2400000095367432,
-    "closeDate": "2026-12-24",
-    "changePct": -3.13
+    "dailyClose": 1.190000057220459,
+    "closeDate": "2026-12-28",
+    "changePct": -4.03
   },
   "TV": {
-    "price": 2.03,
+    "price": 1.95,
     "currency": "USD",
-    "marketTime": 1798135202,
+    "marketTime": 1798491602,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:47.791700+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:41.899501+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 2.0299999713897705,
-    "closeDate": "2026-12-24",
-    "changePct": 0.5
+    "dailyClose": 1.9500000476837158,
+    "closeDate": "2026-12-28",
+    "changePct": -3.94
   },
   "XLP": {
-    "price": 89.01,
+    "price": 89.29,
     "currency": "USD",
-    "marketTime": 1798135200,
+    "marketTime": 1798491600,
     "stale": false,
-    "validUntil": 1798491600,
-    "fetchedAt": "2026-12-28T00:28:50.405279+00:00",
+    "validUntil": 1798578000,
+    "fetchedAt": "2026-12-29T03:23:45.922448+00:00",
     "source": "Yahoo Finance",
-    "dailyClose": 89.01000213623047,
-    "closeDate": "2026-12-24",
-    "changePct": 0.72
+    "dailyClose": 89.29000091552734,
+    "closeDate": "2026-12-28",
+    "changePct": 0.31
   }
 }

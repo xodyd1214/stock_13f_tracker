@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "sourceFilings": 13173,
-  "verifiedFilings": 13173,
+  "sourceFilings": 13115,
+  "verifiedFilings": 13115,
   "coverage": {
     "from": "2026-11-24",
     "through": "2026-12-23",
-    "listedIssuers": 6026,
+    "listedIssuers": 6019,
     "markets": [
       "NYSE",
       "Nasdaq",
@@ -8057,8 +8057,8 @@
     },
     {
       "date": "2026-12-03",
-      "indexSha256": "ec3363487f23c76d89e7148958bad89163a092125d81829ccf11fa2b0122d9a2",
-      "filings": 1080,
+      "indexSha256": "97aa4e3587c31e894f82fada6f42550b55e094898890e8c3ee6d78f9bfab8fc2",
+      "filings": 1073,
       "purchases": [
         {
           "filingDate": "2026-12-03",
@@ -10008,8 +10008,8 @@
     },
     {
       "date": "2026-12-07",
-      "indexSha256": "548d1aeb43bb599bec0951c823ee943a547b1d1d8e4d017b665f0386ace19fa9",
-      "filings": 555,
+      "indexSha256": "ac5814d1cfc67e448c80734e4cbe762e1120d77d8019367fd70cdd706474b1b5",
+      "filings": 550,
       "purchases": [
         {
           "filingDate": "2026-12-07",
@@ -17472,8 +17472,8 @@
     },
     {
       "date": "2026-12-15",
-      "indexSha256": "24e6702fdedb12ec294178971ba1c25c8e0faac1285a4a8423df4df17e7509c2",
-      "filings": 714,
+      "indexSha256": "cfde318c780e6fdf7f4a4b323184429a472de045559ed87c22f755582672c96f",
+      "filings": 694,
       "purchases": [
         {
           "filingDate": "2026-12-15",
@@ -20883,8 +20883,8 @@
     },
     {
       "date": "2026-12-17",
-      "indexSha256": "156b4eef72d51a42eebb190737d926488019ca05c5ccda2626539e1c2411ddc5",
-      "filings": 1018,
+      "indexSha256": "04f260af109505902f184c9968ed852d1a1cfa91c472cb26bd85dfcfa413503f",
+      "filings": 1001,
       "purchases": [
         {
           "filingDate": "2026-12-17",
@@ -23195,8 +23195,8 @@
     },
     {
       "date": "2026-12-21",
-      "indexSha256": "ed7f1156a7eef560cda24ab47a90e9857032df6e9dbe139095bb723bed8b218c",
-      "filings": 637,
+      "indexSha256": "4e3d3e5c29802dadb3f450ab6754875855d24f85afc55632b5adbba769490f87",
+      "filings": 629,
       "purchases": [
         {
           "filingDate": "2026-12-21",
@@ -23895,8 +23895,8 @@
     },
     {
       "date": "2026-12-22",
-      "indexSha256": "7466677762ae61c4dd6c88bef5549a1e752f3a9f555e68363e52269ff87ebaca",
-      "filings": 574,
+      "indexSha256": "fdd448702531f1da25f8dc678643bdaa705e3cfeae1f9ef84b40de1c2e57e7f3",
+      "filings": 573,
       "purchases": [
         {
           "filingDate": "2026-12-22",
