@@ -1,8 +1,680 @@
 {
   "schemaVersion": 1,
-  "sourceFilings": 2368,
-  "verifiedFilings": 2368,
+  "sourceFilings": 2384,
+  "verifiedFilings": 2384,
   "transactions": [
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0000320187",
+      "ticker": "NKE",
+      "companyName": "NIKE, Inc.",
+      "securityTitle": "Class B Common Stock",
+      "insiderName": "Knight Travis A",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "J",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 4000000.0,
+      "price": 0.0,
+      "totalValue": 0.0,
+      "postShares": 6889704.0,
+      "accessionNumber": "0000320187-26-000228",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000228/0000320187-26-000228-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0000320187",
+      "ticker": "NKE",
+      "companyName": "NIKE, Inc.",
+      "securityTitle": "Class B Common Stock",
+      "insiderName": "Knight Travis A",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "J",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 4000000.0,
+      "price": 0.0,
+      "totalValue": 0.0,
+      "postShares": 2889704.0,
+      "accessionNumber": "0000320187-26-000228",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000228/0000320187-26-000228-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0000320187",
+      "ticker": "NKE",
+      "companyName": "NIKE, Inc.",
+      "securityTitle": "Class B Common Stock",
+      "insiderName": "Knight Travis A",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "J",
+      "ownership": "I",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 4000000.0,
+      "price": 0.0,
+      "totalValue": 0.0,
+      "postShares": 4000000.0,
+      "accessionNumber": "0000320187-26-000228",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000228/0000320187-26-000228-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001046179",
+      "ticker": "TSM",
+      "companyName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+      "securityTitle": "Common Shares (2330.TW)",
+      "insiderName": "Yuan Lipen",
+      "officerTitle": "VP",
+      "isOfficer": true,
+      "txTypeCode": "P",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 1000.0,
+      "price": 64.46,
+      "totalValue": 64460.0,
+      "postShares": 10000.0,
+      "accessionNumber": "0001046179-26-000886",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000886/0001046179-26-000886-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-22",
+      "issuerCik": "0000895421",
+      "ticker": "MS",
+      "companyName": "MORGAN STANLEY",
+      "securityTitle": "Common Stock",
+      "insiderName": "MITSUBISHI UFJ FINANCIAL GROUP INC",
+      "officerTitle": "10% 초과 보유자로 신고",
+      "isOfficer": false,
+      "txTypeCode": "D",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 2896417.0,
+      "price": 170.8837,
+      "totalValue": 494950453.7029,
+      "postShares": 371829439.0,
+      "accessionNumber": "0001193125-26-509125",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/895421/000119312526509125/0001193125-26-509125-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-22",
+      "issuerCik": "0001559720",
+      "ticker": "ABNB",
+      "companyName": "Airbnb, Inc.",
+      "securityTitle": "Class A Common Stock",
+      "insiderName": "Chesky Brian",
+      "officerTitle": "CEO and Chairman / 이사 / 10% 초과 보유자로 신고",
+      "isOfficer": true,
+      "txTypeCode": "C",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 184500.0,
+      "price": null,
+      "totalValue": null,
+      "postShares": 10547723.0,
+      "accessionNumber": "0001193125-26-510961",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526510961/0001193125-26-510961-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-22",
+      "issuerCik": "0001559720",
+      "ticker": "ABNB",
+      "companyName": "Airbnb, Inc.",
+      "securityTitle": "Class A Common Stock",
+      "insiderName": "Chesky Brian",
+      "officerTitle": "CEO and Chairman / 이사 / 10% 초과 보유자로 신고",
+      "isOfficer": true,
+      "txTypeCode": "G",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 184500.0,
+      "price": 0.0,
+      "totalValue": 0.0,
+      "postShares": 10363223.0,
+      "accessionNumber": "0001193125-26-510961",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1559720/000119312526510961/0001193125-26-510961-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-22",
+      "issuerCik": "0001045810",
+      "ticker": "NVDA",
+      "companyName": "NVIDIA CORP",
+      "securityTitle": "Common Stock",
+      "insiderName": "HUANG JEN HSUN",
+      "officerTitle": "President and CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "G",
+      "ownership": "I",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 933000.0,
+      "price": 0.0,
+      "totalValue": 0.0,
+      "postShares": 500655849.0,
+      "accessionNumber": "0001197649-26-000017",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/0001197649-26-000017-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001045810",
+      "ticker": "NVDA",
+      "companyName": "NVIDIA CORP",
+      "securityTitle": "Common Stock",
+      "insiderName": "HUDSON DAWN E",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "G",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 35000.0,
+      "price": 0.0,
+      "totalValue": 0.0,
+      "postShares": 335098.0,
+      "accessionNumber": "0001219888-26-000004",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/0001219888-26-000004-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-24",
+      "issuerCik": "0000896878",
+      "ticker": "INTU",
+      "companyName": "INTUIT INC.",
+      "securityTitle": "Common Stock",
+      "insiderName": "Aujla Sandeep",
+      "officerTitle": "EVP and CFO",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 1247.0,
+      "price": 281.4823,
+      "totalValue": 351008.4281,
+      "postShares": 5974.0806,
+      "accessionNumber": "0001628280-26-081334",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/896878/000162828026081334/0001628280-26-081334-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-24",
+      "issuerCik": "0000896878",
+      "ticker": "INTU",
+      "companyName": "INTUIT INC.",
+      "securityTitle": "Common Stock",
+      "insiderName": "Aujla Sandeep",
+      "officerTitle": "EVP and CFO",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 2222.0,
+      "price": 282.9613,
+      "totalValue": 628740.0086,
+      "postShares": 3752.0806,
+      "accessionNumber": "0001628280-26-081334",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/896878/000162828026081334/0001628280-26-081334-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-24",
+      "issuerCik": "0000896878",
+      "ticker": "INTU",
+      "companyName": "INTUIT INC.",
+      "securityTitle": "Common Stock",
+      "insiderName": "Aujla Sandeep",
+      "officerTitle": "EVP and CFO",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 3023.0,
+      "price": 283.6888,
+      "totalValue": 857591.2424,
+      "postShares": 729.0806,
+      "accessionNumber": "0001628280-26-081334",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/896878/000162828026081334/0001628280-26-081334-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-24",
+      "issuerCik": "0000896878",
+      "ticker": "INTU",
+      "companyName": "INTUIT INC.",
+      "securityTitle": "Common Stock",
+      "insiderName": "Aujla Sandeep",
+      "officerTitle": "EVP and CFO",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 493.547,
+      "price": 284.7812,
+      "totalValue": 140552.9069164,
+      "postShares": 235.5336,
+      "accessionNumber": "0001628280-26-081334",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/896878/000162828026081334/0001628280-26-081334-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A common stock",
+      "insiderName": "Kurtz George",
+      "officerTitle": "PRESIDENT AND CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 563.0,
+      "price": 252.62,
+      "totalValue": 142225.06,
+      "postShares": 6877809.0,
+      "accessionNumber": "0001778564-26-000241",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/0001778564-26-000241-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A common stock",
+      "insiderName": "Kurtz George",
+      "officerTitle": "PRESIDENT AND CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 837.0,
+      "price": 254.08,
+      "totalValue": 212664.96,
+      "postShares": 6876972.0,
+      "accessionNumber": "0001778564-26-000241",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/0001778564-26-000241-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A common stock",
+      "insiderName": "Kurtz George",
+      "officerTitle": "PRESIDENT AND CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 1397.0,
+      "price": 255.03,
+      "totalValue": 356276.91,
+      "postShares": 6875575.0,
+      "accessionNumber": "0001778564-26-000241",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/0001778564-26-000241-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A common stock",
+      "insiderName": "Kurtz George",
+      "officerTitle": "PRESIDENT AND CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 4432.0,
+      "price": 256.11,
+      "totalValue": 1135079.52,
+      "postShares": 6871143.0,
+      "accessionNumber": "0001778564-26-000241",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/0001778564-26-000241-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A common stock",
+      "insiderName": "Kurtz George",
+      "officerTitle": "PRESIDENT AND CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 2471.0,
+      "price": 256.75,
+      "totalValue": 634429.25,
+      "postShares": 6868672.0,
+      "accessionNumber": "0001778564-26-000241",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/0001778564-26-000241-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A common stock",
+      "insiderName": "Kurtz George",
+      "officerTitle": "PRESIDENT AND CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 300.0,
+      "price": 257.67,
+      "totalValue": 77301.0,
+      "postShares": 6868372.0,
+      "accessionNumber": "0001778564-26-000241",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/0001778564-26-000241-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-24",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A common stock",
+      "insiderName": "Kurtz George",
+      "officerTitle": "PRESIDENT AND CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 3147.0,
+      "price": 259.16,
+      "totalValue": 815576.52,
+      "postShares": 6865225.0,
+      "accessionNumber": "0001778564-26-000241",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/0001778564-26-000241-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-24",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A common stock",
+      "insiderName": "Kurtz George",
+      "officerTitle": "PRESIDENT AND CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 2751.0,
+      "price": 260.03,
+      "totalValue": 715342.53,
+      "postShares": 6862474.0,
+      "accessionNumber": "0001778564-26-000241",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/0001778564-26-000241-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-24",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A common stock",
+      "insiderName": "Kurtz George",
+      "officerTitle": "PRESIDENT AND CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 3157.0,
+      "price": 260.9,
+      "totalValue": 823661.3,
+      "postShares": 6859317.0,
+      "accessionNumber": "0001778564-26-000241",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/0001778564-26-000241-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-24",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A common stock",
+      "insiderName": "Kurtz George",
+      "officerTitle": "PRESIDENT AND CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 840.0,
+      "price": 261.87,
+      "totalValue": 219970.8,
+      "postShares": 6858477.0,
+      "accessionNumber": "0001778564-26-000241",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/0001778564-26-000241-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-24",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A common stock",
+      "insiderName": "Kurtz George",
+      "officerTitle": "PRESIDENT AND CEO / 이사",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 105.0,
+      "price": 262.64,
+      "totalValue": 27577.2,
+      "postShares": 6858372.0,
+      "accessionNumber": "0001778564-26-000241",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/0001778564-26-000241-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-24",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A common stock",
+      "insiderName": "Podbere Burt W.",
+      "officerTitle": "CHIEF FINANCIAL OFFICER",
+      "isOfficer": true,
+      "txTypeCode": "G",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 20000.0,
+      "price": 0.0,
+      "totalValue": 0.0,
+      "postShares": 281484.0,
+      "accessionNumber": "0001778610-26-000033",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000033/0001778610-26-000033-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A Common Stock",
+      "insiderName": "Saha Anurag",
+      "officerTitle": "CHIEF ACCOUNTING OFFICER",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 600.0,
+      "price": 251.57,
+      "totalValue": 150942.0,
+      "postShares": 174441.0,
+      "accessionNumber": "0001921602-26-000016",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000016/0001921602-26-000016-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A Common Stock",
+      "insiderName": "Saha Anurag",
+      "officerTitle": "CHIEF ACCOUNTING OFFICER",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 2784.0,
+      "price": 252.73,
+      "totalValue": 703600.32,
+      "postShares": 171657.0,
+      "accessionNumber": "0001921602-26-000016",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000016/0001921602-26-000016-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A Common Stock",
+      "insiderName": "Saha Anurag",
+      "officerTitle": "CHIEF ACCOUNTING OFFICER",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 908.0,
+      "price": 253.5,
+      "totalValue": 230178.0,
+      "postShares": 170749.0,
+      "accessionNumber": "0001921602-26-000016",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000016/0001921602-26-000016-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001535527",
+      "ticker": "CRWD",
+      "companyName": "CrowdStrike Holdings, Inc.",
+      "securityTitle": "Class A Common Stock",
+      "insiderName": "Saha Anurag",
+      "officerTitle": "CHIEF ACCOUNTING OFFICER",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 1806.0,
+      "price": 254.45,
+      "totalValue": 459536.7,
+      "postShares": 168943.0,
+      "accessionNumber": "0001921602-26-000016",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000016/0001921602-26-000016-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-24",
+      "issuerCik": "0001640147",
+      "ticker": "SNOW",
+      "companyName": "Snowflake Inc.",
+      "securityTitle": "Common Stock",
+      "insiderName": "Ho Emily",
+      "officerTitle": "Chief Accounting Officer",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 4616.0,
+      "price": 296.202,
+      "totalValue": 1367268.432,
+      "postShares": 30666.0,
+      "accessionNumber": "0002012024-26-000013",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1640147/000201202426000013/0002012024-26-000013-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-24",
+      "issuerCik": "0001640147",
+      "ticker": "SNOW",
+      "companyName": "Snowflake Inc.",
+      "securityTitle": "Common Stock",
+      "insiderName": "Raghunathan Vivek",
+      "officerTitle": "SVP, Engineering",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 5600.0,
+      "price": 294.08,
+      "totalValue": 1646848.0,
+      "postShares": 210189.0,
+      "accessionNumber": "0002038740-26-000015",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1640147/000203874026000015/0002038740-26-000015-index.htm"
+    },
+    {
+      "filingDate": "2026-12-28",
+      "transDate": "2026-12-23",
+      "issuerCik": "0001640147",
+      "ticker": "SNOW",
+      "companyName": "Snowflake Inc.",
+      "securityTitle": "Common Stock",
+      "insiderName": "Beaulier Jonathan Mead",
+      "officerTitle": "Chief Revenue Officer",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": "weightedAverage",
+      "shares": 16797.0,
+      "price": 293.033,
+      "totalValue": 4922075.301,
+      "postShares": 185408.0,
+      "accessionNumber": "0002127025-26-000011",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1640147/000212702526000011/0002127025-26-000011-index.htm"
+    },
     {
       "filingDate": "2026-12-23",
       "transDate": "2026-12-22",
@@ -148560,7 +149232,7 @@
   ],
   "coverage": {
     "from": "2026-11-03",
-    "through": "2026-12-23",
+    "through": "2026-12-28",
     "trackedIssuers": 104,
     "issuerCiks": [
       "1001250",
@@ -148668,7 +149340,7 @@
       "97476",
       "97745"
     ],
-    "indexedFilings": 1241,
+    "indexedFilings": 1257,
     "indexDates": [
       "2026-11-03",
       "2026-11-04",
@@ -148704,7 +149376,8 @@
       "2026-12-18",
       "2026-12-21",
       "2026-12-22",
-      "2026-12-23"
+      "2026-12-23",
+      "2026-12-28"
     ]
   },
   "filings": {
@@ -149835,6 +150508,14 @@
         "320187"
       ],
       "rows": 1
+    },
+    "0000320187-26-000228": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "320187"
+      ],
+      "rows": 3
     },
     "0000354950-26-000187": {
       "form": "4",
@@ -152028,6 +152709,14 @@
       ],
       "rows": 1
     },
+    "0001046179-26-000886": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "1046179"
+      ],
+      "rows": 1
+    },
     "0001048911-26-000144": {
       "form": "4",
       "filed": "2026-11-03",
@@ -152539,6 +153228,30 @@
         "1318605"
       ],
       "rows": 1
+    },
+    "0001104659-26-140909": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "18230"
+      ],
+      "rows": 0
+    },
+    "0001104659-26-140911": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "18230"
+      ],
+      "rows": 0
+    },
+    "0001104659-26-140912": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "18230"
+      ],
+      "rows": 0
     },
     "0001108524-26-000235": {
       "form": "4",
@@ -153444,6 +154157,22 @@
       ],
       "rows": 0
     },
+    "0001193125-26-509125": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "895421"
+      ],
+      "rows": 1
+    },
+    "0001193125-26-510961": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "1559720"
+      ],
+      "rows": 2
+    },
     "0001195358-26-000002": {
       "form": "4",
       "filed": "2026-12-09",
@@ -153471,6 +154200,14 @@
     "0001197647-26-000015": {
       "form": "4",
       "filed": "2026-12-04",
+      "ciks": [
+        "1045810"
+      ],
+      "rows": 1
+    },
+    "0001197649-26-000017": {
+      "form": "4",
+      "filed": "2026-12-28",
       "ciks": [
         "1045810"
       ],
@@ -153627,6 +154364,14 @@
         "1327567"
       ],
       "rows": 13
+    },
+    "0001219888-26-000004": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "1045810"
+      ],
+      "rows": 1
     },
     "0001220632-26-000008": {
       "form": "4",
@@ -155948,6 +156693,14 @@
       ],
       "rows": 3
     },
+    "0001628280-26-081334": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "896878"
+      ],
+      "rows": 4
+    },
     "0001629885-26-000008": {
       "form": "4",
       "filed": "2026-11-16",
@@ -156748,6 +157501,14 @@
       ],
       "rows": 16
     },
+    "0001778564-26-000241": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "1535527"
+      ],
+      "rows": 11
+    },
     "0001778610-26-000026": {
       "form": "4",
       "filed": "2026-11-04",
@@ -156771,6 +157532,14 @@
         "1535527"
       ],
       "rows": 4
+    },
+    "0001778610-26-000033": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "1535527"
+      ],
+      "rows": 1
     },
     "0001779515-26-000002": {
       "form": "4",
@@ -157476,6 +158245,14 @@
       ],
       "rows": 1
     },
+    "0001921602-26-000016": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "1535527"
+      ],
+      "rows": 4
+    },
     "0001921955-26-000016": {
       "form": "4",
       "filed": "2026-11-20",
@@ -157940,6 +158717,14 @@
       ],
       "rows": 2
     },
+    "0002012024-26-000013": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "1640147"
+      ],
+      "rows": 1
+    },
     "0002012383-26-003982": {
       "form": "4",
       "filed": "2026-11-12",
@@ -158035,6 +158820,14 @@
         "1640147"
       ],
       "rows": 2
+    },
+    "0002038740-26-000015": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "1640147"
+      ],
+      "rows": 1
     },
     "0002043764-26-000009": {
       "form": "4",
@@ -158491,6 +159284,14 @@
         "1640147"
       ],
       "rows": 2
+    },
+    "0002127025-26-000011": {
+      "form": "4",
+      "filed": "2026-12-28",
+      "ciks": [
+        "1640147"
+      ],
+      "rows": 1
     },
     "0002128025-26-000015": {
       "form": "4",
