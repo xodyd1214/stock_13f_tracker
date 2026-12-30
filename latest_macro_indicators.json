@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-12-29T03:23:48Z",
-  "collectedAt": "2026-12-29T03:23:48Z",
+  "lastUpdated": "2026-12-30T01:46:32Z",
+  "collectedAt": "2026-12-30T01:46:32Z",
   "status": "success",
   "fedRate": {
     "targetRange": "4.00% ~ 4.25%",
@@ -9,8 +9,8 @@
     "targetUpper": 4.25,
     "effr": "4.14%",
     "sofr": "4.22%",
-    "effectiveDate": "2026-12-24",
-    "sofrEffectiveDate": "2026-12-24"
+    "effectiveDate": "2026-12-28",
+    "sofrEffectiveDate": "2026-12-28"
   },
   "labor": {
     "unemploymentRate": "4.0%",
@@ -26,48 +26,48 @@
   },
   "treasury": {
     "yield10Y": {
-      "val": 5.04,
-      "change": 0.16,
+      "val": 5.06,
+      "change": 0.56,
       "label": "10년물 국채 금리",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     "yield13W": {
-      "val": 4.31,
-      "change": -0.46,
+      "val": 4.33,
+      "change": 0.35,
       "label": "3개월물 국채 수익률 지표",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     "yield5Y": {
-      "val": 4.87,
-      "change": 0.16,
+      "val": 4.9,
+      "change": 0.53,
       "label": "5년물 국채 금리",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     },
     "spread10Y_13W": {
       "spread": 0.73,
       "inverted": false,
       "desc": "10년물 수익률이 3개월물 이상",
-      "asOf": "2026-12-28"
+      "asOf": "2026-12-29"
     }
   },
   "commoditiesAndFx": {
     "dxy": {
-      "val": 106.45,
-      "change": 0.05,
+      "val": 106.81,
+      "change": 0.01,
       "label": "달러 인덱스 (DXY)",
-      "asOf": "2026-12-29"
+      "asOf": "2026-12-30"
     },
     "wtiOil": {
-      "val": 80.8,
-      "change": 1.14,
+      "val": 78.54,
+      "change": -0.49,
       "label": "WTI 원유 선물 ($)",
-      "asOf": "2026-12-29"
+      "asOf": "2026-12-30"
     },
     "gold": {
-      "val": 3622.3,
-      "change": 0.53,
+      "val": 3562.0,
+      "change": -0.06,
       "label": "금 선물 ($)",
-      "asOf": "2026-12-29"
+      "asOf": "2026-12-30"
     }
   },
   "calendar": [
@@ -2374,6 +2374,13 @@
         "y5y": 4.87,
         "y10y": 5.04,
         "spread": 0.73
+      },
+      {
+        "date": "2026-12-29",
+        "y3m": 4.32,
+        "y5y": 4.9,
+        "y10y": 5.06,
+        "spread": 0.74
       }
     ],
     "policyMonthly": [
@@ -2516,11 +2523,11 @@
       "url": "https://markets.newyorkfed.org/api/rates/all/latest.json",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-24",
-      "ageDays": 5,
+      "asOf": "2026-12-28",
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-29T03:23:48Z",
-      "lastSuccessAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
+      "lastSuccessAt": "2026-12-30T01:46:32Z",
       "error": null
     },
     "blsInflation": {
@@ -2528,10 +2535,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11",
-      "ageDays": 58,
+      "ageDays": 59,
       "maxAgeDays": 75,
-      "checkedAt": "2026-12-29T03:23:48Z",
-      "lastSuccessAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
+      "lastSuccessAt": "2026-12-30T01:46:32Z",
       "error": null
     },
     "blsLabor": {
@@ -2539,10 +2546,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11",
-      "ageDays": 58,
+      "ageDays": 59,
       "maxAgeDays": 75,
-      "checkedAt": "2026-12-29T03:23:48Z",
-      "lastSuccessAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
+      "lastSuccessAt": "2026-12-30T01:46:32Z",
       "error": null
     },
     "policyMonthly": {
@@ -2550,98 +2557,98 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11",
-      "ageDays": 58,
+      "ageDays": 59,
       "maxAgeDays": 75,
-      "checkedAt": "2026-12-29T03:23:48Z",
-      "lastSuccessAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
+      "lastSuccessAt": "2026-12-30T01:46:32Z",
       "error": null
     },
     "yield10Y": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?range=1d&interval=1d",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "ageDays": 1,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-29T03:23:48Z",
-      "lastSuccessAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
+      "lastSuccessAt": "2026-12-30T01:46:32Z",
       "error": null
     },
     "yield13W": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIRX?range=1d&interval=1d",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "ageDays": 1,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-29T03:23:48Z",
-      "lastSuccessAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
+      "lastSuccessAt": "2026-12-30T01:46:32Z",
       "error": null
     },
     "yield5Y": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EFVX?range=1d&interval=1d",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "ageDays": 1,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-29T03:23:48Z",
-      "lastSuccessAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
+      "lastSuccessAt": "2026-12-30T01:46:32Z",
       "error": null
     },
     "dxy": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1d&interval=1d",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-29T03:23:48Z",
-      "lastSuccessAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
+      "lastSuccessAt": "2026-12-30T01:46:32Z",
       "error": null
     },
     "wtiOil": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=1d&interval=1d",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-29T03:23:48Z",
-      "lastSuccessAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
+      "lastSuccessAt": "2026-12-30T01:46:32Z",
       "error": null
     },
     "gold": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?range=1d&interval=1d",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-29T03:23:48Z",
-      "lastSuccessAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
+      "lastSuccessAt": "2026-12-30T01:46:32Z",
       "error": null
     },
     "treasuryDaily": {
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "ageDays": 1,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-29T03:23:48Z",
-      "lastSuccessAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
+      "lastSuccessAt": "2026-12-30T01:46:32Z",
       "error": null
     },
     "calendarFomc": {
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-29T03:23:48Z",
-      "lastSuccessAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
+      "lastSuccessAt": "2026-12-30T01:46:32Z",
       "error": null
     },
     "calendarCpi": {
@@ -2651,7 +2658,7 @@
       "asOf": "2026-12-12",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
       "lastSuccessAt": "2026-12-12T20:57:53Z",
       "error": null,
       "retainedMonths": [
@@ -2676,7 +2683,7 @@
       "asOf": "2026-12-12",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2026-12-29T03:23:48Z",
+      "checkedAt": "2026-12-30T01:46:32Z",
       "lastSuccessAt": "2026-12-12T20:57:53Z",
       "error": null,
       "retainedMonths": [
@@ -2738,13 +2745,13 @@
     },
     "yieldCurve": {
       "currentSpread": 0.73,
-      "yield10Y": 5.04,
-      "yield13W": 4.31,
+      "yield10Y": 5.06,
+      "yield13W": 4.33,
       "recessionThreshold": null,
       "status": "10년물 수익률이 3개월물 이상"
     },
     "cashRiskFree": {
-      "rate": 4.31,
+      "rate": 4.33,
       "sp500Dividend": null,
       "spreadToEquity": null,
       "desc": "3개월물 국채 수익률 지표 (확정 투자수익률 아님)"

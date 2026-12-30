@@ -2227,6 +2227,12 @@
       "Nasdaq"
     ],
     [
+      1785530,
+      "Werewolf Therapeutics, Inc.",
+      "AMBX",
+      "Nasdaq"
+    ],
+    [
       1411579,
       "AMC ENTERTAINMENT HOLDINGS, INC.",
       "AMC",
@@ -2390,7 +2396,7 @@
     ],
     [
       897448,
-      "AMARIN CORP PLCUK",
+      "AMARIN CORP PLC\\UK",
       "AMRN",
       "Nasdaq"
     ],
@@ -3776,7 +3782,7 @@
     ],
     [
       1948443,
-      "Atlas Trinity Tech Co., Ltd.",
+      "Atlas Trinity Tech Ltd",
       "ATTT",
       "Nasdaq"
     ],
@@ -13153,6 +13159,18 @@
       "NYSE"
     ],
     [
+      2085659,
+      "EigenQ Holdings, Inc",
+      "EIGQ",
+      "Nasdaq"
+    ],
+    [
+      2085659,
+      "EigenQ Holdings, Inc",
+      "EIGQW",
+      "Nasdaq"
+    ],
+    [
       1896036,
       "Eagle Point Institutional Income Fund",
       "EIIA",
@@ -17698,6 +17716,12 @@
       1799788,
       "Greenwich LifeSciences, Inc.",
       "GLSI",
+      "Nasdaq"
+    ],
+    [
+      1938338,
+      "GlobalTech Corp",
+      "GLTK",
       "Nasdaq"
     ],
     [
@@ -40756,12 +40780,6 @@
       1075124,
       "THOMSON REUTERS CORP /CAN/",
       "TRI",
-      "Nasdaq"
-    ],
-    [
-      888721,
-      "TRINITY BIOTECH PLC",
-      "TRIB",
       "Nasdaq"
     ],
     [

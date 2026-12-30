@@ -1,9 +1,40 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-28",
-  "ptrFrom": "2026-09-30",
+  "asOf": "2026-12-29",
+  "ptrFrom": "2026-10-01",
   "annualYear": 2025,
   "filings": [
+    {
+      "id": "20038113",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-28",
+      "name": "David J. Taylor",
+      "district": "OH02",
+      "parsed": true,
+      "rows": [
+        {
+          "asset": "Marathon Petroleum Corporation Common Stock",
+          "ticker": "MPC",
+          "assetType": "ST",
+          "owner": "",
+          "value": "$1,001 - $15,000",
+          "traded": "2026-12-21",
+          "action": "P",
+          "status": "New"
+        }
+      ]
+    },
+    {
+      "id": "20038077",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-28",
+      "name": "Suzan K. DelBene",
+      "district": "WA01",
+      "parsed": true,
+      "rows": []
+    },
     {
       "id": "20038106",
       "kind": "ptr",
@@ -42444,16 +42475,6 @@
           "status": "New"
         }
       ]
-    },
-    {
-      "id": "20035498",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-09-30",
-      "name": "Suzan K. DelBene",
-      "district": "WA01",
-      "parsed": true,
-      "rows": []
     },
     {
       "id": "10078175",
