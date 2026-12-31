@@ -1,5 +1,20 @@
 [
   {
+    "filingDate": "2026-12-29",
+    "formType": "SCHEDULE 13D/A",
+    "isActivist": true,
+    "investorName": "ICAHN CARL C",
+    "fundName": "Carl Icahn",
+    "cik": "0000921669",
+    "issuerCik": "0000813762",
+    "targetCompany": "Icahn Enterprises L.P.",
+    "percentOwned": 88.92,
+    "cusip": "451100101",
+    "accessionNumber": "0001539497-26-003432",
+    "docUrl": "https://www.sec.gov/Archives/edgar/data/921669/000153949726003432/xslSCHEDULE_13D_X02/primary_doc.xml",
+    "targetTicker": "IEP"
+  },
+  {
     "filingDate": "2026-12-21",
     "formType": "SCHEDULE 13D/A",
     "isActivist": true,

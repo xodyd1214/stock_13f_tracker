@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-30T14:37:58Z",
+  "checkedAt": "2026-12-31T01:36:20Z",
   "datasets": {
     "form13f": {
       "asOf": "2026-09-30",
@@ -12,7 +12,7 @@
         "2026-09-30": 41
       },
       "name": "Form 13F",
-      "lastSuccessAt": "2026-12-30T14:37:58Z"
+      "lastSuccessAt": "2026-12-31T01:36:20Z"
     },
     "direct": {
       "asOf": "2026-12-28",
@@ -32,19 +32,19 @@
     },
     "listings": {
       "asOf": "2026-12-28",
-      "detail": "6,019개 기업 · 7,596종목",
+      "detail": "6,021개 기업 · 7,600종목",
       "issue": "",
       "status": "ok",
       "name": "미국 상장 종목",
-      "lastSuccessAt": "2026-12-30T14:37:58Z"
+      "lastSuccessAt": "2026-12-31T01:36:20Z"
     },
     "13D": {
-      "asOf": "2026-12-21",
-      "detail": "12개 그룹 · 92건 검증",
+      "asOf": "2026-12-29",
+      "detail": "12개 그룹 · 93건 검증",
       "issue": "",
       "status": "ok",
       "name": "Schedule 13D",
-      "lastSuccessAt": "2026-12-30T01:54:29Z"
+      "lastSuccessAt": "2026-12-31T01:36:20Z"
     },
     "13G": {
       "asOf": "2026-11-16",
@@ -52,15 +52,15 @@
       "issue": "",
       "status": "ok",
       "name": "Schedule 13G",
-      "lastSuccessAt": "2026-12-30T01:54:29Z"
+      "lastSuccessAt": "2026-12-31T01:36:20Z"
     },
     "ptr": {
-      "asOf": "2026-12-29",
-      "detail": "원문 130건 · 일부 판독 4건 · 미확정 5건",
+      "asOf": "2026-12-30",
+      "detail": "원문 125건 · 일부 판독 4건 · 미확정 5건",
       "issue": "",
       "status": "partial",
       "name": "미국 하원 · 매매",
-      "lastSuccessAt": "2026-12-30T01:54:29Z"
+      "lastSuccessAt": "2026-12-31T01:36:20Z"
     },
     "annual": {
       "asOf": "2025년분",
@@ -68,18 +68,18 @@
       "issue": "",
       "status": "partial",
       "name": "미국 하원 · 연례 보유",
-      "lastSuccessAt": "2026-12-30T01:54:29Z"
+      "lastSuccessAt": "2026-12-31T01:36:20Z"
     },
     "prices": {
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "detail": "58/58종목 · 미국 거래일 기준",
       "issue": "",
       "status": "ok",
       "name": "미국 주식 시세",
-      "lastSuccessAt": "2026-12-30T01:54:29Z"
+      "lastSuccessAt": "2026-12-31T01:36:20Z"
     },
     "company": {
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "detail": "1/60종목 기준일 확인 · RSI 1 · PER 0 · ETF 0 · 적자 0 · 실적 미확인 1",
       "issue": "갱신 미확인 AAPL, AMD, AMZN, AVGO",
       "status": "error",
@@ -87,12 +87,12 @@
       "lastSuccessAt": "2026-12-29T03:46:52Z"
     },
     "macro": {
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "detail": "11/11개 지표·시계열 수집",
       "issue": "",
       "status": "ok",
       "name": "거시경제 지표",
-      "lastSuccessAt": "2026-12-30T01:54:29Z"
+      "lastSuccessAt": "2026-12-31T01:36:20Z"
     },
     "calendar": {
       "asOf": "2027-01-08",
@@ -101,7 +101,7 @@
       "status": "saved",
       "sourceVerifiedAt": "2026-12-12T20:57:53Z",
       "name": "경제 발표 일정",
-      "lastSuccessAt": "2026-12-30T01:54:29Z"
+      "lastSuccessAt": "2026-12-31T01:36:20Z"
     }
   }
 }

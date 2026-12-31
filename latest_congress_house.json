@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-29",
-  "ptrFrom": "2026-10-01",
+  "asOf": "2026-12-30",
+  "ptrFrom": "2026-10-02",
   "annualYear": 2025,
   "filings": [
     {
@@ -42362,119 +42362,6 @@
       "district": "CA11",
       "parsed": true,
       "rows": []
-    },
-    {
-      "id": "9116357",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-10-01",
-      "name": "Diana Harshbarger",
-      "district": "TN01",
-      "parsed": true,
-      "rows": [],
-      "sourceSha256": "470d2adc55e9a76e321d398323ddca8fe4c4037248299e91c32ea1a0eefe83c5",
-      "scanVersion": 2,
-      "extraction": "outside_scope",
-      "partial": false
-    },
-    {
-      "id": "9116356",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-10-01",
-      "name": "Diana Harshbarger",
-      "district": "TN01",
-      "parsed": true,
-      "rows": [],
-      "sourceSha256": "6a7145534565f06a8a399ef611fc51c46cdeaa13fa8392beabb2978b8def98f7",
-      "scanVersion": 2,
-      "extraction": "outside_scope",
-      "partial": false
-    },
-    {
-      "id": "9116355",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-10-01",
-      "name": "Diana Harshbarger",
-      "district": "TN01",
-      "parsed": true,
-      "rows": [],
-      "sourceSha256": "ba4aa68e3aad02aad29efc952b777a0fc3bd416bbeb48e335497e15146d10763",
-      "scanVersion": 2,
-      "extraction": "outside_scope",
-      "partial": false
-    },
-    {
-      "id": "20035555",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-10-01",
-      "name": "Donald Sternoff Beyer Jr",
-      "district": "VA08",
-      "parsed": true,
-      "rows": []
-    },
-    {
-      "id": "20035549",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-10-01",
-      "name": "David J. Taylor",
-      "district": "OH02",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Amgen Inc. - Common Stock",
-          "ticker": "AMGN",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-09-22",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Home Depot, Inc.",
-          "ticker": "HD",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-09-22",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Home Depot, Inc.",
-          "ticker": "HD",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-09-22",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Marathon Petroleum Corporation Common Stock",
-          "ticker": "MPC",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-09-22",
-          "action": "S",
-          "status": "New"
-        },
-        {
-          "asset": "Marathon Petroleum Corporation Common Stock",
-          "ticker": "MPC",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-09-22",
-          "action": "S",
-          "status": "New"
-        }
-      ]
     },
     {
       "id": "10078175",

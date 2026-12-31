@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "checkedAt": 1798595233,
+  "checkedAt": 1798680552,
   "symbols": {
     "AAPL": {
       "cik": "0000320193",
@@ -349,9 +349,9 @@
     },
     "NBH": {
       "cik": "0001178839",
-      "closeDate": "2026-12-29",
-      "close": 8.88,
-      "rsi14": 45.76,
+      "closeDate": "2026-12-30",
+      "close": 8.87,
+      "rsi14": 45.19,
       "perTtm": null,
       "perReason": "eps_unavailable",
       "earnings": null,
