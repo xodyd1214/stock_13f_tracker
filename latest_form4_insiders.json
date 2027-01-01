@@ -1,8 +1,176 @@
 {
   "schemaVersion": 1,
-  "sourceFilings": 2403,
-  "verifiedFilings": 2403,
+  "sourceFilings": 2419,
+  "verifiedFilings": 2419,
   "transactions": [
+    {
+      "filingDate": "2026-12-31",
+      "transDate": "2026-12-31",
+      "issuerCik": "0001652044",
+      "ticker": "GOOGL",
+      "companyName": "Alphabet Inc.",
+      "securityTitle": "Class C Capital Stock",
+      "insiderName": "ARNOLD FRANCES",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 82.0,
+      "price": 277.24,
+      "totalValue": 22733.68,
+      "postShares": 19319.0,
+      "accessionNumber": "0001193125-26-516472",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526516472/0001193125-26-516472-index.htm"
+    },
+    {
+      "filingDate": "2026-12-31",
+      "transDate": "2026-12-29",
+      "issuerCik": "0000723125",
+      "ticker": "MU",
+      "companyName": "MICRON TECHNOLOGY INC",
+      "securityTitle": "Common Stock",
+      "insiderName": "Wright MaryAnn",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 2000.0,
+      "price": 798.96,
+      "totalValue": 1597920.0,
+      "postShares": 21333.0,
+      "accessionNumber": "0001354116-26-000007",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000007/0001354116-26-000007-index.htm"
+    },
+    {
+      "filingDate": "2026-12-31",
+      "transDate": "2026-12-29",
+      "issuerCik": "0000723125",
+      "ticker": "MU",
+      "companyName": "MICRON TECHNOLOGY INC",
+      "securityTitle": "Common Stock",
+      "insiderName": "Wright MaryAnn",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 1500.0,
+      "price": 776.51,
+      "totalValue": 1164765.0,
+      "postShares": 19833.0,
+      "accessionNumber": "0001354116-26-000007",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000007/0001354116-26-000007-index.htm"
+    },
+    {
+      "filingDate": "2026-12-31",
+      "transDate": "2026-12-29",
+      "issuerCik": "0000723125",
+      "ticker": "MU",
+      "companyName": "MICRON TECHNOLOGY INC",
+      "securityTitle": "Common Stock",
+      "insiderName": "Wright MaryAnn",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 1500.0,
+      "price": 769.0,
+      "totalValue": 1153500.0,
+      "postShares": 18333.0,
+      "accessionNumber": "0001354116-26-000007",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000007/0001354116-26-000007-index.htm"
+    },
+    {
+      "filingDate": "2026-12-31",
+      "transDate": "2026-12-29",
+      "issuerCik": "0000006281",
+      "ticker": "ADI",
+      "companyName": "ANALOG DEVICES INC",
+      "securityTitle": "Comm Stock - $.16-2/3 value",
+      "insiderName": "Frank Edward H.",
+      "officerTitle": "이사",
+      "isOfficer": false,
+      "txTypeCode": "G",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 3000.0,
+      "price": 0.0,
+      "totalValue": 0.0,
+      "postShares": 2865.0,
+      "accessionNumber": "0001589827-26-000005",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/6281/000158982726000005/0001589827-26-000005-index.htm"
+    },
+    {
+      "filingDate": "2026-12-31",
+      "transDate": "2026-12-29",
+      "issuerCik": "0000063908",
+      "ticker": "MCD",
+      "companyName": "MCDONALDS CORP",
+      "securityTitle": "Common Stock",
+      "insiderName": "Flatley Edith Morgan",
+      "officerTitle": "EVP - Global CMO",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 1774.0,
+      "price": 290.0,
+      "totalValue": 514460.0,
+      "postShares": 5621.98,
+      "accessionNumber": "0001962944-26-000011",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/63908/000196294426000011/0001962944-26-000011-index.htm"
+    },
+    {
+      "filingDate": "2026-12-31",
+      "transDate": "2026-12-29",
+      "issuerCik": "0000006281",
+      "ticker": "ADI",
+      "companyName": "ANALOG DEVICES INC",
+      "securityTitle": "Comm Stock - $.16-2/3 value",
+      "insiderName": "Puccio Richard C Jr",
+      "officerTitle": "Chief Financial Officer",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "D",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 1500.0,
+      "price": 356.81,
+      "totalValue": 535215.0,
+      "postShares": 43677.376,
+      "accessionNumber": "0002009110-26-000017",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/6281/000200911026000017/0002009110-26-000017-index.htm"
+    },
+    {
+      "filingDate": "2026-12-31",
+      "transDate": "2026-12-29",
+      "issuerCik": "0000104169",
+      "ticker": "WMT",
+      "companyName": "Walmart Inc.",
+      "securityTitle": "Common",
+      "insiderName": "Dallaire Seth",
+      "officerTitle": "Executive Vice President",
+      "isOfficer": true,
+      "txTypeCode": "S",
+      "ownership": "I",
+      "directInsiderPurchase": false,
+      "priceBasis": null,
+      "shares": 1150.0,
+      "price": 124.0,
+      "totalValue": 142600.0,
+      "postShares": 181701.0,
+      "accessionNumber": "0002058309-26-000025",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/104169/000205830926000025/0002058309-26-000025-index.htm"
+    },
     {
       "filingDate": "2026-12-30",
       "transDate": "2026-12-29",
@@ -151395,7 +151563,7 @@
   ],
   "coverage": {
     "from": "2026-11-03",
-    "through": "2026-12-30",
+    "through": "2026-12-31",
     "trackedIssuers": 104,
     "issuerCiks": [
       "1001250",
@@ -151503,7 +151671,7 @@
       "97476",
       "97745"
     ],
-    "indexedFilings": 1276,
+    "indexedFilings": 1292,
     "indexDates": [
       "2026-11-03",
       "2026-11-04",
@@ -151542,7 +151710,8 @@
       "2026-12-23",
       "2026-12-28",
       "2026-12-29",
-      "2026-12-30"
+      "2026-12-30",
+      "2026-12-31"
     ]
   },
   "filings": {
@@ -152033,6 +152202,22 @@
         "70858"
       ],
       "rows": 2
+    },
+    "0000070858-26-000629": {
+      "form": "4",
+      "filed": "2026-12-31",
+      "ciks": [
+        "70858"
+      ],
+      "rows": 0
+    },
+    "0000070858-26-000630": {
+      "form": "4",
+      "filed": "2026-12-31",
+      "ciks": [
+        "70858"
+      ],
+      "rows": 0
     },
     "0000072971-26-000338": {
       "form": "4",
@@ -156442,6 +156627,14 @@
       ],
       "rows": 1
     },
+    "0001193125-26-516472": {
+      "form": "4",
+      "filed": "2026-12-31",
+      "ciks": [
+        "1652044"
+      ],
+      "rows": 1
+    },
     "0001195358-26-000002": {
       "form": "4",
       "filed": "2026-12-09",
@@ -156589,6 +156782,14 @@
     "0001215315-26-000054": {
       "form": "4",
       "filed": "2026-12-21",
+      "ciks": [
+        "732712"
+      ],
+      "rows": 0
+    },
+    "0001215315-26-000056": {
+      "form": "4",
+      "filed": "2026-12-31",
       "ciks": [
         "732712"
       ],
@@ -157253,6 +157454,22 @@
     "0001354116-26-000004": {
       "form": "4",
       "filed": "2026-12-23",
+      "ciks": [
+        "723125"
+      ],
+      "rows": 3
+    },
+    "0001354116-26-000006": {
+      "form": "4/A",
+      "filed": "2026-12-31",
+      "ciks": [
+        "723125"
+      ],
+      "rows": 0
+    },
+    "0001354116-26-000007": {
+      "form": "4",
+      "filed": "2026-12-31",
       "ciks": [
         "723125"
       ],
@@ -158162,6 +158379,14 @@
       ],
       "rows": 0
     },
+    "0001578926-26-000060": {
+      "form": "4",
+      "filed": "2026-12-31",
+      "ciks": [
+        "732712"
+      ],
+      "rows": 0
+    },
     "0001579299-26-000028": {
       "form": "4",
       "filed": "2026-11-03",
@@ -158217,6 +158442,14 @@
         "1045810"
       ],
       "rows": 4
+    },
+    "0001589827-26-000005": {
+      "form": "4",
+      "filed": "2026-12-31",
+      "ciks": [
+        "6281"
+      ],
+      "rows": 1
     },
     "0001591933-26-000009": {
       "form": "4",
@@ -159482,6 +159715,14 @@
       ],
       "rows": 0
     },
+    "0001750052-26-000062": {
+      "form": "4",
+      "filed": "2026-12-31",
+      "ciks": [
+        "732712"
+      ],
+      "rows": 0
+    },
     "0001752447-26-000006": {
       "form": "4",
       "filed": "2026-11-03",
@@ -159549,6 +159790,14 @@
     "0001760581-26-000091": {
       "form": "4",
       "filed": "2026-12-21",
+      "ciks": [
+        "732712"
+      ],
+      "rows": 0
+    },
+    "0001760581-26-000093": {
+      "form": "4",
+      "filed": "2026-12-31",
       "ciks": [
         "732712"
       ],
@@ -160698,6 +160947,14 @@
       ],
       "rows": 0
     },
+    "0001950027-26-000063": {
+      "form": "4",
+      "filed": "2026-12-31",
+      "ciks": [
+        "732712"
+      ],
+      "rows": 0
+    },
     "0001951912-26-000010": {
       "form": "4",
       "filed": "2026-11-19",
@@ -160762,6 +161019,14 @@
       ],
       "rows": 2
     },
+    "0001962944-26-000011": {
+      "form": "4",
+      "filed": "2026-12-31",
+      "ciks": [
+        "63908"
+      ],
+      "rows": 1
+    },
     "0001965462-26-000004": {
       "form": "4",
       "filed": "2026-11-09",
@@ -160797,6 +161062,14 @@
     "0001968243-26-000062": {
       "form": "4",
       "filed": "2026-12-21",
+      "ciks": [
+        "732712"
+      ],
+      "rows": 0
+    },
+    "0001968243-26-000064": {
+      "form": "4",
+      "filed": "2026-12-31",
       "ciks": [
         "732712"
       ],
@@ -160986,6 +161259,14 @@
       ],
       "rows": 1
     },
+    "0002009110-26-000017": {
+      "form": "4",
+      "filed": "2026-12-31",
+      "ciks": [
+        "6281"
+      ],
+      "rows": 1
+    },
     "0002010300-26-000039": {
       "form": "4",
       "filed": "2026-11-18",
@@ -161165,6 +161446,14 @@
     "0002058309-26-000022": {
       "form": "4",
       "filed": "2026-12-03",
+      "ciks": [
+        "104169"
+      ],
+      "rows": 1
+    },
+    "0002058309-26-000025": {
+      "form": "4",
+      "filed": "2026-12-31",
       "ciks": [
         "104169"
       ],
@@ -161381,6 +161670,14 @@
     "0002111103-26-000051": {
       "form": "4",
       "filed": "2026-12-21",
+      "ciks": [
+        "732712"
+      ],
+      "rows": 0
+    },
+    "0002111103-26-000053": {
+      "form": "4",
+      "filed": "2026-12-31",
       "ciks": [
         "732712"
       ],
