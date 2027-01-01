@@ -1,9 +1,19 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-30",
-  "ptrFrom": "2026-10-02",
+  "asOf": "2026-12-31",
+  "ptrFrom": "2026-10-03",
   "annualYear": 2025,
   "filings": [
+    {
+      "id": "20038123",
+      "kind": "ptr",
+      "year": 2026,
+      "filed": "2026-12-30",
+      "name": "Mark Messmer",
+      "district": "IN08",
+      "parsed": true,
+      "rows": []
+    },
     {
       "id": "20038113",
       "kind": "ptr",
@@ -42309,57 +42319,6 @@
       "filed": "2026-10-05",
       "name": "Vince Fong",
       "district": "CA20",
-      "parsed": true,
-      "rows": []
-    },
-    {
-      "id": "20035558",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-10-02",
-      "name": "Michael Rulli",
-      "district": "OH06",
-      "parsed": true,
-      "rows": [
-        {
-          "asset": "Goldman Sachs Group, Inc.",
-          "ticker": "GS",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-09-03",
-          "action": "P",
-          "status": "New"
-        },
-        {
-          "asset": "Microsoft Corporation - Common Stock",
-          "ticker": "MSFT",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-09-28",
-          "action": "S (partial)",
-          "status": "New"
-        },
-        {
-          "asset": "Wells Fargo & Company Common Stock",
-          "ticker": "WFC",
-          "assetType": "ST",
-          "owner": "",
-          "value": "$1,001 - $15,000",
-          "traded": "2026-09-03",
-          "action": "S (partial)",
-          "status": "New"
-        }
-      ]
-    },
-    {
-      "id": "20035553",
-      "kind": "ptr",
-      "year": 2026,
-      "filed": "2026-10-02",
-      "name": "Nancy Pelosi",
-      "district": "CA11",
       "parsed": true,
       "rows": []
     },
