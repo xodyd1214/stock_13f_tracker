@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-02T01:48:42Z",
+  "checkedAt": "2027-01-02T13:58:52Z",
   "datasets": {
     "form13f": {
       "asOf": "2026-09-30",
@@ -12,7 +12,7 @@
         "2026-09-30": 41
       },
       "name": "Form 13F",
-      "lastSuccessAt": "2027-01-02T01:48:42Z"
+      "lastSuccessAt": "2027-01-02T13:58:52Z"
     },
     "direct": {
       "asOf": "2026-12-31",
@@ -20,7 +20,7 @@
       "issue": "",
       "status": "ok",
       "name": "Form 4 · 직접 매수",
-      "lastSuccessAt": "2027-01-02T01:48:42Z"
+      "lastSuccessAt": "2027-01-02T13:58:52Z"
     },
     "archive": {
       "asOf": "2026-12-31",
@@ -28,7 +28,7 @@
       "issue": "",
       "status": "ok",
       "name": "Form 4 · 주요 기업 전체 거래",
-      "lastSuccessAt": "2027-01-02T01:48:42Z"
+      "lastSuccessAt": "2027-01-02T13:58:52Z"
     },
     "listings": {
       "asOf": "2026-12-31",
@@ -36,7 +36,7 @@
       "issue": "",
       "status": "ok",
       "name": "미국 상장 종목",
-      "lastSuccessAt": "2027-01-02T01:48:42Z"
+      "lastSuccessAt": "2027-01-02T13:58:52Z"
     },
     "13D": {
       "asOf": "2026-12-29",
@@ -57,7 +57,7 @@
     "ptr": {
       "asOf": "2026-12-31",
       "detail": "원문 124건 · 일부 판독 4건 · 미확정 5건",
-      "issue": "수집 실패 · 기존 자료 유지",
+      "issue": "공시 목록 갱신 지연",
       "status": "error",
       "name": "미국 하원 · 매매",
       "lastSuccessAt": "2027-01-01T02:02:54Z"
@@ -65,7 +65,7 @@
     "annual": {
       "asOf": "2025년분",
       "detail": "원문 426건 · 일부 판독 10건 · 미확정 8건",
-      "issue": "수집 실패 · 기존 자료 유지",
+      "issue": "공시 목록 갱신 지연",
       "status": "error",
       "name": "미국 하원 · 연례 보유",
       "lastSuccessAt": "2027-01-01T02:02:54Z"
@@ -96,7 +96,7 @@
     },
     "calendar": {
       "asOf": "2027-01-08",
-      "detail": "향후 90일 8건",
+      "detail": "향후 90일 9건",
       "issue": "일정 수집 오류",
       "status": "error",
       "name": "경제 발표 일정",
