@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2027-01-01T15:16:22Z",
+  "checkedAt": "2027-01-02T01:48:42Z",
   "datasets": {
     "form13f": {
       "asOf": "2026-09-30",
@@ -12,7 +12,7 @@
         "2026-09-30": 41
       },
       "name": "Form 13F",
-      "lastSuccessAt": "2027-01-01T15:16:22Z"
+      "lastSuccessAt": "2027-01-02T01:48:42Z"
     },
     "direct": {
       "asOf": "2026-12-31",
@@ -20,7 +20,7 @@
       "issue": "",
       "status": "ok",
       "name": "Form 4 · 직접 매수",
-      "lastSuccessAt": "2027-01-01T15:16:22Z"
+      "lastSuccessAt": "2027-01-02T01:48:42Z"
     },
     "archive": {
       "asOf": "2026-12-31",
@@ -28,7 +28,7 @@
       "issue": "",
       "status": "ok",
       "name": "Form 4 · 주요 기업 전체 거래",
-      "lastSuccessAt": "2027-01-01T15:16:22Z"
+      "lastSuccessAt": "2027-01-02T01:48:42Z"
     },
     "listings": {
       "asOf": "2026-12-31",
@@ -36,7 +36,7 @@
       "issue": "",
       "status": "ok",
       "name": "미국 상장 종목",
-      "lastSuccessAt": "2027-01-01T15:16:22Z"
+      "lastSuccessAt": "2027-01-02T01:48:42Z"
     },
     "13D": {
       "asOf": "2026-12-29",
@@ -44,7 +44,7 @@
       "issue": "",
       "status": "ok",
       "name": "Schedule 13D",
-      "lastSuccessAt": "2027-01-01T02:02:54Z"
+      "lastSuccessAt": "2027-01-02T01:48:42Z"
     },
     "13G": {
       "asOf": "2026-11-16",
@@ -52,21 +52,21 @@
       "issue": "",
       "status": "ok",
       "name": "Schedule 13G",
-      "lastSuccessAt": "2027-01-01T02:02:54Z"
+      "lastSuccessAt": "2027-01-02T01:48:42Z"
     },
     "ptr": {
       "asOf": "2026-12-31",
       "detail": "원문 124건 · 일부 판독 4건 · 미확정 5건",
-      "issue": "",
-      "status": "partial",
+      "issue": "수집 실패 · 기존 자료 유지",
+      "status": "error",
       "name": "미국 하원 · 매매",
       "lastSuccessAt": "2027-01-01T02:02:54Z"
     },
     "annual": {
       "asOf": "2025년분",
       "detail": "원문 426건 · 일부 판독 10건 · 미확정 8건",
-      "issue": "",
-      "status": "partial",
+      "issue": "수집 실패 · 기존 자료 유지",
+      "status": "error",
       "name": "미국 하원 · 연례 보유",
       "lastSuccessAt": "2027-01-01T02:02:54Z"
     },
@@ -76,30 +76,29 @@
       "issue": "",
       "status": "ok",
       "name": "미국 주식 시세",
-      "lastSuccessAt": "2027-01-01T02:02:54Z"
+      "lastSuccessAt": "2027-01-02T01:48:42Z"
     },
     "company": {
       "asOf": "2026-12-31",
-      "detail": "1/60종목 기준일 확인 · RSI 1 · PER 0 · ETF 0 · 적자 0 · 실적 미확인 1",
-      "issue": "갱신 미확인 AAPL, AMD, AMZN, AVGO",
-      "status": "error",
-      "name": "관심 기업 · PER / RSI",
-      "lastSuccessAt": "2026-12-29T03:46:52Z"
-    },
-    "macro": {
-      "asOf": "2027-01-01",
-      "detail": "11/11개 지표·시계열 수집",
+      "detail": "60/60종목 기준일 확인 · RSI 60 · PER 26 · ETF 21 · 적자 1 · 실적 미확인 12",
       "issue": "",
       "status": "ok",
+      "name": "관심 기업 · PER / RSI",
+      "lastSuccessAt": "2027-01-02T01:48:42Z"
+    },
+    "macro": {
+      "asOf": "2027-01-02",
+      "detail": "11/11개 지표·시계열 수집",
+      "issue": "수집 실패 · 기존 자료 유지",
+      "status": "error",
       "name": "거시경제 지표",
       "lastSuccessAt": "2027-01-01T02:02:54Z"
     },
     "calendar": {
       "asOf": "2027-01-08",
-      "detail": "향후 90일 8건 · 저장 일정 6건",
-      "issue": "",
-      "status": "saved",
-      "sourceVerifiedAt": "2026-12-12T20:57:53Z",
+      "detail": "향후 90일 8건",
+      "issue": "일정 수집 오류",
+      "status": "error",
       "name": "경제 발표 일정",
       "lastSuccessAt": "2027-01-01T02:02:54Z"
     }

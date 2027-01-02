@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2027-01-01T01:47:05Z",
-  "collectedAt": "2027-01-01T01:47:05Z",
-  "status": "success",
+  "lastUpdated": "2027-01-02T01:47:47Z",
+  "collectedAt": "2027-01-02T01:47:47Z",
+  "status": "partial",
   "fedRate": {
     "targetRange": "4.00% ~ 4.25%",
     "targetLower": 4.0,
@@ -88,16 +88,6 @@
       "sourceUrl": "https://fred.stlouisfed.org/releases/calendar?rid=10&y=2026"
     },
     {
-      "name": "FOMC 금리 결정",
-      "category": "FED",
-      "date": "2026-01-27",
-      "releaseDate": "2026-01-28",
-      "releaseAt": "2026-01-28T19:00:00Z",
-      "source": "calendarFomc",
-      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
-    },
-    {
       "name": "미국 고용보고서 (NFP)",
       "category": "LABOR",
       "date": "2026-02-11",
@@ -130,16 +120,6 @@
       "sourceUrl": "https://fred.stlouisfed.org/releases/calendar?rid=10&y=2026"
     },
     {
-      "name": "FOMC 금리 결정",
-      "category": "FED",
-      "date": "2026-03-17",
-      "releaseDate": "2026-03-18",
-      "releaseAt": "2026-03-18T18:00:00Z",
-      "source": "calendarFomc",
-      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
-    },
-    {
       "name": "미국 고용보고서 (NFP)",
       "category": "LABOR",
       "date": "2026-04-03",
@@ -154,16 +134,6 @@
       "releaseAt": "2026-04-10T12:30:00Z",
       "source": "calendarCpi",
       "sourceUrl": "https://fred.stlouisfed.org/releases/calendar?rid=10&y=2026"
-    },
-    {
-      "name": "FOMC 금리 결정",
-      "category": "FED",
-      "date": "2026-04-28",
-      "releaseDate": "2026-04-29",
-      "releaseAt": "2026-04-29T18:00:00Z",
-      "source": "calendarFomc",
-      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
     },
     {
       "name": "미국 고용보고서 (NFP)",
@@ -198,16 +168,6 @@
       "sourceUrl": "https://fred.stlouisfed.org/releases/calendar?rid=10&y=2026"
     },
     {
-      "name": "FOMC 금리 결정",
-      "category": "FED",
-      "date": "2026-06-16",
-      "releaseDate": "2026-06-17",
-      "releaseAt": "2026-06-17T18:00:00Z",
-      "source": "calendarFomc",
-      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
-    },
-    {
       "name": "미국 고용보고서 (NFP)",
       "category": "LABOR",
       "date": "2026-07-02",
@@ -222,16 +182,6 @@
       "releaseAt": "2026-07-14T12:30:00Z",
       "source": "calendarCpi",
       "sourceUrl": "https://fred.stlouisfed.org/releases/calendar?rid=10&y=2026"
-    },
-    {
-      "name": "FOMC 금리 결정",
-      "category": "FED",
-      "date": "2026-07-28",
-      "releaseDate": "2026-07-29",
-      "releaseAt": "2026-07-29T18:00:00Z",
-      "source": "calendarFomc",
-      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
     },
     {
       "name": "미국 고용보고서 (NFP)",
@@ -266,16 +216,6 @@
       "sourceUrl": "https://fred.stlouisfed.org/releases/calendar?rid=10&y=2026"
     },
     {
-      "name": "FOMC 금리 결정",
-      "category": "FED",
-      "date": "2026-09-15",
-      "releaseDate": "2026-09-16",
-      "releaseAt": "2026-09-16T18:00:00Z",
-      "source": "calendarFomc",
-      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
-    },
-    {
       "name": "미국 고용보고서 (NFP)",
       "category": "LABOR",
       "date": "2026-10-02",
@@ -290,16 +230,6 @@
       "releaseAt": "2026-10-14T12:30:00Z",
       "source": "calendarCpi",
       "sourceUrl": "https://fred.stlouisfed.org/releases/calendar?rid=10&y=2026"
-    },
-    {
-      "name": "FOMC 금리 결정",
-      "category": "FED",
-      "date": "2026-10-27",
-      "releaseDate": "2026-10-28",
-      "releaseAt": "2026-10-28T18:00:00Z",
-      "source": "calendarFomc",
-      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
     },
     {
       "name": "미국 고용보고서 (NFP)",
@@ -324,16 +254,6 @@
       "releaseAt": "2026-12-04T13:30:00Z",
       "source": "calendarLabor",
       "sourceUrl": "https://fred.stlouisfed.org/releases/calendar?rid=50&y=2026"
-    },
-    {
-      "name": "FOMC 금리 결정",
-      "category": "FED",
-      "date": "2026-12-08",
-      "releaseDate": "2026-12-09",
-      "releaseAt": "2026-12-09T19:00:00Z",
-      "source": "calendarFomc",
-      "sourceUrl": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-      "timeSourceUrl": "https://www.federalreserve.gov/economy-at-a-glance-policy-rate.htm"
     },
     {
       "name": "소비자물가지수 (CPI)",
@@ -2458,10 +2378,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-30",
-      "ageDays": 2,
+      "ageDays": 3,
       "maxAgeDays": 7,
-      "checkedAt": "2027-01-01T01:47:05Z",
-      "lastSuccessAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
+      "lastSuccessAt": "2027-01-02T01:47:47Z",
       "error": null
     },
     "blsInflation": {
@@ -2469,10 +2389,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11",
-      "ageDays": 61,
+      "ageDays": 62,
       "maxAgeDays": 75,
-      "checkedAt": "2027-01-01T01:47:05Z",
-      "lastSuccessAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
+      "lastSuccessAt": "2027-01-02T01:47:47Z",
       "error": null
     },
     "blsLabor": {
@@ -2480,10 +2400,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11",
-      "ageDays": 61,
+      "ageDays": 62,
       "maxAgeDays": 75,
-      "checkedAt": "2027-01-01T01:47:05Z",
-      "lastSuccessAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
+      "lastSuccessAt": "2027-01-02T01:47:47Z",
       "error": null
     },
     "policyMonthly": {
@@ -2491,10 +2411,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-11",
-      "ageDays": 61,
+      "ageDays": 62,
       "maxAgeDays": 75,
-      "checkedAt": "2027-01-01T01:47:05Z",
-      "lastSuccessAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
+      "lastSuccessAt": "2027-01-02T01:47:47Z",
       "error": null
     },
     "yield10Y": {
@@ -2502,10 +2422,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-31",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2027-01-01T01:47:05Z",
-      "lastSuccessAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
+      "lastSuccessAt": "2027-01-02T01:47:47Z",
       "error": null
     },
     "yield13W": {
@@ -2513,10 +2433,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-31",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2027-01-01T01:47:05Z",
-      "lastSuccessAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
+      "lastSuccessAt": "2027-01-02T01:47:47Z",
       "error": null
     },
     "yield5Y": {
@@ -2524,10 +2444,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-31",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2027-01-01T01:47:05Z",
-      "lastSuccessAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
+      "lastSuccessAt": "2027-01-02T01:47:47Z",
       "error": null
     },
     "dxy": {
@@ -2535,10 +2455,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-31",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2027-01-01T01:47:05Z",
-      "lastSuccessAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
+      "lastSuccessAt": "2027-01-02T01:47:47Z",
       "error": null
     },
     "wtiOil": {
@@ -2546,10 +2466,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-31",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2027-01-01T01:47:05Z",
-      "lastSuccessAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
+      "lastSuccessAt": "2027-01-02T01:47:47Z",
       "error": null
     },
     "gold": {
@@ -2557,10 +2477,10 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-31",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2027-01-01T01:47:05Z",
-      "lastSuccessAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
+      "lastSuccessAt": "2027-01-02T01:47:47Z",
       "error": null
     },
     "treasuryDaily": {
@@ -2568,72 +2488,44 @@
       "status": "success",
       "fetchStatus": "success",
       "asOf": "2026-12-31",
-      "ageDays": 1,
+      "ageDays": 2,
       "maxAgeDays": 7,
-      "checkedAt": "2027-01-01T01:47:05Z",
-      "lastSuccessAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
+      "lastSuccessAt": "2027-01-02T01:47:47Z",
       "error": null
     },
     "calendarFomc": {
       "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
       "status": "success",
       "fetchStatus": "success",
-      "asOf": "2027-01-01",
+      "asOf": "2027-01-02",
       "ageDays": 0,
       "maxAgeDays": 7,
-      "checkedAt": "2027-01-01T01:47:05Z",
-      "lastSuccessAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
+      "lastSuccessAt": "2027-01-02T01:47:47Z",
       "error": null
     },
     "calendarCpi": {
       "url": "https://fred.stlouisfed.org/releases/calendar?rid=10",
-      "status": "success",
-      "fetchStatus": "success",
+      "status": "stale",
+      "fetchStatus": "error",
       "asOf": "2026-12-12",
-      "ageDays": 0,
+      "ageDays": 21,
       "maxAgeDays": 7,
-      "checkedAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
       "lastSuccessAt": "2026-12-12T20:57:53Z",
-      "error": null,
-      "retainedMonths": [
-        "2027-01",
-        "2027-02",
-        "2027-03",
-        "2027-04",
-        "2027-05",
-        "2027-06",
-        "2027-07",
-        "2027-08",
-        "2027-09",
-        "2027-10",
-        "2027-11",
-        "2027-12"
-      ]
+      "error": "No releases available from FRED or BLS"
     },
     "calendarLabor": {
       "url": "https://fred.stlouisfed.org/releases/calendar?rid=50",
-      "status": "success",
-      "fetchStatus": "success",
+      "status": "stale",
+      "fetchStatus": "error",
       "asOf": "2026-12-12",
-      "ageDays": 0,
+      "ageDays": 21,
       "maxAgeDays": 7,
-      "checkedAt": "2027-01-01T01:47:05Z",
+      "checkedAt": "2027-01-02T01:47:47Z",
       "lastSuccessAt": "2026-12-12T20:57:53Z",
-      "error": null,
-      "retainedMonths": [
-        "2027-01",
-        "2027-02",
-        "2027-03",
-        "2027-04",
-        "2027-05",
-        "2027-06",
-        "2027-07",
-        "2027-08",
-        "2027-09",
-        "2027-10",
-        "2027-11",
-        "2027-12"
-      ]
+      "error": "No releases available from FRED or BLS"
     }
   },
   "collection": {
@@ -2649,11 +2541,12 @@
       "wtiOil",
       "gold",
       "treasuryDaily",
-      "calendarFomc",
+      "calendarFomc"
+    ],
+    "failedSources": [
       "calendarCpi",
       "calendarLabor"
-    ],
-    "failedSources": []
+    ]
   },
   "benchmarks": {
     "fedRate": {
